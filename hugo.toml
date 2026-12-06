@@ -1,0 +1,88 @@
+baseURL = 'https://www.estrafalarius.com/'
+locale = 'es-MX'
+defaultContentLanguage = 'es'
+title = 'Estrafalarius'
+enableRobotsTXT = false
+disableKinds = ['taxonomy', 'sitemap']
+disableHugoGeneratorInject = true
+timeZone = 'America/Mexico_City'
+summaryLength = 30
+hasCJKLanguage = false
+
+[services]
+  [services.rss]
+    limit = 10
+
+[pagination]
+  pagerSize = 25
+  path = 'page'
+  disableAliases = true
+
+[taxonomies]
+  category = 'categories'
+  tag = 'tags'
+  author = 'authors'
+
+[permalinks]
+  posts = '/:slug/'
+  pages = '/:slug/'
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[sitemap]
+  changefreq = ''
+  priority = -1
+  filename = 'sitemap.xml'
+
+[outputs]
+  home = ['html', 'rss']
+  section = ['html', 'rss']
+  term = ['html']
+
+[outputFormats]
+  [outputFormats.rss]
+    mediatype = 'application/rss+xml'
+    baseName = 'feed/index'
+
+[mediaTypes]
+  [mediaTypes.'application/rss+xml']
+    suffixes = ['xml']
+
+[params]
+  description = 'Noticias y Entretenimiento'
+  logo = '/wp-content/uploads/2020/03/cropped-estrafalarius-logo.png'
+  [[params.menu]]
+    name = 'Videos'
+    url = '/category/videos/'
+  [[params.menu]]
+    name = 'Internacional'
+    url = '/category/internacional/'
+  [[params.menu]]
+    name = 'Curiosidades'
+    url = '/category/curiosidades/'
+  [[params.menu]]
+    name = 'Internet'
+    url = '/category/internet/'
+  [[params.menu]]
+    name = 'WTF?'
+    url = '/category/wtf/'
+  [[params.menu]]
+    name = 'México'
+    url = '/category/mexico/'
+  [[params.menu]]
+    name = 'Apple'
+    url = '/category/apple/'
+  [[params.social]]
+    name = 'facebook'
+    url = 'https://www.facebook.com/estrafalariusOficial'
+  [[params.social]]
+    name = 'youtube'
+    url = 'https://www.youtube.com/channel/UCLo8tFsE4pFT019wEcxdwBg'
+  [[params.social]]
+    name = 'twitter'
+    url = 'https://twitter.com/estrafalarius'
+
+

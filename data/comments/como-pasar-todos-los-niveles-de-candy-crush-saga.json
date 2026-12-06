@@ -1,0 +1,51 @@
+[
+{
+"id": 7404,
+"parent": 0,
+"author": "Mario",
+"author_url": "",
+"date": "2013-05-20 12:08:22",
+"type": "comment",
+"content": "Para las vidas infinitas es bastante sencillo:<br><br>hay que ir a /var/mobile/applications/ y de igual manera a res/ se abre &quot;tweakdata.prop&quot; como texto (con el ifile) y donde dice:<br><br>lives.base.max ** &amp;lt;-- se cambia los ** por 100, 50, 999, etc, esas son las vidas máximas que tendremos.<br><br>lives.gain.interval ** &amp;lt;-- se cambia ** a 0.<br><br>lives.gift.interval.hours ** &amp;lt;-- se cambia ** a 0.<br><br>Con eso no tendremos que esperar nada de tiempo para nuevas vidas, podemos poner en base máxima 1, y nunca se acabará esa vida por el intervalo de 0.<br><br>Espero les sirva :3",
+"children": [
+{
+"id": 7411,
+"parent": 7404,
+"author": "Toni",
+"author_url": "",
+"date": "2013-09-03 02:18:21",
+"type": "comment",
+"content": "Perfecto Mario..<br><br>Solo falt aaveriguar como poner mas buster jja",
+"children": [],
+"date_display": "3 septiembre 2013",
+"date_iso": "2013-09-03T02:18:21"
+}
+],
+"date_display": "20 mayo 2013",
+"date_iso": "2013-05-20T12:08:22"
+},
+{
+"id": 7406,
+"parent": 0,
+"author": "Carol",
+"author_url": "",
+"date": "2013-05-29 23:28:42",
+"type": "comment",
+"content": "Como puedo desbloquear niveles?",
+"children": [],
+"date_display": "29 mayo 2013",
+"date_iso": "2013-05-29T23:28:42"
+},
+{
+"id": 7414,
+"parent": 0,
+"author": "Maite Santiago",
+"author_url": "",
+"date": "2013-10-21 07:39:16",
+"type": "comment",
+"content": "Eres un genio !. Si tuvieras algún truco para obtener diamantes gratis en el juego del HAY DAY me harías feliz!!! Gracias.",
+"children": [],
+"date_display": "21 octubre 2013",
+"date_iso": "2013-10-21T07:39:16"
+}
+]

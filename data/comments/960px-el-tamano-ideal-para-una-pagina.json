@@ -1,0 +1,50 @@
+[
+{
+"id": 186,
+"parent": 0,
+"author": "Jeff Woelker",
+"author_url": "",
+"date": "2007-07-10 22:52:16",
+"type": "comment",
+"content": "¡Gracias por mencionar mi blog!",
+"children": [],
+"date_display": "10 julio 2007",
+"date_iso": "2007-07-10T22:52:16"
+},
+{
+"id": 387,
+"parent": 0,
+"author": "TheBookTrunk",
+"author_url": "http://www.thebooktrunk.com",
+"date": "2007-09-19 07:40:49",
+"type": "comment",
+"content": "Hey, gracias por esto, hay un gran debate sobre cual serian las perfectas medidas para una pagina, nada me  ha convencido hasta ahora, creo que voy a probar 960 a partir de ahora, me gusta tu razonamiento, gracias!",
+"children": [],
+"date_display": "19 septiembre 2007",
+"date_iso": "2007-09-19T07:40:49"
+},
+{
+"id": 4005,
+"parent": 0,
+"author": "Joan",
+"author_url": "http://www.miradorurbano.com.ar",
+"date": "2009-11-08 17:43:45",
+"type": "comment",
+"content": "Como medida de proporciones es indudable que la grilla que se va a generar horizontalmente es buenisima...sin embargo vas a tener que scrollear bastante en cualquier monitor (verticalmente) y ni hablar de monitores de 800 x 600 en los que vas a tener que hacerlo tanto horizontal como verticalmente...de todos modos yo creo que tambien pasa por una cuestion de como se renueva la tecnologia...a esta altura ya no podemos pensar mas en diseñar en funcion a un  tamaño 800 x 600...son minoria y a punto de desaparecer por completo...",
+"children": [],
+"date_display": "8 noviembre 2009",
+"date_iso": "2009-11-08T17:43:45"
+},
+{
+"id": 4487,
+"parent": 0,
+"author": "Juan Pablo Daly",
+"author_url": "http://www.materiasistemas.com.ar",
+"date": "2009-12-28 12:41:06",
+"type": "comment",
+"content": "La mejor manera de trabajar las medidas de una pagina es en porcentajes, sea la resolucion que sea siempre se va a poder apreciar lo mismo, pero trabajar en porcentajes no es facil porque te complica en otras cosas.",
+"children": [],
+"date_display": "28 diciembre 2009",
+"date_iso": "2009-12-28T12:41:06"
+}
+]

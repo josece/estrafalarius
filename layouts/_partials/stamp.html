@@ -1,0 +1,4 @@
+{{- /* Sello de fecha. ctx: page. ago: muestra "hace N años" (solo cabecera del post). */ -}}
+{{- $p := .ctx -}}
+{{- $recent := ge $p.Date.Year 2020 -}}
+<span class="stamp{{ if $recent }} recent{{ end }}">{{ partial "icons.html" "clock" }}<time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ partial "fecha.html" $p.Date }}</time>{{ if .ago }}{{ with partial "ago.html" $p.Date }} <span class="dot ago">·</span> <span class="ago">{{ . }}</span>{{ end }}{{ end }}</span>

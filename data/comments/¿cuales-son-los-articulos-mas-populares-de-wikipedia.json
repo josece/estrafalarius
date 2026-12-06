@@ -1,0 +1,63 @@
+[
+{
+"id": 3218,
+"parent": 0,
+"author": "wendy paola navarro rodriquez",
+"author_url": "",
+"date": "2009-08-18 10:09:15",
+"type": "comment",
+"content": "esta bueno el comentario sobre de los articulo y la universidad si me quieren buscar estoy en el colegio:insedmag la magdalena o si no en :calle 38c#3a16",
+"children": [],
+"date_display": "18 agosto 2009",
+"date_iso": "2009-08-18T10:09:15"
+},
+{
+"id": 3667,
+"parent": 0,
+"author": "yg",
+"author_url": "http://iiiuuuuuuuuu",
+"date": "2009-10-05 20:12:45",
+"type": "comment",
+"content": "r6u4yrtytr7fffffffffffffeeeeeeeeeeeeeeooooooooooosssssssssssssssssssssssssssssssssssssssssssssssss",
+"children": [],
+"date_display": "5 octubre 2009",
+"date_iso": "2009-10-05T20:12:45"
+},
+{
+"id": 4076,
+"parent": 0,
+"author": "jessica",
+"author_url": "",
+"date": "2009-11-12 19:15:33",
+"type": "comment",
+"content": "crea que les falta un pooquito masz&amp;lt;zzz de chispa en sus comentarios <br>pero aun asi les deceo <br>bery good <br>bye",
+"children": [],
+"date_display": "12 noviembre 2009",
+"date_iso": "2009-11-12T19:15:33"
+},
+{
+"id": 5400,
+"parent": 0,
+"author": "anonima",
+"author_url": "",
+"date": "2010-04-15 17:55:09",
+"type": "comment",
+"content": "qu3 p4t3t1c0 s1t10 d3 1nt3rn3t    0j4l4 l0 qu1t3n<br><br>qu3 f30 3s 3st0<br><br>4d10s170      j3j3",
+"children": [
+{
+"id": 6276,
+"parent": 5400,
+"author": "alejandra",
+"author_url": "",
+"date": "2010-12-08 11:10:05",
+"type": "comment",
+"content": "esto no me sirne dde nd pudrancen les ace falta mucho",
+"children": [],
+"date_display": "8 diciembre 2010",
+"date_iso": "2010-12-08T11:10:05"
+}
+],
+"date_display": "15 abril 2010",
+"date_iso": "2010-04-15T17:55:09"
+}
+]

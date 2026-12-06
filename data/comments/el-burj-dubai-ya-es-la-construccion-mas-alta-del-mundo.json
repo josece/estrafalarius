@@ -1,0 +1,51 @@
+[
+{
+"id": 3382,
+"parent": 0,
+"author": "joshuajoshua",
+"author_url": "",
+"date": "2009-09-08 10:17:40",
+"type": "comment",
+"content": "esta chido",
+"children": [],
+"date_display": "8 septiembre 2009",
+"date_iso": "2009-09-08T10:17:40"
+},
+{
+"id": 6342,
+"parent": 0,
+"author": "mathi",
+"author_url": "",
+"date": "2011-01-05 16:50:30",
+"type": "comment",
+"content": "que impresionante!!!!!!!!!!!!!!!!!!!estaria bueno vivir en esa torre",
+"children": [
+{
+"id": 6577,
+"parent": 6342,
+"author": "marbelis",
+"author_url": "",
+"date": "2011-05-10 10:31:22",
+"type": "comment",
+"content": "q grande",
+"children": [],
+"date_display": "10 mayo 2011",
+"date_iso": "2011-05-10T10:31:22"
+},
+{
+"id": 6578,
+"parent": 6342,
+"author": "marbelis",
+"author_url": "",
+"date": "2011-05-10 10:32:26",
+"type": "comment",
+"content": "es impresionante",
+"children": [],
+"date_display": "10 mayo 2011",
+"date_iso": "2011-05-10T10:32:26"
+}
+],
+"date_display": "5 enero 2011",
+"date_iso": "2011-01-05T16:50:30"
+}
+]

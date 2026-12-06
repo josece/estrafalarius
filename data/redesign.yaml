@@ -1,0 +1,41 @@
+# Contenido curado del rediseño "Archivo vivo".
+# Solo afecta lo que se muestra en la home/archivo; no cambia URLs.
+# Rutas = RelPermalink de cada post.
+
+home:
+  # Primer destacado grande + 3 laterales. Vacío = se toman los más recientes.
+  featured: []
+
+# "Clásicos que siguen vigentes": elegidos a mano (Jose puede editar esta lista).
+evergreen_lead:
+  path: "/el-efecto-forer/"
+  image: "/wp-content/uploads/2008/12/screenshot11.png"
+  text: "Por qué creemos que un horóscopo o un test de personalidad “nos describe” aunque sea lo bastante vago para aplicarse a cualquiera. El experimento de Bertram Forer de 1948, explicado."
+evergreen:
+  - path: "/arbol-genealogico-de-los-lenguajes/"
+  - path: "/la-ilusion-de-la-botella/"
+  - path: "/teclas-inutiles/"
+evergreen_minis:
+  - "/cargador-universal-para-celulares-en-el-2012/"
+
+collections:
+  - title: "How-to y trucos"
+    text: "Guías prácticas"
+    url: "/category/howto/"
+    image: "/img/col-howto.jpg"
+  - title: "Gadgets que marcaron época"
+    text: "Del iPhone 3G a la Mi Band"
+    url: "/category/gadgets/"
+    image: "/img/col-gadgets.jpg"
+  - title: "Historia de la tecnología"
+    text: "View-Master, Windows 3.x, patentes"
+    url: "/category/historia/"
+    image: "/img/col-historia.jpg"
+  - title: "Mini-posts"
+    text: "Notas cortas, como un tweet"
+    url: "/category/mini-posts/"
+    plain: true
+
+# A partir de este año (inclusive hacia atrás) los posts muestran la nota
+# "Publicado en AAAA… Lo conservamos como parte del archivo".
+context_until_year: 2013

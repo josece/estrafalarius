@@ -1,0 +1,29 @@
+{{/* Tweet-like inline mini-post for list pages. Permalink is the # link. (partial de infra, solo re-estilizado) */}}
+{{- $key := .File.BaseFileName -}}
+{{- $n := 0 -}}
+{{- if os.FileExists "data/comment_totals.json" -}}
+  {{- $n = index (os.ReadFile "data/comment_totals.json" | transform.Unmarshal) $key | default 0 | int -}}
+{{- end -}}
+<article class="mini-post">
+  <div class="mini-head">
+    <div class="avatar" aria-hidden="true">Es</div>
+    <div class="mini-who">
+      <b>Estrafalarius <span class="mini-kind">· mini-post</span></b>
+      <span class="mini-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ partial "fecha.html" .Date }}</time>
+        {{- with .Params.category_paths -}}
+          {{- range $i, $c := . -}}
+            {{- if ne $c "/category/mini-posts/" }}
+               <span class="sep">·</span> <a class="mini-cat" href="{{ $c }}">{{ index $.Params.categories $i }}</a>
+            {{- end -}}
+          {{- end -}}
+        {{- end }}
+        {{ partial "ever.html" . }}
+      </span>
+    </div>
+    <a class="mini-hash" href="{{ .RelPermalink }}" title="{{ .Title }}" aria-label="Ver el mini-post: {{ .Title }}">#{{ if gt $n 0 }} <small>{{ $n }}</small>{{ end }}</a>
+  </div>
+  <div class="mini-content">
+    {{ .Content }}
+  </div>
+</article>

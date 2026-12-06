@@ -1,0 +1,26 @@
+[
+{
+"id": 2056,
+"parent": 0,
+"author": "Joel",
+"author_url": "http://www.siscti.com",
+"date": "2008-10-20 14:28:39",
+"type": "comment",
+"content": "creo que te referias a diagrama de Venn...<br>(mate discretas y proba)",
+"children": [],
+"date_display": "20 octubre 2008",
+"date_iso": "2008-10-20T14:28:39"
+},
+{
+"id": 2057,
+"parent": 0,
+"author": "José Calleja",
+"author_url": "http://estrafalarius.com/author/josece",
+"date": "2008-10-20 14:54:15",
+"type": "comment",
+"content": "<a href=\"#comment-2056\" rel=\"nofollow noopener\">@Joel:</a> mhmm nope, de hecho estuve a nada de poner \"Venn\", pero según las definiciones \nhttp://en.wikipedia.org/wiki/Venn_Diagram\nhttp://en.wikipedia.org/wiki/Euler_diagram\n\nUn diagrama de Euler es el que muestra la inclusión, el de Venn las intersecciones.",
+"children": [],
+"date_display": "20 octubre 2008",
+"date_iso": "2008-10-20T14:54:15"
+}
+]

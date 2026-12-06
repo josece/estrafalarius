@@ -1,0 +1,8 @@
+{{- $p := . -}}
+{{- if gt $p.TotalPages 1 }}
+<nav class="pagination" aria-label="Paginación">
+  {{- if gt $p.PageNumber 1 }}<a class="prev" href="{{ $p.Prev.URL }}">« Anteriores</a>{{ end }}
+  <span class="pinfo">Página {{ $p.PageNumber }} de {{ $p.TotalPages }}</span>
+  {{- if $p.HasNext }}<a class="next" href="{{ $p.Next.URL }}">Siguientes »</a>{{ end }}
+</nav>
+{{- end }}

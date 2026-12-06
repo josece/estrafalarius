@@ -1,0 +1,42 @@
+{{ printf "<%s>\n" "?xml version=\"1.0\" encoding=\"UTF-8\"?" | safeHTML -}}
+{{- $pages := slice -}}
+{{- if eq .Params.archive_type "category" -}}
+  {{- $u := .RelPermalink -}}
+  {{- range where site.RegularPages "Section" "posts" }}{{ if in (.Params.category_paths | default slice) $u }}{{ $pages = $pages | append . }}{{ end }}{{ end -}}
+{{- else if eq .Params.archive_type "tag" -}}
+  {{- range where site.RegularPages "Section" "posts" }}{{ if in (.Params.tag_slugs | default slice) $.Params.term_name }}{{ $pages = $pages | append . }}{{ end }}{{ end -}}
+{{- else if eq .Params.archive_type "author" -}}
+  {{- range where site.RegularPages "Section" "posts" }}{{ if in (.Params.authors | default slice) $.Params.term_name }}{{ $pages = $pages | append . }}{{ end }}{{ end -}}
+{{- else -}}
+  {{- $pages = where site.RegularPages "Section" "posts" -}}
+{{- end -}}
+{{- $pages = sort $pages "Date" "desc" -}}
+{{- $limit := site.Config.Services.RSS.Limit -}}
+{{- if ge $limit 0 }}{{ $pages = $pages | first $limit }}{{ end -}}
+<rss version="2.0"
+	xmlns:content="http://purl.org/rss/1.0/modules/content/"
+	xmlns:dc="http://purl.org/dc/elements/1.1/"
+	xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+	<title>{{ if .IsHome }}{{ site.Title }}{{ else }}{{ printf "%s » %s" .Title site.Title }}{{ end }}</title>
+	<link>{{ .Permalink }}</link>
+	<description>{{ site.Params.description }}</description>
+	<language>es-MX</language>
+	{{ range $pages }}
+	<item>
+		<title>{{ .Title }}</title>
+		<link>{{ .Permalink }}</link>
+		<pubDate>{{ .Date.Format "Mon, 02 Jan 2006 15:04:05 -0700" }}</pubDate>
+		{{- with .Params.author }}
+		<dc:creator>{{ . }}</dc:creator>
+		{{- end }}
+		<guid isPermaLink="false">{{ .Permalink }}</guid>
+		<description>{{ .Params.description | html }}</description>
+		{{- range .Params.categories }}
+		<category>{{ . }}</category>
+		{{- end }}
+		<content:encoded>{{ printf "<![CDATA[%s]]>" .Content | safeHTML }}</content:encoded>
+	</item>
+	{{ end }}
+</channel>
+</rss>

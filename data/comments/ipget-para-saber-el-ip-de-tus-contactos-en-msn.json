@@ -1,0 +1,147 @@
+[
+{
+"id": 590,
+"parent": 0,
+"author": "Conce",
+"author_url": "",
+"date": "2007-11-21 10:19:40",
+"type": "comment",
+"content": "Me gustaria saber como funciona el IP Get, tengo el script instalado pero no consigo sacar nada en claro, y en otros foros dicen q la ip obtenida es la ip de la conexion no la del ordenador remoto, quisiera saber como se utiliza el script y como averiguar cual es la ip que busco, solo teniendo una conversacion abierta?..<br><br>Por favor explikenme todo si pueden.<br><br>Gracias.",
+"children": [],
+"date_display": "21 noviembre 2007",
+"date_iso": "2007-11-21T10:19:40"
+},
+{
+"id": 982,
+"parent": 0,
+"author": "pedro",
+"author_url": "",
+"date": "2008-03-27 13:20:59",
+"type": "comment",
+"content": "despues de un rato ya me funciona ,ahora la cuestion es  que en la mayoria no encuentra la ruta especifica",
+"children": [],
+"date_display": "27 marzo 2008",
+"date_iso": "2008-03-27T13:20:59"
+},
+{
+"id": 1475,
+"parent": 0,
+"author": "Yerko",
+"author_url": "",
+"date": "2008-08-10 15:58:26",
+"type": "comment",
+"content": "Hace un tiempo e estado probando averiguar la IP de un contacto del MSN, de diferentes formas si lograr el éxito ( tampoco con IPGet )<br><br>Pero e concluido que la IP que obtengo en todos estos métodos es la IP de un servidor ( casi siempre de EEUU ) lo que me hace pensar que las comunicaciones pasan por este servidor y luego al destino, lo que aria imposible obtener la IP real de mi contacto :(<br><br>Me quedo atento a sus comentarios al respecto",
+"children": [
+{
+"id": 2685,
+"parent": 1475,
+"author": "nicolas",
+"author_url": "",
+"date": "2009-01-15 15:43:17",
+"type": "comment",
+"content": "hola como andas?, sabes que coinsido con tu teoria acerca de las comunicaciones con el msn, he intentado de todo, probe muchas herramientas, ultimamente probe p0f sobre una plataforma linux y nada siempre el mismo resultado, si te interesa enviame un correo con tu msn y charlamos sobre el tema.<br><br>desde ya te mando un gran saludo desde Arg, Buenos Aires.<br><br>Nicolas.",
+"children": [],
+"date_display": "15 enero 2009",
+"date_iso": "2009-01-15T15:43:17"
+}
+],
+"date_display": "10 agosto 2008",
+"date_iso": "2008-08-10T15:58:26"
+},
+{
+"id": 1544,
+"parent": 0,
+"author": "moidixmoix",
+"author_url": "",
+"date": "2008-08-20 21:14:05",
+"type": "comment",
+"content": "ps io lo tengo instalado pero no pasa nada cuando lo activo<br><br>respuestas<br>a:[email redacted]<br>por favor<br>graciasss",
+"children": [],
+"date_display": "20 agosto 2008",
+"date_iso": "2008-08-20T21:14:05"
+},
+{
+"id": 2724,
+"parent": 0,
+"author": "CROW",
+"author_url": "",
+"date": "2009-02-07 07:51:12",
+"type": "comment",
+"content": "shh callense manga de lammers para q puta quieren la ip si no saben conseguir una puta ip menos van a poder meterle un hack a la victima... dejense de joder y ponganse a leer un poco",
+"children": [],
+"date_display": "7 febrero 2009",
+"date_iso": "2009-02-07T07:51:12"
+},
+{
+"id": 2833,
+"parent": 0,
+"author": "linuxfer",
+"author_url": "http://,,,,,,",
+"date": "2009-04-05 14:15:42",
+"type": "comment",
+"content": "jajajaja y ese que hack le queres meter vos??? jajajaja lammersillo",
+"children": [],
+"date_display": "5 abril 2009",
+"date_iso": "2009-04-05T14:15:42"
+},
+{
+"id": 3002,
+"parent": 0,
+"author": "alexia",
+"author_url": "",
+"date": "2009-07-03 15:23:53",
+"type": "comment",
+"content": "con respecto al ipget es extraño mi sistema no lo reconoce solo me me funciono una vez y luego dejo de hacerlo ingreso al sistem logs y veo solo la ip de un amigo de mis otros contactos no reacciona alguien me podria orientar.. gracias",
+"children": [],
+"date_display": "3 julio 2009",
+"date_iso": "2009-07-03T15:23:53"
+},
+{
+"id": 3005,
+"parent": 0,
+"author": "mauro",
+"author_url": "",
+"date": "2009-07-06 00:47:47",
+"type": "comment",
+"content": "me gustaria saber si alguien entiende el significado del primero de los numeros (engre llaves {ip}  )  ya q sospecho q esta tal DEBXXX y CAMXXX son la misma persona... estos son los numeros obtenidos por el ipget en tiempos diferentes... me gustaria saber si alguien podria decirme si se trata de la misma persona... grax<br><br>-[email redacted];{0vd847kd-1c86-47bd-b0eb-848afae13dfb} : [ip redacted]<br><br>-[email redacted];{0vd847kd-1c86-47bd-b0eb-848afae13dfb} : [ip redacted]",
+"children": [],
+"date_display": "6 julio 2009",
+"date_iso": "2009-07-06T00:47:47"
+},
+{
+"id": 3006,
+"parent": 0,
+"author": "mauro",
+"author_url": "",
+"date": "2009-07-06 00:48:43",
+"type": "comment",
+"content": "no coincide el ip pero si el numero entre llaves...",
+"children": [],
+"date_display": "6 julio 2009",
+"date_iso": "2009-07-06T00:48:43"
+},
+{
+"id": 3341,
+"parent": 0,
+"author": "SaKura",
+"author_url": "",
+"date": "2009-09-02 18:12:11",
+"type": "comment",
+"content": "Antes que nada buenas tarde, noches, dias.. pues bn yo tengo un problema.. puede instalar el ipget pero solo m da una misma ip de estados unidos..creo q si coincido con varios chavos de aki sobre q pasa por otro servidor para las conversaciones.. pero...<br>lo interesante q solo una vz m dio la ip correcta.. de hecho m da la ip de un contacto bn.. no sabran a q se deba..por a mi m aparecen varias ip en una sola ventana  =S... grax.. espero comentarios =D",
+"children": [],
+"date_display": "2 septiembre 2009",
+"date_iso": "2009-09-02T18:12:11"
+},
+{
+"id": 5474,
+"parent": 0,
+"author": "jesus alfonso",
+"author_url": "",
+"date": "2010-04-26 15:31:01",
+"type": "comment",
+"content": "e pasame tel archivo por msn [email redacted] lo mas rapido posible porfas",
+"children": [],
+"date_display": "26 abril 2010",
+"date_iso": "2010-04-26T15:31:01"
+}
+]

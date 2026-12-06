@@ -1,0 +1,38 @@
+[
+{
+"id": 16,
+"parent": 0,
+"author": "Erik Briones",
+"author_url": "",
+"date": "2007-05-16 22:40:32",
+"type": "comment",
+"content": "Gracias, por el link<br><br>Saludos",
+"children": [],
+"date_display": "16 mayo 2007",
+"date_iso": "2007-05-16T22:40:32"
+},
+{
+"id": 808,
+"parent": 0,
+"author": "Daniel Velazquez",
+"author_url": "http://guglitnl.org",
+"date": "2008-02-05 01:31:27",
+"type": "comment",
+"content": "Pensé que la razón era que las gasolineras podrían comportarse erroneamente por la incompatibilidad electromagnética.<br>Igual no creo que se haya prendido por el cel.",
+"children": [],
+"date_display": "5 febrero 2008",
+"date_iso": "2008-02-05T01:31:27"
+},
+{
+"id": 1492,
+"parent": 0,
+"author": "angel alfredo",
+"author_url": "",
+"date": "2008-08-13 23:00:12",
+"type": "comment",
+"content": "jeje pss se be interesante<br>el experimento jeje<br>lo boi a intentar aser aber<br>si es sierto o es pura<br>fantasia jejeje",
+"children": [],
+"date_display": "13 agosto 2008",
+"date_iso": "2008-08-13T23:00:12"
+}
+]

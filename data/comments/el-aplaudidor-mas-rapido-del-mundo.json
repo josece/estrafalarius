@@ -1,0 +1,38 @@
+[
+{
+"id": 615,
+"parent": 0,
+"author": "Sejo Magno",
+"author_url": "http://www.sejomagno.com",
+"date": "2007-11-26 20:05:15",
+"type": "comment",
+"content": "No ma, está cañón",
+"children": [],
+"date_display": "26 noviembre 2007",
+"date_iso": "2007-11-26T20:05:15"
+},
+{
+"id": 652,
+"parent": 0,
+"author": "manu",
+"author_url": "",
+"date": "2007-12-07 15:54:14",
+"type": "comment",
+"content": "jajaja, muy bueno!",
+"children": [],
+"date_display": "7 diciembre 2007",
+"date_iso": "2007-12-07T15:54:14"
+},
+{
+"id": 3053,
+"parent": 0,
+"author": "rricardo",
+"author_url": "http://TABASCO",
+"date": "2009-07-28 13:32:59",
+"type": "comment",
+"content": "esta chido quera pido",
+"children": [],
+"date_display": "28 julio 2009",
+"date_iso": "2009-07-28T13:32:59"
+}
+]

@@ -1,0 +1,38 @@
+[
+{
+"id": 102,
+"parent": 0,
+"author": "Nina",
+"author_url": "",
+"date": "2007-06-21 20:11:37",
+"type": "comment",
+"content": "Creo que deberían hacer que sus links se abran en pestañas/ventanas nuevas... en lo personal me parece más cómodo que tener que hacerlo yo.",
+"children": [],
+"date_display": "21 junio 2007",
+"date_iso": "2007-06-21T20:11:37"
+},
+{
+"id": 6906,
+"parent": 0,
+"author": "carlos",
+"author_url": "",
+"date": "2012-01-16 14:32:04",
+"type": "comment",
+"content": "el mundo no se acaba en el 2060 sino que en el 2220",
+"children": [],
+"date_display": "16 enero 2012",
+"date_iso": "2012-01-16T14:32:04"
+},
+{
+"id": 6907,
+"parent": 0,
+"author": "carlos",
+"author_url": "",
+"date": "2012-01-16 14:32:40",
+"type": "comment",
+"content": "si quieren mas informacion preguntenme",
+"children": [],
+"date_display": "16 enero 2012",
+"date_iso": "2012-01-16T14:32:40"
+}
+]

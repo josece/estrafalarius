@@ -1,0 +1,19 @@
+{{- /* Agrupa años del archivo: 2009–2013 y 2020–2021 en un solo bloque. Devuelve slice de dict {label, href, years, n} */ -}}
+{{- $all := where site.RegularPages "Section" "posts" -}}
+{{- $years := slice -}}
+{{- range $all }}{{ $y := .Date.Format "2006" }}{{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}{{ end -}}
+{{- $years = sort $years -}}
+{{- $groups := slice -}}
+{{- $seen := slice -}}
+{{- range $years -}}
+  {{- $y := . }}{{ $yi := int . -}}
+  {{- $label := $y -}}
+  {{- if and (ge $yi 2009) (le $yi 2013) }}{{ $label = "2009–2013" }}{{ else if and (ge $yi 2020) (le $yi 2099) }}{{ $label = "2020…" }}{{ end -}}
+  {{- if not (in $seen $label) -}}
+    {{- $seen = $seen | append $label -}}
+    {{- $ys := slice -}}{{- $n := 0 -}}
+    {{- range $years }}{{ $zi := int . }}{{ $l2 := . }}{{ if and (ge $zi 2009) (le $zi 2013) }}{{ $l2 = "2009–2013" }}{{ else if and (ge $zi 2020) (le $zi 2099) }}{{ $l2 = "2020…" }}{{ end }}{{ if eq $l2 $label }}{{ $ys = $ys | append . }}{{ $n = add $n (len (where $all "Date.Year" $zi)) }}{{ end }}{{ end -}}
+    {{- $groups = $groups | append (dict "label" $label "href" (printf "/%s/" (index $ys 0)) "years" $ys "n" $n) -}}
+  {{- end -}}
+{{- end -}}
+{{- return $groups -}}

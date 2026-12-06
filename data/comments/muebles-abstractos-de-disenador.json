@@ -1,0 +1,38 @@
+[
+{
+"id": 2700,
+"parent": 0,
+"author": "Juan",
+"author_url": "http://www.muebles-de-madera.com",
+"date": "2009-01-25 10:14:29",
+"type": "comment",
+"content": "Me parece muy interesante y atipico este reportaje sobre todo para nosotros los que trabajamos con este tipo de material",
+"children": [],
+"date_display": "25 enero 2009",
+"date_iso": "2009-01-25T10:14:29"
+},
+{
+"id": 2754,
+"parent": 0,
+"author": "julio",
+"author_url": "http://www.botes-inflables.com",
+"date": "2009-03-05 21:48:49",
+"type": "comment",
+"content": "me encantaron por su diferencia tienen movimiento , se ven de buena calidad y sobre todo tiene color esto diseños estan increibles.",
+"children": [],
+"date_display": "5 marzo 2009",
+"date_iso": "2009-03-05T21:48:49"
+},
+{
+"id": 3022,
+"parent": 0,
+"author": "pepe",
+"author_url": "",
+"date": "2009-07-15 19:49:50",
+"type": "comment",
+"content": "Por que abstracto?,lo abstracto es algo que no existe que no tiene comparación con algo real yo lo llamaria surrealista .",
+"children": [],
+"date_display": "15 julio 2009",
+"date_iso": "2009-07-15T19:49:50"
+}
+]

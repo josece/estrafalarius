@@ -1,0 +1,4 @@
+{{- /* "hace N años" (calculado al construir el sitio) — solo se usa en la cabecera del post */ -}}
+{{- $y := sub now.Year .Year -}}
+{{- if lt (add (mul (int now.Month) 100) now.Day) (add (mul (int .Month) 100) .Day) }}{{ $y = sub $y 1 }}{{ end -}}
+{{- if ge $y 1 }}hace {{ $y }} {{ if eq $y 1 }}año{{ else }}años{{ end }}{{ end -}}

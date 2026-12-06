@@ -1,0 +1,39 @@
+[
+{
+"id": 1099,
+"parent": 0,
+"author": "Gerardo",
+"author_url": "",
+"date": "2008-05-17 02:11:14",
+"type": "comment",
+"content": "muy muyy bueno...",
+"children": [],
+"date_display": "17 mayo 2008",
+"date_iso": "2008-05-17T02:11:14"
+},
+{
+"id": 1105,
+"parent": 0,
+"author": "Sephirot Unknown",
+"author_url": "",
+"date": "2008-05-20 00:19:49",
+"type": "comment",
+"content": "Asi o mas &quot;Marketing&quot; para apple?<br><br>Mira que llegar a hasta estos extremos es bajo hasta para Microsoft...",
+"children": [
+{
+"id": 2851,
+"parent": 1105,
+"author": "Carlos",
+"author_url": "",
+"date": "2009-04-13 09:59:51",
+"type": "comment",
+"content": "pero es verdad, despues de todo microsoft es una copia mal hecha de apple, por eso falla tanto",
+"children": [],
+"date_display": "13 abril 2009",
+"date_iso": "2009-04-13T09:59:51"
+}
+],
+"date_display": "20 mayo 2008",
+"date_iso": "2008-05-20T00:19:49"
+}
+]

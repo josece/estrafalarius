@@ -1,0 +1,65 @@
+wget http://debs.peadrop.com/DD385D79.gpg -O- | apt-key add -
+wget http://hendrik.kaju.pri.ee/ubuntu/F854AFD7.gpg -O- | apt-key add -
+wget http://repository.debuntu.org/GPG-Key-chantra.txt -quiet -O - | apt-key add -
+wget http://debian.cafuego.net/969F3F57.gpg -O- | apt-key add -
+wget http://ubuntu.uni-klu.ac.at/uniklu-debuild.pub | apt-key add uniklu-debuild.pub
+
+GPG key-file: http://archive.czessi.net/ubuntu/kczessi.gpg | apt-key add kczessi.gpg
+GPG key-file: http://www.geole.info/fileadmin/data/misc/geole.info-apt-key.gpg | apt-key add geole-apt-key.gpg
+
+gpg --keyserver subkeys.pgp.net -recv-keys 033431536A423791
+gpg --export --armor 033431536A423791 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 2A5E3A5A52ABFCB1
+gpg --export --armor 2A5E3A5A52ABFCB1 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys BC40ED2499419355
+gpg --export --armor BC40ED2499419355 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 9CFD7AEA3C6489CB
+gpg --export --armor 9CFD7AEA3C6489CB | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys A278DF5EE8BDA4E3
+gpg --export --armor A278DF5EE8BDA4E3 | apt-key add -
+
+gpg -keyserver subkeys.pgp.net --recv-keys 3C33E735F854AFD7
+gpg --export --armor 3C33E735F854AFD7 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 580E2519969F3F57
+gpg --export --armor 580E2519969F3F57 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 4C8BC4C880DF6D58
+gpg --export --armor 4C8BC4C880DF6D58 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 2A5E3A5A52ABFCB1
+gpg --export --armor 2A5E3A5A52ABFCB1 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys A714EB87D1B1F415
+gpg --export --armor A714EB87D1B1F415 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 2A5E3A5A52ABFCB1
+gpg --export --armor 2A5E3A5A52ABFCB1 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 8CC68B397E2E4741
+gpg --export --armor 8CC68B397E2E4741 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 2D6CFB44DD800CD9
+gpg --export --armor 2D6CFB44DD800CD9 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 223020C2A7C6F0DF
+gpg --export --armor 223020C2A7C6F0DF | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 6CFB8719887D9FD2
+gpg --export --armor 6CFB8719887D9FD2 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 49A120FD1135D466
+gpg --export --armor 49A120FD1135D466 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys FC0A1CC62F306651
+gpg --export --armor FC0A1CC62F306651 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-keys 4C8BC4C880DF6D58
+gpg --export --armor 4C8BC4C880DF6D58 | apt-key add -
+
+gpg --keyserver subkeys.pgp.net --recv-key 6A423791
+gpg --export --armor 6A423791| apt-key add -

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>{{ partial "head.html" . }}</head>
+<body class="home">
+{{ partial "header.html" . }}
+<main class="wrap main">
+  <section class="intro">
+    <h1>Estrafalarius in English</h1>
+    <p>A selection of our most-discussed posts, translated.</p>
+  </section>
+  <section class="section en-grid" aria-label="Posts in English">
+    <div class="grid grid-3">{{ range sort .Pages "Date" "desc" }}{{ partial "card.html" . }}{{ end }}</div>
+  </section>
+</main>
+{{ partial "footer.html" . }}
+</body>
+</html>

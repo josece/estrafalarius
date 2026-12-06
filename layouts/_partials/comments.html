@@ -1,0 +1,17 @@
+{{- $key := .File.BaseFileName -}}
+{{- $path := printf "data/comments/%s.json" $key -}}
+{{- if os.FileExists $path -}}
+{{- $comments := os.ReadFile $path | transform.Unmarshal -}}
+{{- $total := index (os.ReadFile "data/comment_totals.json" | transform.Unmarshal) $key | default 0 | int -}}
+<details class="comments" id="comments">
+  <summary>
+    <span class="c-title">{{ if eq $total 1 }}1 comentario{{ else }}{{ $total }} comentarios{{ end }}</span>
+    <span class="c-sub">Archivo de lectores · {{ .Date.Format "2006" }}</span>
+    {{ partial "icons.html" "chev" }}
+  </summary>
+  <ol class="comment-list c-list">
+    {{- range $comments }}{{ partial "comment.html" . }}{{ end }}
+  </ol>
+  <p class="comments-closed c-closed">Los comentarios están cerrados. Esta es una copia de archivo.</p>
+</details>
+{{- end -}}

@@ -1,0 +1,63 @@
+[
+{
+"id": 2710,
+"parent": 0,
+"author": "Bernardo Charles",
+"author_url": "http://berna53.hi5.com",
+"date": "2009-01-29 15:48:01",
+"type": "comment",
+"content": "quiero una mac!!!<br>snif snif snif..",
+"children": [],
+"date_display": "29 enero 2009",
+"date_iso": "2009-01-29T15:48:01"
+},
+{
+"id": 2876,
+"parent": 0,
+"author": "Reed",
+"author_url": "",
+"date": "2009-04-27 16:51:09",
+"type": "comment",
+"content": "Msi Wind Rulz, bien customizado Mac OSx Funciona , muy bien .",
+"children": [],
+"date_display": "27 abril 2009",
+"date_iso": "2009-04-27T16:51:09"
+},
+{
+"id": 3246,
+"parent": 0,
+"author": "Shainy",
+"author_url": "",
+"date": "2009-08-20 23:08:26",
+"type": "comment",
+"content": "[quote] si no cuentan con un lector de discos externo se deberá poner en una memoria USB de al menos 4GB, y hacerla booteable.[/quote]<br><br>perdon por la ignorancia, pero ¿como logro hacer la usb booteable?",
+"children": [
+{
+"id": 3292,
+"parent": 3246,
+"author": "dimebag",
+"author_url": "",
+"date": "2009-08-27 00:44:27",
+"type": "comment",
+"content": "He intentado bootear desde un pendrive pero queda en negro y no botea. La imagen esta buena pq la probe quemandola en un dvd y boteando desde otro pc.",
+"children": [],
+"date_display": "27 agosto 2009",
+"date_iso": "2009-08-27T00:44:27"
+}
+],
+"date_display": "20 agosto 2009",
+"date_iso": "2009-08-20T23:08:26"
+},
+{
+"id": 3443,
+"parent": 0,
+"author": "alderan21",
+"author_url": "",
+"date": "2009-09-15 17:44:09",
+"type": "comment",
+"content": "Felicitaciones, bastante bueno y facil de entender. Le acabo de instalar Mac a mi MSI WIND (OSx hecho para el msi, el de arriba). Tengo problemas para botear el xp, darwin no me reconoce la particion de xp. ¿Como vuelvo a botear xp?. Segundo como configuro la utilidad RALINK, me aparece como ethernet2 ¿como configuro la ethernet, en detalle por fa, paso a paso. Tengo una conexion PPPoE por cable telefonico, conectada a un AP (wi fi. La utilidad me conecta la wifi, intensidad de la señal, pero no puedo conectar, configurar. No me conecta el navegador. HELP PLIS",
+"children": [],
+"date_display": "15 septiembre 2009",
+"date_iso": "2009-09-15T17:44:09"
+}
+]

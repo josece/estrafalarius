@@ -1,0 +1,75 @@
+[
+{
+"id": 4085,
+"parent": 0,
+"author": "gloria",
+"author_url": "",
+"date": "2009-11-14 20:37:43",
+"type": "comment",
+"content": "es una pieza unica , me conmueve el diseño y el anillo en si, es un sueño, me gustaria un par asi para mi boda quizas algun dia",
+"children": [],
+"date_display": "14 noviembre 2009",
+"date_iso": "2009-11-14T20:37:43"
+},
+{
+"id": 6904,
+"parent": 0,
+"author": "alejandra",
+"author_url": "",
+"date": "2012-01-16 00:50:57",
+"type": "comment",
+"content": "hola donde puedo conseguir este anillo? y costo",
+"children": [],
+"date_display": "16 enero 2012",
+"date_iso": "2012-01-16T00:50:57"
+},
+{
+"id": 6929,
+"parent": 0,
+"author": "ester",
+"author_url": "",
+"date": "2012-02-26 23:15:42",
+"type": "comment",
+"content": "este anillo es espantoso nadie se lo pondria parece una truerca fea",
+"children": [
+{
+"id": 7003,
+"parent": 6929,
+"author": "federico",
+"author_url": "",
+"date": "2012-07-16 22:52:20",
+"type": "comment",
+"content": "sabes eres una mujer de que no tienes gusto, no sabes marcar diferencia.",
+"children": [],
+"date_display": "16 julio 2012",
+"date_iso": "2012-07-16T22:52:20"
+}
+],
+"date_display": "26 febrero 2012",
+"date_iso": "2012-02-26T23:15:42"
+},
+{
+"id": 7040,
+"parent": 0,
+"author": "yovana",
+"author_url": "",
+"date": "2012-11-11 23:04:46",
+"type": "comment",
+"content": "hola tengo una inquietud : como se entralazan entresi si mis dedos son muchisimos mas delgados que el de mi prometido. espero pronta respuesta<br>y que costo tienen, me encanto...",
+"children": [],
+"date_display": "11 noviembre 2012",
+"date_iso": "2012-11-11T23:04:46"
+},
+{
+"id": 7423,
+"parent": 0,
+"author": "Martha",
+"author_url": "",
+"date": "2014-02-24 22:38:23",
+"type": "comment",
+"content": "Hola donde los puedo comprar ???",
+"children": [],
+"date_display": "24 febrero 2014",
+"date_iso": "2014-02-24T22:38:23"
+}
+]

@@ -1,0 +1,18 @@
+{{- $all := where site.RegularPages "Section" "posts" -}}
+<footer class="site-footer" data-pagefind-ignore id="footer">
+  <div class="wrap foot">
+    <div>
+      <a class="logo" href="/" rel="home">
+        <img class="logo-dark" src="{{ site.Params.logo }}" width="400" height="52" alt="{{ site.Title }}" loading="lazy">
+        <img class="logo-light" src="/img/logo-light.png" width="400" height="52" alt="" aria-hidden="true" loading="lazy">
+      </a>
+      <p>Tecnología, gadgets y curiosidades desde 2007. {{ len $all }} artículos en archivo.</p>
+    </div>
+    <div><h3>Explorar</h3><ul><li><a href="/2008/">Archivo por año</a></li><li><a href="/category/destacados/">Destacados</a></li><li><a href="/category/mini-posts/">Mini-posts</a></li><li><a href="/buscar/">Buscar</a></li></ul></div>
+    <div><h3>Temas</h3><ul><li><a href="/category/tecnologia/">Tecnología</a></li><li><a href="/category/gadgets/">Gadgets</a></li><li><a href="/category/apple/">Apple</a></li><li><a href="/category/internet/">Internet</a></li></ul></div>
+    <div><h3>Seguir</h3><ul><li><a href="/feed/">RSS</a></li>
+      {{- range site.Params.social }}{{ if or (eq .name "youtube") (eq .name "facebook") }}<li><a href="{{ .url }}" rel="noopener">{{ if eq .name "youtube" }}YouTube{{ else }}Facebook{{ end }}</a></li>{{ end }}{{ end }}
+      <li><a href="/sitemap.xml">Mapa del sitio</a></li></ul></div>
+  </div>
+</footer>
+{{ partial "scripts.html" . }}

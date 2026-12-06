@@ -1,0 +1,101 @@
+{{- $isMini := in (.Params.category_paths | default slice) "/category/mini-posts/" -}}
+{{- $key := .File.BaseFileName -}}
+{{- $ctotal := 0 -}}
+{{- if os.FileExists "data/comment_totals.json" }}{{ $ctotal = index (os.ReadFile "data/comment_totals.json" | transform.Unmarshal) $key | default 0 | int }}{{ end -}}
+{{- $hasComments := os.FileExists (printf "data/comments/%s.json" $key) -}}
+{{- $toc := .TableOfContents -}}
+{{- $toc = replaceRE `(?s)^\s*<nav id="TableOfContents">\s*(?:<ul>\s*<li>\s*)?` "" $toc -}}
+{{- $toc = replaceRE `(?s)(?:\s*</li>\s*</ul>)?\s*</nav>\s*$` "" $toc -}}
+{{- $tocCount := 0 -}}
+{{- range findRE `(?i)<a\s` $toc 1000 }}{{ $tocCount = add $tocCount 1 }}{{ end -}}
+{{- $hasToc := and (not $isMini) (ge $tocCount 2) -}}
+{{- $en := .Params.lang_en -}}
+{{- $enPage := site.GetPage (printf "/en/%s" .File.BaseFileName) -}}
+<!doctype html>
+<html lang="{{ if $en }}en{{ else }}es-MX{{ end }}">
+<head>{{ partial "head.html" . }}{{ if $en }}
+<link rel="alternate" hreflang="es" href="{{ absURL .Params.es_url }}">
+<link rel="alternate" hreflang="en" href="{{ .Permalink }}">{{ else if and $enPage (eq $enPage.Section "en") }}
+<link rel="alternate" hreflang="es" href="{{ .Permalink }}">
+<link rel="alternate" hreflang="en" href="{{ $enPage.Permalink }}">{{ end }}</head>
+<body class="single{{ if $isMini }} single-mini{{ end }}">
+{{ partial "header.html" . }}
+<main class="wrap main">
+  <div class="post-shell{{ if not $hasToc }} no-toc{{ end }}">
+  <article class="post">
+    <div data-pagefind-body>
+      <header class="post-head">
+        <div class="meta-top">
+          {{- with .Params.category_paths }}{{ range $i, $c := . }}{{ if $i }} <span class="sep">·</span> {{ end }}<a class="chip" href="{{ $c }}">{{ index $.Params.categories $i }}</a>{{ end }}{{ end }}
+          <span data-pagefind-ignore>{{ partial "stamp.html" (dict "ctx" . "ago" true) }}</span>
+          {{ partial "ever.html" . }}
+        </div>
+        <h1 class="post-title">{{ .Title }}</h1>{{ if $en }}
+        <p class="lang-switch" data-pagefind-ignore><a href="{{ .Params.es_url }}" hreflang="es">Leer en español</a></p>{{ else if and $enPage (eq $enPage.Section "en") }}
+        <p class="lang-switch" data-pagefind-ignore><a href="{{ $enPage.RelPermalink }}" hreflang="en">Read in English</a></p>{{ end }}
+        <div class="byline" data-pagefind-ignore>
+          {{- with .Params.author }}<div class="avatar" aria-hidden="true" data-pagefind-ignore>{{ upper (substr . 0 2) }}</div><span>Por <b>{{ . }}</b></span>{{ end }}
+          {{- if not $isMini }}<span>·</span><span>{{ .ReadingTime }} min de lectura</span>{{ end }}
+          {{- if $hasComments }}<span>·</span><a href="#comments">{{ if eq $ctotal 1 }}1 comentario{{ else }}{{ $ctotal }} comentarios{{ end }}</a>{{ end }}
+        </div>
+        {{- $limit := hugo.Data.redesign.context_until_year | default 0 -}}
+        {{- $yr := .Date.Year -}}
+        {{- if and (gt $limit 0) (le $yr (int $limit)) }}
+        <aside class="context" data-pagefind-ignore>
+          {{ partial "icons.html" "clock" }}
+          <div>{{ with .Params.contexto }}{{ . | safeHTML }}{{ else }}<b>Publicado en {{ $yr }}.</b> Lo conservamos como parte del archivo: el texto original y la conversación de sus lectores.{{ end }}</div>
+        </aside>
+        {{- end }}
+      </header>
+
+      {{- if $hasToc }}
+      <details class="toc-mobile">
+        <summary>Contenido del artículo</summary>
+        {{ $toc | safeHTML }}
+      </details>
+      {{- end }}
+
+      {{- $fi := .Params.featured_image }}
+      {{- $bodyHasImg := or (strings.Contains (string .RawContent) "![") (strings.Contains (strings.ToLower (string .RawContent)) "<img") (strings.Contains (strings.ToLower (string .RawContent)) "<iframe") -}}
+      {{- if and $fi (not (in (string .RawContent) $fi)) (not $bodyHasImg) }}
+      <figure class="post-figure"><img src="{{ $fi }}" alt="{{ .Title }}" data-pagefind-meta="image[src]"></figure>
+      {{- else if $fi }}
+      <meta data-pagefind-meta="image[{{ $fi }}]">
+      {{- end }}
+      <div class="post-content prose">
+        {{ .Content }}
+      </div>
+      {{- with .Params.tags }}
+      <div class="post-tags">
+        {{- range $i, $t := . }}<a class="tag" href="/tag/{{ index $.Params.tag_slugs $i }}/">{{ $t }}</a>{{ end }}
+      </div>
+      {{- end }}
+    </div>
+    {{ partial "comments.html" . }}
+    <nav class="post-nav" aria-label="Anterior y siguiente">
+      {{- with .PrevInSection }}<a class="pn prev" href="{{ .RelPermalink }}"><span>← Anterior</span><b>{{ .Title }}</b></a>{{ else }}<span></span>{{ end }}
+      {{- with .NextInSection }}<a class="pn next" href="{{ .RelPermalink }}"><span>Siguiente →</span><b>{{ .Title }}</b></a>{{ end }}
+    </nav>
+  </article>
+  <aside class="side">
+    {{- if $hasToc }}
+    <nav class="toc" aria-label="Contenido del artículo">
+      <h2>En este artículo</h2>
+      {{ $toc | safeHTML }}
+    </nav>
+    {{- end }}
+    {{ partial "newsletter.html" (dict "compact" true) }}
+  </aside>
+  </div>
+
+  {{- $rel := where (.Site.RegularPages.Related .) "Section" .Section | first 3 }}
+  {{- with $rel }}
+  <section class="section related">
+    <div class="section-head"><div><h2>Relacionados</h2><p>Del mismo tema y de la misma época.</p></div></div>
+    <div class="grid grid-3">{{ range . }}{{ partial "card.html" . }}{{ end }}</div>
+  </section>
+  {{- end }}
+</main>
+{{ partial "footer.html" . }}
+</body>
+</html>

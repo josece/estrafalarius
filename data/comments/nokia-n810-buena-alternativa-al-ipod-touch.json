@@ -1,0 +1,39 @@
+[
+{
+"id": 6589,
+"parent": 0,
+"author": "carolina mendez",
+"author_url": "",
+"date": "2011-05-15 12:31:31",
+"type": "comment",
+"content": "hola necesito saber cual es el costo del celular nokian810 y en que parte de puebla(de mexico) lo venden porfa envienme la direccion.",
+"children": [
+{
+"id": 6594,
+"parent": 6589,
+"author": "Manuel",
+"author_url": "",
+"date": "2011-05-19 21:57:03",
+"type": "comment",
+"content": "Hola como estas? Me gustaría saber de donde sos?",
+"children": [],
+"date_display": "19 mayo 2011",
+"date_iso": "2011-05-19T21:57:03"
+},
+{
+"id": 6595,
+"parent": 6589,
+"author": "Manuel",
+"author_url": "",
+"date": "2011-05-19 22:01:50",
+"type": "comment",
+"content": "Necesito chat con chicas buena onda para ser amigos mi número de cel es 3751408501",
+"children": [],
+"date_display": "19 mayo 2011",
+"date_iso": "2011-05-19T22:01:50"
+}
+],
+"date_display": "15 mayo 2011",
+"date_iso": "2011-05-15T12:31:31"
+}
+]

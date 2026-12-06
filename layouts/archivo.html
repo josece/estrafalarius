@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es-MX">
+<head>{{ partial "head.html" . }}</head>
+<body class="archive">
+{{ partial "header.html" . }}
+<main class="wrap main">
+  {{- $type := .Params.archive_type }}
+  {{- $name := .Params.term_name }}
+  {{- $all := where site.RegularPages "Section" "posts" }}
+  {{- $pages := slice }}
+  {{- $label := "" }}
+  {{- if eq $type "category" }}
+    {{- $label = "Categoría" }}
+    {{- $u := .RelPermalink }}
+    {{- $tn := .Title }}
+    {{- range $all }}{{ if or (in (.Params.category_paths | default slice) $u) (in (.GetTerms "categories") $tn) }}{{ $pages = $pages | append . }}{{ end }}{{ end }}
+  {{- else if eq $type "tag" }}
+    {{- $label = "Etiqueta" }}
+    {{- $tn := .Title }}
+    {{- range $all }}{{ if or (in (.Params.tag_slugs | default slice) $name) (in (.GetTerms "tags") $tn) }}{{ $pages = $pages | append . }}{{ end }}{{ end }}
+  {{- else if eq $type "author" }}
+    {{- $label = "Autor" }}
+    {{- range $all }}{{ if in (.Params.authors | default slice) $name }}{{ $pages = $pages | append . }}{{ end }}{{ end }}
+  {{- else if eq $type "year" }}
+    {{- $label = "Archivo" }}
+    {{- range $all }}{{ if eq (.Date.Format "2006") $name }}{{ $pages = $pages | append . }}{{ end }}{{ end }}
+  {{- else if eq $type "month" }}
+    {{- $label = "Archivo" }}
+    {{- range $all }}{{ if eq (.Date.Format "2006/01") $name }}{{ $pages = $pages | append . }}{{ end }}{{ end }}
+  {{- end }}
+  {{- $pages = sort $pages "Date" "desc" }}
+  {{- $isDate := or (eq $type "year") (eq $type "month") -}}
+  {{- $curYear := "" -}}
+  {{- if eq $type "year" }}{{ $curYear = $name }}{{ else if eq $type "month" }}{{ $curYear = substr $name 0 4 }}{{ end -}}
+  <header class="archive-head">
+    <p class="eyebrow">{{ $label }}</p>
+    <h1>{{ .Title }}</h1>
+    {{- with .Description }}<p>{{ . }}</p>{{ else }}
+    <p>{{ len $pages }} {{ if eq (len $pages) 1 }}entrada{{ else }}entradas{{ end }}. Los mini-posts se leen completos aquí mismo; el <b>#</b> abre el mini-post.</p>{{ end }}
+    <nav class="year-nav" aria-label="Años">{{ partial "years.html" (dict "current" $curYear) }}</nav>
+    {{- if $isDate }}
+      {{- $monthsIn := slice -}}
+      {{- $ysrc := $pages -}}
+      {{- if eq $type "month" }}{{ $ysrc = slice }}{{ range $all }}{{ if eq (.Date.Format "2006") $curYear }}{{ $ysrc = $ysrc | append . }}{{ end }}{{ end }}{{ end -}}
+      {{- range $ysrc }}{{ $m := .Date.Format "01" }}{{ if not (in $monthsIn $m) }}{{ $monthsIn = $monthsIn | append $m }}{{ end }}{{ end -}}
+      {{- $monthsIn = sort $monthsIn -}}
+      {{- $mmap := dict "01" "ene" "02" "feb" "03" "mar" "04" "abr" "05" "may" "06" "jun" "07" "jul" "08" "ago" "09" "sep" "10" "oct" "11" "nov" "12" "dic" -}}
+      {{- $curMonth := "" }}{{ if eq $type "month" }}{{ $curMonth = substr $name 5 2 }}{{ end -}}
+    <div class="facets month-nav"><span class="lbl">Mes:</span>
+      {{- range $monthsIn }}<a class="tag" href="/{{ $curYear }}/{{ . }}/"{{ if eq . $curMonth }} aria-current="page"{{ end }}>{{ index $mmap . }}</a>{{ end }}
+    </div>
+    {{- end }}
+  </header>
+  {{- $pag := .Paginate $pages }}
+  {{- $ever := slice -}}
+  {{- range hugo.Data.redesign.evergreen }}{{ $ever = $ever | append .path }}{{ end -}}
+  {{- with hugo.Data.redesign.evergreen_lead }}{{ $ever = $ever | append .path }}{{ end -}}
+  {{- $everHere := slice -}}
+  {{- range $ever }}{{ $u := . }}{{ range $all }}{{ if and (eq .RelPermalink $u) (eq (.Date.Format "2006") $curYear) }}{{ $everHere = $everHere | append . }}{{ end }}{{ end }}{{ end -}}
+  <div class="archive-layout">
+    <div class="feed-col">
+      {{ partial "list.html" $pag.Pages }}
+      {{ partial "pagination.html" $pag }}
+    </div>
+    <aside class="archive-side">
+      {{- with $everHere }}
+      <div class="side-block">
+        <h2>Clásicos vigentes de {{ $curYear }}</h2>
+        <ul>
+          {{- range sort . "Date" "desc" }}<li><a href="{{ .RelPermalink }}">{{ .Title }}</a><span>{{ with .Params.categories }}{{ index . 0 }} · {{ end }}{{ partial "fecha.html" .Date }}</span></li>{{ end }}
+        </ul>
+      </div>
+      {{- end }}
+      {{- $minisHere := 0 -}}
+      {{- range $pages }}{{ if in (.Params.category_paths | default slice) "/category/mini-posts/" }}{{ $minisHere = add $minisHere 1 }}{{ end }}{{ end -}}
+      {{- if gt $minisHere 0 }}
+      <div class="side-block">
+        <h2>Mini-posts</h2>
+        <p>{{ $minisHere }} mini-posts en esta sección. Se leen completos en el listado; el <b>#</b> abre cada uno. <a href="/category/mini-posts/">Ver todos →</a></p>
+      </div>
+      {{- end }}
+      {{ partial "newsletter.html" (dict "compact" true) }}
+    </aside>
+  </div>
+</main>
+{{ partial "footer.html" . }}
+</body>
+</html>

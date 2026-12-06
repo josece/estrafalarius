@@ -1,0 +1,16 @@
+{{- $cats := .Params.category_paths | default slice -}}
+{{- $catNames := .Params.categories | default slice -}}
+<article class="card">
+  {{- if .Params.video }}
+    {{ partial "video-facade.html" . }}
+  {{- else }}
+  <a class="media{{ if not .Params.featured_image }} noimg{{ end }}" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{- with .Params.featured_image }}<img src="{{ . }}" alt="" loading="lazy">{{ else }}<span>{{ with $catNames }}{{ index . 0 }}{{ else }}Estrafalarius{{ end }}</span>{{ end }}
+  </a>
+  {{- end }}
+  <div class="body">
+    {{- with $cats }}<a class="chip{{ if $.Params.video }} video{{ end }}" href="{{ index . 0 }}">{{ index $catNames 0 }}</a>{{ end }}
+    <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+    <div class="meta">{{ partial "stamp.html" (dict "ctx" . "ago" false) }}{{ partial "ever.html" . }}</div>
+  </div>
+</article>

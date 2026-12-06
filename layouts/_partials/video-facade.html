@@ -1,0 +1,14 @@
+{{/* Click-to-play video for list cards. Iframe loads only on click. */}}
+{{- $p := .Params.video.provider -}}
+{{- $id := .Params.video.id -}}
+{{- $thumb := "" -}}
+{{- if eq $p "youtube" }}{{ $thumb = printf "https://i.ytimg.com/vi/%s/hqdefault.jpg" $id }}
+{{- else if eq $p "vimeo" }}{{ $thumb = printf "https://vumbnail.com/%s.jpg" $id }}
+{{- else if eq $p "dailymotion" }}{{ $thumb = printf "https://www.dailymotion.com/thumbnail/video/%s" $id }}
+{{- end -}}
+<div class="video-facade" data-provider="{{ $p }}" data-id="{{ $id }}">
+  <button type="button" class="video-facade-btn" aria-label="Reproducir: {{ .Title }}">
+    {{- if $thumb }}<img src="{{ $thumb }}" alt="" loading="lazy" width="480" height="360">{{ end }}
+    <span class="video-play" aria-hidden="true"></span>
+  </button>
+</div>

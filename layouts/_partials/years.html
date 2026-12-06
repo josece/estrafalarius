@@ -1,0 +1,7 @@
+{{- /* Lista de años del archivo con conteo, agrupando 2009–2013 y 2020–2021. current = año seleccionado (string) */ -}}
+{{- $cur := .current | default "" -}}
+{{- range partial "yeargroups.html" . -}}
+  {{- $in := in .years $cur -}}
+  <a href="{{ .href }}"{{ if $in }} aria-current="page"{{ end }}>{{ .label }} <small>{{ .n }}</small></a>
+  {{- if and $in (gt (len .years) 1) }}{{ range .years }}<a class="sub" href="/{{ . }}/"{{ if eq . $cur }} aria-current="page"{{ end }}>{{ . }}</a>{{ end }}{{ end -}}
+{{- end -}}

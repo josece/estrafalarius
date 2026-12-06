@@ -1,0 +1,26 @@
+[
+{
+"id": 1370,
+"parent": 0,
+"author": "Joel",
+"author_url": "http://www.siscti.com",
+"date": "2008-07-19 15:21:34",
+"type": "comment",
+"content": "Osea que te la pasas usando windows.. :O",
+"children": [],
+"date_display": "19 julio 2008",
+"date_iso": "2008-07-19T15:21:34"
+},
+{
+"id": 1460,
+"parent": 0,
+"author": "Masca",
+"author_url": "http://linux.mty.itesm.mx/~jvillase/",
+"date": "2008-08-08 13:30:22",
+"type": "comment",
+"content": "Debo agregar que hay gvim para windows.<br><br>Si estás condenado a usar windows, no debes condenarte a usar sus herramientas.",
+"children": [],
+"date_display": "8 agosto 2008",
+"date_iso": "2008-08-08T13:30:22"
+}
+]

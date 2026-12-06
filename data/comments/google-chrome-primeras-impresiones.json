@@ -1,0 +1,62 @@
+[
+{
+"id": 1648,
+"parent": 0,
+"author": "Natalia",
+"author_url": "",
+"date": "2008-09-02 22:31:52",
+"type": "comment",
+"content": "WOW, cuando vi la primer nota sobre este tema, no entendi mucho de lo que se trataba, y aun y con videos de &quot;ayuda&quot; y posts que pretenden explicar su funcionamiento, la verdad es que no la cachaba...  Pero este post es sencillo, preciso y al grano...  nada de andarse con cosas que nadie entiende...  <br><br>Ya quiero poder tenerlo en mi lap..  ya que no uso winblows.. tendre que esperar...",
+"children": [],
+"date_display": "2 septiembre 2008",
+"date_iso": "2008-09-02T22:31:52"
+},
+{
+"id": 1649,
+"parent": 0,
+"author": "Juan Manuel",
+"author_url": "http://jockravez.blogspot.com/",
+"date": "2008-09-02 22:39:48",
+"type": "comment",
+"content": "También lo probé, y me gustó muchísimo. Es sencillo, y muy práctico. Aún tiene algunos problemillas; de vez en cuando falla el plug-in de flash; y las descargas -al menos a mí- me las guardaba como .download, lo cual está raro; otra cosa, no funciona bien con Facebook -i.e. los menús-. Pero, en general está muy bien.",
+"children": [],
+"date_display": "2 septiembre 2008",
+"date_iso": "2008-09-02T22:39:48"
+},
+{
+"id": 1650,
+"parent": 0,
+"author": "Benji",
+"author_url": "",
+"date": "2008-09-02 23:15:53",
+"type": "comment",
+"content": "&quot;Una opción que me agrada bastante es poder navegar off the record (incógnito) hay veces que necesito ver alguna información pero no necesito ni quiero que se guarde en el historial, mucho menos que me envíen Cookies, para esto está ésta función.&quot;    &amp;lt;---- PR0N!!!",
+"children": [],
+"date_display": "2 septiembre 2008",
+"date_iso": "2008-09-02T23:15:53"
+},
+{
+"id": 1651,
+"parent": 0,
+"author": "Jose Calleja",
+"author_url": "http://estrafalarius.com/author/josece",
+"date": "2008-09-02 23:39:26",
+"type": "comment",
+"content": "<p><a href=\"#comment-1650\" rel=\"nofollow noopener\">@Benji:</a> You got me!... no, pero también me ha ayudado a ver algunos servicios que tengo con Google con otros mails (Docs, Adsense, Feedburner...) sin tener que darle logout a mi cuenta base, <strong>me ahorra tiempo</strong>, antes tenía que abrir otro navegador... yeah right...</p>\nBTW.. en <a href=\"http://mangasverdes.es/2008/09/03/las-claves-del-retraso-de-google-chrome-para-mac-y-linux/\" rel=\"nofollow noopener\" target=\"_blank\">Mangas Verdes publican las supuestas razones</a> del retraso de las versiones Mac y Linux. Según esto, tienen un equipo desarrollando <strong>desde cero el Chrome</strong> para cada plataforma, así que <em>en teoría</em> funcionará mejor que el resto, ya que está hecho especialmente para el sistema en el que va a correr, Genial!",
+"children": [],
+"date_display": "2 septiembre 2008",
+"date_iso": "2008-09-02T23:39:26"
+},
+{
+"id": 1655,
+"parent": 0,
+"author": "Robe",
+"author_url": "",
+"date": "2008-09-03 09:53:27",
+"type": "comment",
+"content": "A mi me parecio DEMASIADO sencillo, le faltan opciones de personalizacion y funciones. Y segun lo que decia el comic quieren apoyar, difundir y contribuir con los estandares web... pero ni siquiera pasan la prueba ACID2!! (ni que decir de la prueba ACID3)<br><br>Espero y corrijan algunas de sus deficiencias conforme saquen actualizaciones y que agreguen caracteristicas nuevas (skins, add-ons, soporte de formatos y protocolos, etc...).<br><br>En general su concepto es bueno y tiene ideas inovadoras y muy bien implementadas (su maquina virtual de javascript es la neta), lo cual se ve en la rapidez, manejo de memoria y estabilidad del navegador, pero a mi parecer les falta pulirlo mucho para que sea un verdadero diamante.",
+"children": [],
+"date_display": "3 septiembre 2008",
+"date_iso": "2008-09-03T09:53:27"
+}
+]

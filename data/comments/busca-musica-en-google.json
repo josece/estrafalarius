@@ -1,0 +1,26 @@
+[
+{
+"id": 21,
+"parent": 0,
+"author": "Sejo Magno",
+"author_url": "http://www.sejomagno.com",
+"date": "2007-05-21 11:50:13",
+"type": "comment",
+"content": "muy buen video, gracias.<br><br>Una duda: ¿es posible bajar algún archivo de Internet  usando alguna shell? (yo uso bash) Si es posible, ¿cómo se hace?<br><br>Pregunto asumiendo que habrá una forma de bajar todos los archivos mp3 de un directorio (por ejemplo, un álbum) encontrado por el método que aquí describen de una forma menos torpe que copiar los archivos de uno en uno... y también pregunto asumiendo que esa forma es usando la Terminal (por lo menos en mi caso usando OS X [lo digo por el nombre de la aplicación])<br><br>Agradecería mucho que me respondieran esa duda, jeje... saludos",
+"children": [],
+"date_display": "21 mayo 2007",
+"date_iso": "2007-05-21T11:50:13"
+},
+{
+"id": 22,
+"parent": 0,
+"author": "Sejo Magno",
+"author_url": "http://www.sejomagno.com",
+"date": "2007-05-21 12:11:38",
+"type": "comment",
+"content": "ya lo encontré, gracias como sea, jeje",
+"children": [],
+"date_display": "21 mayo 2007",
+"date_iso": "2007-05-21T12:11:38"
+}
+]

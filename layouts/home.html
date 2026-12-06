@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="es-MX">
+<head>{{ partial "head.html" . }}</head>
+<body class="home">
+{{ partial "header.html" . }}
+{{- $all := sort (where site.RegularPages "Section" "posts") "Date" "desc" -}}
+{{- $pag := .Paginate $all -}}
+{{- $isFirst := eq $pag.PageNumber 1 -}}
+{{- $used := slice -}}
+<main class="wrap main">
+{{- if $isFirst }}
+  {{- $rd := hugo.Data.redesign -}}
+  {{- $nomini := slice -}}
+  {{- range $all }}{{ if not (in (.Params.category_paths | default slice) "/category/mini-posts/") }}{{ $nomini = $nomini | append . }}{{ end }}{{ end -}}
+  {{- $feat := $nomini | first 4 -}}
+  {{- $recent := after 4 $nomini | first 4 -}}
+  {{- $used = slice -}}
+  {{- range $feat }}{{ $used = $used | append .RelPermalink }}{{ end -}}
+  {{- range $recent }}{{ $used = $used | append .RelPermalink }}{{ end -}}
+  {{- $comments := 0 -}}
+  {{- if os.FileExists "data/comment_totals.json" -}}
+    {{- range (os.ReadFile "data/comment_totals.json" | transform.Unmarshal) }}{{ $comments = add $comments . }}{{ end -}}
+  {{- end -}}
+  {{- $years := slice -}}
+  {{- range $all }}{{ $y := .Date.Format "2006" }}{{ if not (in $years $y) }}{{ $years = $years | append $y }}{{ end }}{{ end -}}
+  {{- $years = sort $years -}}
+
+  <section class="intro">
+    <h1>Lo raro, lo útil y lo vigente de internet.</h1>
+    <p>Artículos, videos y mini-posts desde {{ index $years 0 }}. Búscalos por tema o por año.</p>
+    <p class="intro-meta">{{ len $all }} artículos · {{ index $years 0 }}–{{ index $years (sub (len $years) 1) }} · {{ $comments }} comentarios</p>
+  </section>
+
+  <section class="featured" aria-label="Destacados">
+    {{- with index $feat 0 }}
+    <article class="hero-card">
+      {{- if .Params.video }}{{ partial "video-facade.html" . }}
+      {{- else }}<a class="media{{ if not .Params.featured_image }} noimg{{ end }}" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with .Params.featured_image }}<img src="{{ . }}" alt="">{{ else }}<span>Estrafalarius</span>{{ end }}</a>{{ end }}
+      <div class="body">
+        <div class="meta">{{ $pc := . }}{{ with .Params.category_paths }}<a class="chip{{ if $.Params.video }} video{{ end }}" href="{{ index . 0 }}">{{ index $pc.Params.categories 0 }}</a>{{ end }}{{ partial "stamp.html" (dict "ctx" . "ago" false) }}{{ partial "ever.html" . }}</div>
+        <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+        {{- with .Description }}<p class="hero-dek">{{ . | plainify | truncate 180 }}</p>{{ end }}
+      </div>
+    </article>
+    {{- end }}
+    <div class="side-stack">
+      {{- range after 1 $feat }}
+      <article class="row-card">
+        {{- if .Params.video }}{{ partial "video-facade.html" . }}
+        {{- else }}<a class="media{{ if not .Params.featured_image }} noimg{{ end }}" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with .Params.featured_image }}<img src="{{ . }}" alt="" loading="lazy">{{ else }}<span>{{ with .Params.categories }}{{ index . 0 }}{{ end }}</span>{{ end }}</a>{{ end }}
+        <div class="body">
+          {{ $pc := . }}{{ with .Params.category_paths }}<a class="chip{{ if $.Params.video }} video{{ end }}" href="{{ index . 0 }}">{{ index $pc.Params.categories 0 }}</a>{{ end }}
+          <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+          <div class="meta">{{ partial "stamp.html" (dict "ctx" . "ago" false) }}</div>
+        </div>
+      </article>
+      {{- end }}
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>Lo más reciente</h2></div><a class="more" href="#ultimas">Ver todo ↓</a></div>
+    <div class="grid grid-4">{{ range $recent }}{{ partial "card.html" . }}{{ end }}</div>
+  </section>
+
+  {{- $lead := $rd.evergreen_lead -}}
+  {{- $leadPage := false -}}
+  {{- range $all }}{{ if eq .RelPermalink $lead.path }}{{ $leadPage = . }}{{ end }}{{ end -}}
+  {{- if $leadPage }}
+  <section class="section">
+    <div class="section-head">
+      <div><p class="eyebrow">Evergreen</p><h2>Clásicos que siguen vigentes</h2><p>Artículos del archivo que se siguen leyendo y entendiendo hoy. Los elegimos a mano.</p></div>
+      <a class="more" href="/category/destacados/">Ver destacados →</a>
+    </div>
+    <div class="evergreen">
+      <article class="ever-lead">
+        {{- $img := $lead.image | default $leadPage.Params.featured_image -}}
+        <a class="media" href="{{ $leadPage.RelPermalink }}" tabindex="-1" aria-hidden="true"><img src="{{ $img }}" alt="" loading="lazy"></a>
+        <div class="meta-row"><span class="ever">{{ partial "icons.html" "leaf" }}Clásico · sigue vigente</span>{{ partial "stamp.html" (dict "ctx" $leadPage "ago" false) }}</div>
+        <h3><a href="{{ $leadPage.RelPermalink }}">{{ $leadPage.Title }}</a></h3>
+        <p>{{ $lead.text | default ($leadPage.Description | plainify) }}</p>
+      </article>
+      <div class="ever-list">
+        {{- range $rd.evergreen }}
+          {{- $e := . -}}
+          {{- range $all }}{{ if eq .RelPermalink $e.path }}
+        <article class="ever-item">
+          {{- $im := $e.image | default .Params.featured_image -}}
+          <a class="media" href="{{ .RelPermalink }}" tabindex="-1" aria-hidden="true">{{ with $im }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}</a>
+          <div>
+            <h4><a href="{{ .RelPermalink }}">{{ .Title }}</a></h4>
+            <div class="meta">{{ partial "stamp.html" (dict "ctx" . "ago" false) }}{{ $pc := . }}{{ with .Params.category_paths }}<a class="chip" href="{{ index . 0 }}">{{ index $pc.Params.categories 0 }}</a>{{ end }}</div>
+          </div>
+        </article>
+          {{ end }}{{ end }}
+        {{- end }}
+      </div>
+    </div>
+    <div class="collections">
+      {{- range $rd.collections }}
+        {{- $cnt := 0 -}}
+        {{- $u := .url -}}
+        {{- range $all }}{{ if in (.Params.category_paths | default slice) $u }}{{ $cnt = add $cnt 1 }}{{ end }}{{ end -}}
+      <a class="collection{{ if .plain }} plain{{ end }}" href="{{ .url }}">
+        {{- if .plain }}<span class="glyph" aria-hidden="true">#</span>{{ else }}<div class="c-media">{{ with .image }}<img src="{{ . }}" alt="" loading="lazy">{{ end }}</div>{{ end }}
+        <div class="c-body"><h3>{{ .title }}</h3><span>{{ .text }} · <span class="nowrap">{{ $cnt }} posts</span></span></div>
+      </a>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+
+  {{- $minis := slice -}}
+  {{- range $rd.evergreen_minis }}{{ $u := . }}{{ range $all }}{{ if eq .RelPermalink $u }}{{ $minis = $minis | append . }}{{ end }}{{ end }}{{ end -}}
+  {{- if not $minis }}
+    {{- range $all }}{{ if and (lt (len $minis) 1) (in (.Params.category_paths | default slice) "/category/mini-posts/") }}{{ $minis = $minis | append . }}{{ end }}{{ end -}}
+  {{- end }}
+  {{- $miniCount := 0 -}}
+  {{- range $all }}{{ if in (.Params.category_paths | default slice) "/category/mini-posts/" }}{{ $miniCount = add $miniCount 1 }}{{ end }}{{ end -}}
+  <section class="section">
+    <div class="section-head"><div><h2>Mini-posts</h2><p>Notas cortas que se leen completas aquí. El <b>#</b> abre el mini-post.</p></div><a class="more" href="/category/mini-posts/">Todos los mini-posts ({{ $miniCount }}) →</a></div>
+    <div class="grid">{{ range $minis }}{{ partial "mini-post.html" . }}{{ end }}</div>
+  </section>
+
+  <section class="section">
+    <div class="section-head"><div><h2>Archivo por año</h2><p>El tamaño de cada barra es la cantidad de artículos publicados ese año.</p></div></div>
+    <div class="timeline">
+      {{- $yg := partial "yeargroups.html" . -}}
+      {{- $max := 1 -}}
+      {{- range $yg }}{{ if gt .n $max }}{{ $max = .n }}{{ end }}{{ end -}}
+      {{- range $yg }}
+        {{- $h := div (mul .n 100) $max }}{{ if lt $h 5 }}{{ $h = 5 }}{{ end -}}
+      <a class="year" href="{{ .href }}"><div class="bars"><i style="height:{{ $h }}%"></i></div><b>{{ .label }}</b><span>{{ .n }} posts</span></a>
+      {{- end }}
+    </div>
+    <p class="year-note">Entre 2010 y 2020 hubo pausas largas; el archivo las muestra tal cual, sin esconderlas.</p>
+  </section>
+
+{{- end }}
+
+  {{- $list := $pag.Pages -}}
+  {{- if $isFirst -}}
+    {{- $list = slice -}}
+    {{- range $pag.Pages }}{{ if not (in $used .RelPermalink) }}{{ $list = $list | append . }}{{ end }}{{ end -}}
+  {{- end }}
+  <section class="section latest-list" id="ultimas">
+    <div class="section-head"><div><h2>{{ if $isFirst }}Últimas entradas{{ else }}Entradas{{ end }}</h2>{{ if not $isFirst }}<p>Página {{ $pag.PageNumber }} de {{ $pag.TotalPages }}</p>{{ end }}</div></div>
+    {{ partial "list.html" $list }}
+    {{ partial "pagination.html" $pag }}
+  </section>
+</main>
+{{ partial "footer.html" . }}
+</body>
+</html>

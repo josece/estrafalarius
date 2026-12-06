@@ -1,0 +1,38 @@
+[
+{
+"id": 1705,
+"parent": 0,
+"author": "Joel",
+"author_url": "http://www.siscti.com",
+"date": "2008-09-10 16:33:50",
+"type": "comment",
+"content": "Bueno aqui lo que hay que comentar que no se si tu sabías.<br>El &quot;Guest Aditions&quot; del virtual box que es quien permite/regula varias de las interacciones Guest/host, la version 1.6.2 (la mas nueva que viene si lo bajaste hace poco) tiene varios bugs.<br><br>Se recomienda bajar la 1.6.0 la cual esta bug-free en cuestiones de red y usos de hardware del sistem (incluido usbs).<br>Mi consejo es que prueben esa solucion primero....",
+"children": [],
+"date_display": "10 septiembre 2008",
+"date_iso": "2008-09-10T16:33:50"
+},
+{
+"id": 1739,
+"parent": 0,
+"author": "hanok",
+"author_url": "http://www.hnkweb.com",
+"date": "2008-09-15 15:45:17",
+"type": "comment",
+"content": "Ya tengo mi iPod funcionando perfectamente con el iTunes. ¡Muchas gracias! ;)",
+"children": [],
+"date_display": "15 septiembre 2008",
+"date_iso": "2008-09-15T15:45:17"
+},
+{
+"id": 4520,
+"parent": 0,
+"author": "carlos",
+"author_url": "",
+"date": "2009-12-31 08:57:05",
+"type": "comment",
+"content": "una cosa, en tu articulo hablas de virtualbox, pero la imagen parece wine, me equivoco?",
+"children": [],
+"date_display": "31 diciembre 2009",
+"date_iso": "2009-12-31T08:57:05"
+}
+]

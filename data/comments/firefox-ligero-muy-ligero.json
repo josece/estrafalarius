@@ -1,0 +1,62 @@
+[
+{
+"id": 955,
+"parent": 0,
+"author": "Shecho",
+"author_url": "",
+"date": "2008-03-17 00:55:41",
+"type": "comment",
+"content": "ES felipe Sarabia no Miguel xD<br><br>va conmigo en la universidad n_n no t ekivokes a la proxima =P<br><br>Felipe Sarabia por favor por algo es Felipex.com =P<br><br>Cya",
+"children": [],
+"date_display": "17 marzo 2008",
+"date_iso": "2008-03-17T00:55:41"
+},
+{
+"id": 956,
+"parent": 0,
+"author": "Shecho",
+"author_url": "",
+"date": "2008-03-17 01:01:09",
+"type": "comment",
+"content": "hahah me ekivoke io tmb ;x el link d la pagina d Felipe es<br><br>http://felipex.net/<br><br>puse .com haha sorry :)",
+"children": [],
+"date_display": "17 marzo 2008",
+"date_iso": "2008-03-17T01:01:09"
+},
+{
+"id": 957,
+"parent": 0,
+"author": "Masc",
+"author_url": "http://linux.mty.itesm.mx/~jvillase/",
+"date": "2008-03-17 03:35:27",
+"type": "comment",
+"content": "Claro... Firefox ahora necesita menos recurso pero necesita mantener en memoria .net... Yo prefiero firefox gastando mi memoria que .net.<br><br>Corta vida a .net...  VB y C#...",
+"children": [],
+"date_display": "17 marzo 2008",
+"date_iso": "2008-03-17T03:35:27"
+},
+{
+"id": 2171,
+"parent": 0,
+"author": "Sebas",
+"author_url": "",
+"date": "2008-11-12 20:00:21",
+"type": "comment",
+"content": "hahaha a esa porqueria le llamas un optimizador de memoria hahha ese FelipEx sabe la verdad y yo tambien de q no es un super programa como se piensa y huy es un super programador hahah<br>te dejo el super codigo q hizo aqi una muesca, solo uso una funcion dentro de un bucle y ya esta:<br><br>while(1) {<br>  SetProcessWorkingSetSize( hProcessFirefox, -1, -1 );<br>}<br><br>a eso le llamas un gran code optimizador hahaha no me hagas reir, y aparte de eso esa funcion solo trata de liberar toda la memoria virtual que no se encuentra activa en ese momento y por eso libera memoria en ese momento..., tan solo te digo me llega que pida donativos por esa weva**, que verguenza",
+"children": [],
+"date_display": "12 noviembre 2008",
+"date_iso": "2008-11-12T20:00:21"
+},
+{
+"id": 2172,
+"parent": 0,
+"author": "Sebas",
+"author_url": "",
+"date": "2008-11-12 20:05:23",
+"type": "comment",
+"content": "aaaa me olvida, claro q solo se puede usar bajo Window$ porque la funcion q se usa es de la API de Windows ... bye",
+"children": [],
+"date_display": "12 noviembre 2008",
+"date_iso": "2008-11-12T20:05:23"
+}
+]

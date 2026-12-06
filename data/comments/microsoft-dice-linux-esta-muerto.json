@@ -1,0 +1,38 @@
+[
+{
+"id": 6,
+"parent": 0,
+"author": "Oscar Dávila",
+"author_url": "http://odavilar.estrafalarius.com",
+"date": "2007-05-12 01:05:17",
+"type": "comment",
+"content": "xD, de risa, ya parece, el Open Source esta más vivo que nunca!",
+"children": [],
+"date_display": "12 mayo 2007",
+"date_iso": "2007-05-12T01:05:17"
+},
+{
+"id": 8,
+"parent": 0,
+"author": "Sejo Magno",
+"author_url": "",
+"date": "2007-05-12 23:26:21",
+"type": "comment",
+"content": "jajajaja no ma",
+"children": [],
+"date_display": "12 mayo 2007",
+"date_iso": "2007-05-12T23:26:21"
+},
+{
+"id": 12,
+"parent": 0,
+"author": "Gultec &raquo; Microsoft dice: &#8220;Linux está muerto&#8221;",
+"author_url": "http://linux.mty.itesm.mx/blog/?p=66",
+"date": "2007-05-14 23:58:21",
+"type": "pingback",
+"content": "[...] Estrafalarius     Entry Feed Retroenlaces Del.icio.us Digg Technorati [...]",
+"children": [],
+"date_display": "14 mayo 2007",
+"date_iso": "2007-05-14T23:58:21"
+}
+]

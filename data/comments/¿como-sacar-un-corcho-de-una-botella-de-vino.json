@@ -1,0 +1,50 @@
+[
+{
+"id": 222,
+"parent": 0,
+"author": "Sejo Magno",
+"author_url": "http://www.sejomagno.com",
+"date": "2007-07-17 14:37:21",
+"type": "comment",
+"content": "ooh wtf, qué chido",
+"children": [],
+"date_display": "17 julio 2007",
+"date_iso": "2007-07-17T14:37:21"
+},
+{
+"id": 3026,
+"parent": 0,
+"author": "maira",
+"author_url": "",
+"date": "2009-07-16 21:37:21",
+"type": "comment",
+"content": "copado mi tio nos hizo sacarlo e hicimos trampa con estoo jaja",
+"children": [],
+"date_display": "16 julio 2009",
+"date_iso": "2009-07-16T21:37:21"
+},
+{
+"id": 4036,
+"parent": 0,
+"author": "juan",
+"author_url": "",
+"date": "2009-11-10 15:03:38",
+"type": "comment",
+"content": "excelente, veri goob",
+"children": [],
+"date_display": "10 noviembre 2009",
+"date_iso": "2009-11-10T15:03:38"
+},
+{
+"id": 4083,
+"parent": 0,
+"author": "lorena",
+"author_url": "",
+"date": "2009-11-14 11:21:16",
+"type": "comment",
+"content": "hola amigos emo quiero formar un grupo EMO escriban 098938040 chao somos lo mas",
+"children": [],
+"date_display": "14 noviembre 2009",
+"date_iso": "2009-11-14T11:21:16"
+}
+]

@@ -1,0 +1,179 @@
+# Paquetes de Ubuntu (GPG key: 437D05B5)
+deb http://archive.ubuntu.com/ubuntu feisty main restricted
+deb http://archive.ubuntu.com/ubuntu feisty-updates main restricted
+deb http://archive.ubuntu.com/ubuntu feisty-security main restricted
+deb http://archive.ubuntu.com/ubuntu feisty-proposed main restricted
+deb-src http://archive.ubuntu.com/ubuntu feisty main restricted
+deb-src http://archive.ubuntu.com/ubuntu feisty-updates main restricted
+deb-src http://archive.ubuntu.com/ubuntu feisty-security main restricted
+deb-src http://archive.ubuntu.com/ubuntu feisty-proposed main restricted
+
+# Paquetes de la comunidad de Ubuntu (GPG key: 437D05B5)
+deb http://archive.ubuntu.com/ubuntu feisty universe multiverse
+deb http://archive.ubuntu.com/ubuntu feisty-updates universe multiverse
+deb http://archive.ubuntu.com/ubuntu feisty-security universe multiverse
+deb http://archive.ubuntu.com/ubuntu feisty-proposed universe multiverse
+deb-src http://archive.ubuntu.com/ubuntu feisty universe multiverse
+deb-src http://archive.ubuntu.com/ubuntu feisty-updates universe multiverse
+deb-src http://archive.ubuntu.com/ubuntu feisty-security universe multiverse
+deb-src http://archive.ubuntu.com/ubuntu feisty-proposed universe multiverse
+
+# Paquetes "backports" de Ubuntu (GPG key: 437D05B5)
+deb http://archive.ubuntu.com/ubuntu feisty-backports main restricted universe multiverse
+deb-src http://archive.ubuntu.com/ubuntu feisty-backports main restricted universe multiverse
+
+# Repositorios comeriales de Canonical (Alojados en los servidores de Canonical, no los de Ubuntu)
+deb http://archive.canonical.com/ubuntu feisty-commercial main
+
+# Paquete de Seveas packages (GPG key: 1135D466)
+deb http://mirror.ubuntulinux.nl feisty-seveas all
+deb-src http://mirror.ubuntulinux.nl feisty-seveas all
+
+# Paquetes de wine
+deb http://wine.budgetdedicated.com/apt feisty main
+deb-src http://wine.budgetdedicated.com/apt feisty main
+
+# Navegador Opera (GPG key: 6A423791)
+deb http://deb.opera.com/opera etch non-free
+
+# Algunos paquetes más
+deb http://archive.czessi.net/ubuntu feisty main restricted universe multiverse preview
+deb-src http://archive.czessi.net/ubuntu feisty main restricted universe multiverse preview
+
+# Paquetes No-oficales para Kubuntu Feisty Fawn de Achim
+deb http://www.mpe.mpg.de/~ach/kubuntu/feisty ./
+deb-src http://www.mpe.mpg.de/~ach/kubuntu/feisty ./
+
+# uniklu: Paquetes nuevos
+# uniklu-desktop: Paquetes de escritorio
+# uniklu-intern: Paquetes modificados o paquetes no libres
+# uniklu-nfsv4: Kernel nfsv4 y algunos paquetes más
+# uniklu-vserver: Kernel vserver
+# uniklu-testing: Paquetes que no estan listos para uso general!!!!
+# Los repositorios comentados aun no estan para Feisty, asi que solo los comento, para ver si pronto ya estan.
+deb http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu
+deb http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-intern
+deb-src http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu
+deb-src http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-intern
+##############Un poco inseguro######deb http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-testing
+##############Un poco inseguro######deb-src http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-testing
+##############Aun no estan para Feisty######deb-src http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-nfsv4
+##############Aun no estan para Feisty######deb-src http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-vserver
+##############Aun no estan para Feisty######deb-src http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-desktop
+##############Aun no estan para Feisty######deb-src http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-desktop
+##############Aun no estan para Feisty######deb http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-nfsv4
+##############Aun no estan para Feisty######deb http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-vserver
+##############Aun no estan para Feisty######deb http://ubuntu.uni-klu.ac.at/ubuntu.uniklu/ feisty uniklu-desktop
+
+## Paquetes de SimplyMepis (distro basada en K-ubuntu)
+deb http://apt.mepis.org/6.0/ mepis main
+
+# Ekiga y Debian pkg-voip
+deb http://pkg-voip.buildserver.net/ubuntu feisty main
+
+# repositorio de superml (mythtv y otros no-libres) (GPG key: 80DF6D58)
+deb http://home.eng.iastate.edu/~superm1 feisty all
+deb-src http://home.eng.iastate.edu/~superm1 feisty all
+
+# Paquetes oficiales de Beryl para Ubuntu (GPG key: 1609B551)
+deb http://ubuntu.beryl-project.org feisty main
+deb-src http://ubuntu.beryl-project.org feisty main
+
+# Repositorio de Screenlets para Ubuntu (si no sabes que son los screenlets, en youtube.com hay unos videos)(GPG key: 619A3D4E)
+deb http://hendrik.kaju.pri.ee/ubuntu feisty screenlets all
+deb-src http://hendrik.kaju.pri.ee/ubuntu feisty screenlets all
+
+# Paquetes de Easycam
+deb http://blognux.free.fr/debian unstable main
+
+# Audacious
+deb http://vdlinux.sourceforge.jp/ experimental all
+deb-src http://vdlinux.sourceforge.jp/ experimental all
+
+# Repositorio para ubuntu de Geole
+deb http://ubuntu.geole.info/ feisty universe multiverse
+
+# Paquetes para Ubuntu Linux2Go (GPG key: E8BDA4E3)
+deb http://www.linux2go.dk/ubuntu feisty main
+deb-src http://www.linux2go.dk/ubuntu feisty main
+
+# Paquetes de Tvfreeplayer (GPG key: 3C6489CB)
+deb http://www.tvfreeplayer.com/linux/falcon feisty all mods vlc
+deb-src http://www.tvfreeplayer.com/linux/falcon feisty all mods vlc
+
+# gnomemeeting - ekiga (GPG key: 52ABFCB1)
+deb http://snapshots.ekiga.net/ubuntu/ feisty main
+deb-src http://snapshots.ekiga.net/ubuntu/ feisty main
+deb http://snapshots.voxgratia.org/ubuntu/ feisty main
+deb-src http://snapshots.voxgratia.org/ubuntu/ feisty main
+
+# Repositorio de seb128 (gaim - rhythmbox)
+deb http://people.ubuntu.com/~seb128/deb ./
+deb-src http://people.ubuntu.com/~seb128/deb ./
+
+# Paquetes Mjpegtools y Cinelerra (Elige tu arquitectura)
+deb http://www.kiberpipa.org/~gandalf/ubuntu/feisty/cinelerra/pentium4/ ./
+deb-src http://www.kiberpipa.org/~gandalf/ubuntu/dapper/cinelerra/pentium4/ ./
+#############deb http://www.kiberpipa.org/~gandalf/ubuntu/dapper/mjpegtools ./
+#############deb http://www.kiberpipa.org/~gandalf/ubuntu/feisty/cinelerra/i686/ ./
+#############deb http://www.kiberpipa.org/~gandalf/ubuntu/dapper/cinelerra/athlonxp/ ./
+#############deb-src http://www.kiberpipa.org/~gandalf/ubuntu/dapper/cinelerra/i686/ ./
+#############deb-src http://www.kiberpipa.org/~gandalf/ubuntu/dapper/cinelerra/athlonxp/ ./
+
+# Repositorio Cafuego para Feisty: Broadcom firmware, google-earth, beagle (GPG key: 969F3F57)…
+deb http://au.ubuntu.cafuego.net feisty-cafuego all
+deb-src http://au.ubuntu.cafuego.net feisty-cafuego all
+deb http://au.ubuntu.cafuego.net feisty-cafuego bcm43xx
+deb-src http://au.ubuntu.cafuego.net feisty-cafuego bcm43xx
+deb http://au.ubuntu.cafuego.net feisty-cafuego internode
+deb-src http://au.ubuntu.cafuego.net feisty-cafuego internode
+deb http://au.ubuntu.cafuego.net feisty-cafuego google
+deb-src http://au.ubuntu.cafuego.net feisty-cafuego google
+deb http://au.ubuntu.cafuego.net feisty-cafuego secondlife
+deb-src http://au.ubuntu.cafuego.net feisty-cafuego secondlife
+#########Tienen un pequeño error, cuando se solucione, lo descomento ##########deb http://au.ubuntu.cafuego.net feisty-cafuego media
+#########Tienen un pequeño error, cuando se solucione, lo descomento ##########deb-src http://au.ubuntu.cafuego.net feisty-cafuego media
+
+# Paquetes Debuntu Ubuntu Feisty
+deb http://repository.debuntu.org/ feisty multiverse
+deb-src http://repository.debuntu.org/ feisty multiverse
+
+# Repositorio Mogoth (Monkey’s Audio, xmms pugins, vlc plugins, gqview, audacity…) (GPG key: 7E2E4741)
+deb http://morgoth.free.fr/ubuntu feisty-backports main
+deb-src http://morgoth.free.fr/ubuntu feisty-backports main
+
+# Latest Nvidia drivers in restricted modules packages
+###### No uso Nvidia, por eso lo comento#####deb http://amaranth.selfip.com/ feisty lrm
+###### No uso Nvidia, por eso lo comento#####deb-src http://amaranth.selfip.com/ feisty lrm
+
+# Repositorio de Automatix (GPG key: E23C5FC3)
+deb http://www.getautomatix.com/apt feisty main testing
+
+# edevelop - e17 (Enlightenment DR 17)
+deb http://edevelop.org/pkg-e/ubuntu feisty e17
+deb-src http://edevelop.org/pkg-e/ubuntu feisty e17
+
+# Musicbrainz
+deb http://ftp.musicbrainz.org/pub/musicbrainz/users/luks/ubuntu feisty musicbrainz
+deb-src http://ftp.musicbrainz.org/pub/musicbrainz/users/luks/ubuntu feisty musicbrainz
+
+# Repositorio imbrandons (GPG key: 887D9FD2)
+deb http://www.imbrandon.com/packages feisty all beryl
+deb-src http://www.imbrandon.com/packages feisty all beryl
+
+# Paquetes de Administrador del Sistema Ubuntu
+deb http://ubuntu.moshen.de feisty multimedia misc eyecandy
+deb-src http://ubuntu.moshen.de feisty multimedia misc eyecandy
+
+# El repositorio del conocimiento (GPG key: DD385D79)
+deb http://debs.peadrop.com feisty backports
+deb-src http://debs.peadrop.com feisty backports
+
+# Repositorio IVTV para Ubuntu (GPG key: 80DF6D58)
+deb http://dl.ivtvdriver.org/ubuntu feisty all
+deb-src http://dl.ivtvdriver.org/ubuntu feisty all
+
+# Repositorio de Treviño para Feisty Fawn (GPG key: 81836EBF - DD800CD9)
+# Para mas informacion: http://3v1n0.tuxfamily.org
+deb http://download.tuxfamily.org/3v1deb feisty eyecandy suspend2
+deb-src http://download.tuxfamily.org/3v1deb feisty eyecandy suspend2

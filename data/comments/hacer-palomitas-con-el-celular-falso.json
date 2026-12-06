@@ -1,0 +1,26 @@
+[
+{
+"id": 1234,
+"parent": 0,
+"author": "SERGIO",
+"author_url": "",
+"date": "2008-06-16 22:00:51",
+"type": "comment",
+"content": "ya lo intente de muchas maneras y nada.",
+"children": [],
+"date_display": "16 junio 2008",
+"date_iso": "2008-06-16T22:00:51"
+},
+{
+"id": 1303,
+"parent": 0,
+"author": "mikenzxt",
+"author_url": "http://www.mikenzxt.3a2.com",
+"date": "2008-06-30 01:44:50",
+"type": "comment",
+"content": "aqui les dejo el tutorial<br>para que ustedes mismos<br>hagan su propio video!!!<br>el tuto esta en ingles<br>pero no se requiere de ser un genio<br>en ingles para entender este video<br>aqui les dejo <br><br>MIKENZXT<br><br>http://kaeltas.blogspot.com/2008/06/celular-palomitas-fake.html",
+"children": [],
+"date_display": "30 junio 2008",
+"date_iso": "2008-06-30T01:44:50"
+}
+]

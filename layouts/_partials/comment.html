@@ -1,0 +1,19 @@
+<li class="comment{{ if ne .type "comment" }} comment-{{ .type }}{{ end }}" id="comment-{{ .id }}">
+  <div class="comment-meta">
+    {{- if .author_url }}
+    <a class="comment-author" href="{{ .author_url }}" rel="nofollow noopener" target="_blank">{{ .author }}</a>
+    {{- else }}
+    <span class="comment-author">{{ .author }}</span>
+    {{- end }}
+    {{- if ne .type "comment" }}
+    <span class="comment-kind">{{ if eq .type "pingback" }}Pingback{{ else if eq .type "trackback" }}Trackback{{ else }}Enlace{{ end }}</span>
+    {{- end }}
+    <time datetime="{{ .date_iso }}" class="comment-date">{{ .date_display }}</time>
+  </div>
+  <div class="comment-body">{{ .content | safeHTML }}</div>
+  {{- with .children }}
+  <ol class="comment-children">
+    {{- range . }}{{ partial "comment.html" . }}{{ end }}
+  </ol>
+  {{- end }}
+</li>

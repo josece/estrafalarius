@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es-MX">
+<head>{{ partial "head.html" . }}</head>
+<body class="search-page">
+{{ partial "header.html" . }}
+<main class="wrap main">
+  <header class="search-hero">
+    <p class="eyebrow">Buscador</p>
+    <h1>Buscar en Estrafalarius</h1>
+  </header>
+  <div class="search-page-box">
+    <div id="search-page" class="pagefind-page"></div>
+  </div>
+</main>
+{{ partial "footer.html" . }}
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<script src="/pagefind/pagefind-ui.js"></script>
+<script>
+(function(){
+  var translations={
+    placeholder:"Buscar en Estrafalarius",
+    clear_search:"Limpiar",
+    load_more:"Cargar más resultados",
+    search_label:"Buscar en este sitio",
+    filters_label:"Filtros",
+    zero_results:"No se encontraron resultados para [SEARCH_TERM]",
+    many_results:"[COUNT] resultados para [SEARCH_TERM]",
+    one_result:"1 resultado para [SEARCH_TERM]",
+    alt_search:"No se encontraron resultados para [SEARCH_TERM]. Mostrando resultados para [DIFFERENT_TERM]",
+    search_suggestion:"No se encontraron resultados para [SEARCH_TERM]. Prueba una de las siguientes búsquedas:",
+    searching:"Buscando [SEARCH_TERM]…"
+  };
+  if(window.PagefindUI){
+    new PagefindUI({element:"#search-page", showImages:true, showSubResults:true, excerptLength:30, autofocus:true, translations:translations});
+    var q=new URLSearchParams(location.search).get("q");
+    if(q){
+      var tries=0;
+      (function fill(){
+        var input=document.querySelector("#search-page input");
+        if(!input && tries++<40){ return setTimeout(fill,50); }
+        if(!input) return;
+        var native=Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype,"value");
+        native.set.call(input,q);
+        input.dispatchEvent(new Event("input",{bubbles:true}));
+      })();
+    }
+  }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+{{/* List pages: mini-posts inline (tweet card), the rest as cards. */}}
+<div class="grid">
+  {{- range . }}
+    {{- if in (.Params.category_paths | default slice) "/category/mini-posts/" }}
+      {{ partial "mini-post.html" . }}
+    {{- else }}
+      {{ partial "card.html" . }}
+    {{- end }}
+  {{- end }}
+</div>

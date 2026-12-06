@@ -1,0 +1,10 @@
+public/
+resources/
+.hugo_build.lock
+node_modules/
+work/
+__pycache__/
+*.pyc
+.env
+.env.*
+.wrangler/

@@ -1,0 +1,75 @@
+[
+{
+"id": 2367,
+"parent": 0,
+"author": "iitzel",
+"author_url": "http://google",
+"date": "2008-12-18 13:12:05",
+"type": "comment",
+"content": "espero que mexico no llegue a ser el primer lugar en obesidad del mundo por que eso me apenaria mucho que mexico fuera el primer lugar en obesidad.",
+"children": [],
+"date_display": "18 diciembre 2008",
+"date_iso": "2008-12-18T13:12:05"
+},
+{
+"id": 4165,
+"parent": 0,
+"author": "Cleo Germanotta",
+"author_url": "",
+"date": "2009-11-23 18:11:50",
+"type": "comment",
+"content": "yo no sabia quienes eran los  que le seguian despues de U.S.A Y Mexico. =$",
+"children": [],
+"date_display": "23 noviembre 2009",
+"date_iso": "2009-11-23T18:11:50"
+},
+{
+"id": 4166,
+"parent": 0,
+"author": "POPO  PEDOS",
+"author_url": "",
+"date": "2009-11-23 18:15:02",
+"type": "comment",
+"content": "aaaaaaaaaaaaaaaaaa que miedo",
+"children": [],
+"date_display": "23 noviembre 2009",
+"date_iso": "2009-11-23T18:15:02"
+},
+{
+"id": 6189,
+"parent": 0,
+"author": "brenda castillo",
+"author_url": "",
+"date": "2010-10-18 16:23:28",
+"type": "comment",
+"content": "todas las personas que estan gordas deven de matarse antes d e se burlen de ellos",
+"children": [
+{
+"id": 6302,
+"parent": 6189,
+"author": "Melesio",
+"author_url": "",
+"date": "2010-12-23 13:49:39",
+"type": "comment",
+"content": "Otro mal que aqueja a muchos es su bajo nivel educativo, como las burras que escriben &quot;deven&quot;",
+"children": [],
+"date_display": "23 diciembre 2010",
+"date_iso": "2010-12-23T13:49:39"
+}
+],
+"date_display": "18 octubre 2010",
+"date_iso": "2010-10-18T16:23:28"
+},
+{
+"id": 6190,
+"parent": 0,
+"author": "brenda castillo",
+"author_url": "http://deleted",
+"date": "2010-10-18 16:24:18",
+"type": "comment",
+"content": "que las personas k estan gordas deven de operarse",
+"children": [],
+"date_display": "18 octubre 2010",
+"date_iso": "2010-10-18T16:24:18"
+}
+]

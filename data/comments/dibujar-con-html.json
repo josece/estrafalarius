@@ -1,0 +1,50 @@
+[
+{
+"id": 111,
+"parent": 0,
+"author": "José Calleja",
+"author_url": "http://josece.blogspot.com",
+"date": "2007-06-24 18:32:41",
+"type": "comment",
+"content": "Hay que cooperar todos y le regalamos una vida al que hizo el video va??",
+"children": [],
+"date_display": "24 junio 2007",
+"date_iso": "2007-06-24T18:32:41"
+},
+{
+"id": 112,
+"parent": 0,
+"author": "Oscar",
+"author_url": "",
+"date": "2007-06-24 19:18:58",
+"type": "comment",
+"content": "Jajajajajaja xD",
+"children": [],
+"date_display": "24 junio 2007",
+"date_iso": "2007-06-24T19:18:58"
+},
+{
+"id": 113,
+"parent": 0,
+"author": "Sejo Magno",
+"author_url": "http://www.sejomagno.com",
+"date": "2007-06-24 19:27:52",
+"type": "comment",
+"content": "jajaja no ma, está cañón\n\npor otro lado, leyendo los comentarios del video, encontré <a href=\"http://neil.fraser.name/software/img2html/\" rel=\"nofollow noopener\" target=\"_blank\"> este link </a>, que hace ese trabajo pero de una manera fácil (aunque siga sin tener utilidad, jaja)",
+"children": [],
+"date_display": "24 junio 2007",
+"date_iso": "2007-06-24T19:27:52"
+},
+{
+"id": 115,
+"parent": 0,
+"author": "José Calleja",
+"author_url": "http://josece.blogspot.com",
+"date": "2007-06-25 00:48:16",
+"type": "comment",
+"content": "buenísimo el link sejo... y realmente nunca se me hubiera ocurrido hacer dibujos así pixel por pixel (q hueva!)... aunque el archivo que sale de código es incluso más grande que el dibujo original.. asi que quien sabe para que pueda usarse.... no?",
+"children": [],
+"date_display": "25 junio 2007",
+"date_iso": "2007-06-25T00:48:16"
+}
+]

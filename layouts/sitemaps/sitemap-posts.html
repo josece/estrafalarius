@@ -1,0 +1,29 @@
+{{ printf "<%s>\n" "?xml version=\"1.0\" encoding=\"UTF-8\"?" | safeHTML -}}
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{{- $kind := .Params.sitemap_kind }}
+{{- if eq $kind "posts" }}
+	{{- range sort (where site.RegularPages "Section" "posts") "Date" "desc" }}
+	<url><loc>{{ .Permalink }}</loc><lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</lastmod></url>
+	{{- end }}
+{{- else if eq $kind "pages" }}
+	<url><loc>{{ absURL "/" }}</loc></url>
+{{- else if eq $kind "categories" }}
+	{{- range sort (where site.Pages "Section" "category") "RelPermalink" }}
+	<url><loc>{{ .Permalink }}</loc></url>
+	{{- end }}
+{{- else if eq $kind "tags" }}
+	{{- $posts := where site.RegularPages "Section" "posts" }}
+	{{- range sort (where site.Pages "Section" "tag") "RelPermalink" }}
+		{{- $slug := strings.TrimSuffix "/" (strings.TrimPrefix "/tag/" .RelPermalink) }}
+		{{- $n := 0 }}
+		{{- range $posts }}{{ if in (.Params.tag_slugs | default slice) $slug }}{{ $n = add $n 1 }}{{ end }}{{ end }}
+		{{- if gt $n 0 }}
+	<url><loc>{{ .Permalink }}</loc></url>
+		{{- end }}
+	{{- end }}
+{{- else if eq $kind "authors" }}
+	{{- range sort (where site.Pages "Section" "author") "RelPermalink" }}
+	<url><loc>{{ .Permalink }}</loc></url>
+	{{- end }}
+{{- end }}
+</urlset>

@@ -1,0 +1,26 @@
+{{- /* Bloque de boletín (proveedor pendiente: action="#"). compact = barra lateral del post */ -}}
+{{- if .compact -}}
+<div class="side-card" id="boletin">
+  <h2>Boletín</h2>
+  <p>Clásicos vigentes del archivo, de vez en cuando.</p>
+  <form action="#" method="post" data-provider="pendiente">
+    <label class="sr" for="nl-side-email">Tu correo</label>
+    <input id="nl-side-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+    <button type="submit">Suscribirme</button>
+  </form>
+</div>
+{{- else -}}
+<section class="nl" id="boletin" aria-labelledby="nl-t">
+  <div>
+    <p class="eyebrow">Boletín</p>
+    <h2 id="nl-t">El boletín de Estrafalarius</h2>
+    <p>De vez en cuando: un clásico del archivo que sigue vigente, un gadget nuevo y un mini-post. Nada de spam.</p>
+  </div>
+  <form action="#" method="post" data-provider="pendiente">
+    <label class="sr" for="nl-email">Tu correo</label>
+    <input id="nl-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
+    <button type="submit">Suscribirme</button>
+    <small>Doble confirmación: la suscripción se activa cuando confirmas el correo. Puedes darte de baja cuando quieras.</small>
+  </form>
+</section>
+{{- end -}}

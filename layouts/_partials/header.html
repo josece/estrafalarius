@@ -1,0 +1,46 @@
+{{- $isEn := or .Params.lang_en (eq .Section "en") (strings.HasPrefix .RelPermalink "/en/") -}}
+{{- $langHref := "/en/" -}}
+{{- $langLabel := "EN" -}}
+{{- $langHreflang := "en" -}}
+{{- $langAria := "Read in English" -}}
+{{- if $isEn -}}
+  {{- $langHref = .Params.es_url | default "/" -}}
+  {{- $langLabel = "ES" -}}
+  {{- $langHreflang = "es" -}}
+  {{- $langAria = "Leer en español" -}}
+{{- else if .File -}}
+  {{- with site.GetPage (printf "/en/%s" .File.BaseFileName) -}}
+    {{- if eq .Section "en" -}}
+      {{- $langHref = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+<header class="site-header" data-pagefind-ignore id="main-menu">
+  <div class="wrap bar">
+    <button id="bars" class="icon-btn burger" aria-label="Menú" aria-expanded="false" aria-controls="mobile-menu">{{ partial "icons.html" "menu" }}</button>
+    <a class="logo" href="/" rel="home" aria-label="{{ site.Title }}, inicio">
+      <img class="logo-dark" src="{{ site.Params.logo }}" width="400" height="52" alt="{{ site.Title }}">
+      <img class="logo-light" src="/img/logo-light.png" width="400" height="52" alt="" aria-hidden="true">
+    </a>
+    <nav class="nav" aria-label="Principal">
+      {{- range site.Params.menu }}
+      <a href="{{ .url }}">{{ .name }}</a>
+      {{- end }}
+      <a href="/2008/">Archivo</a>
+    </nav>
+    <div class="tools">
+      <a class="search-pill" href="/buscar/" aria-label="Buscar">{{ partial "icons.html" "search" }}<span>Buscar</span><kbd>/</kbd></a>
+      <a class="lang-chip" href="{{ $langHref }}" hreflang="{{ $langHreflang }}" lang="{{ $langHreflang }}" aria-label="{{ $langAria }}">{{ $langLabel }}</a>
+      <button class="icon-btn" type="button" data-toggle-theme aria-label="Cambiar modo claro/oscuro" aria-pressed="false">{{ partial "icons.html" "theme" }}</button>
+    </div>
+  </div>
+  <nav id="mobile-menu" class="nav-mobile" aria-label="Principal móvil" hidden>
+    <ul>
+      {{- range site.Params.menu }}
+      <li><a href="{{ .url }}">{{ .name }}</a></li>
+      {{- end }}
+      <li><a href="/2008/">Archivo</a></li>
+      <li><a href="/buscar/">Buscar</a></li>
+    </ul>
+  </nav>
+</header>

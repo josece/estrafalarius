@@ -1,0 +1,63 @@
+[
+{
+"id": 5129,
+"parent": 0,
+"author": "lomelyo",
+"author_url": "http://lomelyo.blogspot.com",
+"date": "2010-03-17 21:35:12",
+"type": "comment",
+"content": "jajaj vuelves con el trolololo!",
+"children": [],
+"date_display": "17 marzo 2010",
+"date_iso": "2010-03-17T21:35:12"
+},
+{
+"id": 5130,
+"parent": 0,
+"author": "Benji Orozco",
+"author_url": "http://benjiorozco.blogspot.com/",
+"date": "2010-03-17 23:05:18",
+"type": "comment",
+"content": "Jajajaja, esta bueno, chistoso y todo, pero como que ya tienes obsesion no ?",
+"children": [
+{
+"id": 5131,
+"parent": 5130,
+"author": "José Calleja Esnal",
+"author_url": "http://estrafalarius.com/author/josece",
+"date": "2010-03-18 02:07:01",
+"type": "comment",
+"content": "lo see! ya no puedo evitarlo, tenía que postearlo para sacarlo de mi mente, es como esas cadenas de 1995 que si no las envías a 15 personas no encontrarás al amor de tu vida... así.",
+"children": [],
+"date_display": "18 marzo 2010",
+"date_iso": "2010-03-18T02:07:01"
+}
+],
+"date_display": "17 marzo 2010",
+"date_iso": "2010-03-17T23:05:18"
+},
+{
+"id": 6824,
+"parent": 0,
+"author": "military electronics",
+"author_url": "http://www.sechan.com/wiring.asp",
+"date": "2011-11-10 19:18:24",
+"type": "comment",
+"content": "I’m impressed, I must say.",
+"children": [],
+"date_display": "10 noviembre 2011",
+"date_iso": "2011-11-10T19:18:24"
+},
+{
+"id": 6825,
+"parent": 0,
+"author": "liquid filling services",
+"author_url": "http://www.schafco.com/contract-packaging.asp",
+"date": "2011-11-10 19:18:28",
+"type": "comment",
+"content": "you have a great blog here! would you like to make some invite posts on my blog?",
+"children": [],
+"date_display": "10 noviembre 2011",
+"date_iso": "2011-11-10T19:18:28"
+}
+]
