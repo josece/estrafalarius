@@ -1,12 +1,13 @@
 {{- /* Bloque de boletín (proveedor pendiente: action="#"). compact = barra lateral del post */ -}}
+{{- $en := .en | default false -}}
 {{- if .compact -}}
 <div class="side-card" id="boletin">
-  <h2>Boletín</h2>
-  <p>Clásicos vigentes del archivo, de vez en cuando.</p>
+  <h2>{{ if $en }}Newsletter{{ else }}Boletín{{ end }}</h2>
+  <p>{{ if $en }}Evergreen classics from the archive, every now and then.{{ else }}Clásicos vigentes del archivo, de vez en cuando.{{ end }}</p>
   <form action="#" method="post" data-provider="pendiente">
-    <label class="sr" for="nl-side-email">Tu correo</label>
-    <input id="nl-side-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
-    <button type="submit">Suscribirme</button>
+    <label class="sr" for="nl-side-email">{{ if $en }}Your email{{ else }}Tu correo{{ end }}</label>
+    <input id="nl-side-email" type="email" name="email" placeholder="{{ if $en }}you@email.com{{ else }}tu@correo.com{{ end }}" autocomplete="email" required>
+    <button type="submit">{{ if $en }}Subscribe{{ else }}Suscribirme{{ end }}</button>
   </form>
 </div>
 {{- else -}}
@@ -17,9 +18,9 @@
     <p>De vez en cuando: un clásico del archivo que sigue vigente, un gadget nuevo y un mini-post. Nada de spam.</p>
   </div>
   <form action="#" method="post" data-provider="pendiente">
-    <label class="sr" for="nl-email">Tu correo</label>
-    <input id="nl-email" type="email" name="email" placeholder="tu@correo.com" autocomplete="email" required>
-    <button type="submit">Suscribirme</button>
+    <label class="sr" for="nl-email">{{ if $en }}Your email{{ else }}Tu correo{{ end }}</label>
+    <input id="nl-email" type="email" name="email" placeholder="{{ if $en }}you@email.com{{ else }}tu@correo.com{{ end }}" autocomplete="email" required>
+    <button type="submit">{{ if $en }}Subscribe{{ else }}Suscribirme{{ end }}</button>
     <small>Doble confirmación: la suscripción se activa cuando confirmas el correo. Puedes darte de baja cuando quieras.</small>
   </form>
 </section>

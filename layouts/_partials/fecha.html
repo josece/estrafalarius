@@ -1,2 +1,3 @@
+{{- $d := . }}{{ $en := false }}{{ if reflect.IsMap . }}{{ $d = .d }}{{ $en = .en }}{{ end -}}
 {{- $meses := slice "" "enero" "febrero" "marzo" "abril" "mayo" "junio" "julio" "agosto" "septiembre" "octubre" "noviembre" "diciembre" -}}
-{{- printf "%d de %s, %d" .Day (index $meses .Month) .Year -}}
+{{- if $en }}{{ $meses = slice "" "January" "February" "March" "April" "May" "June" "July" "August" "September" "October" "November" "December" }}{{ printf "%s %d, %d" (index $meses $d.Month) $d.Day $d.Year }}{{ else }}{{ printf "%d de %s, %d" $d.Day (index $meses $d.Month) $d.Year }}{{ end -}}

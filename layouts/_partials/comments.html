@@ -1,17 +1,17 @@
-{{- $key := .File.BaseFileName -}}
+{{- $key := .File.BaseFileName -}}{{- $en := partial "is-en.html" . -}}
 {{- $path := printf "data/comments/%s.json" $key -}}
 {{- if os.FileExists $path -}}
 {{- $comments := os.ReadFile $path | transform.Unmarshal -}}
 {{- $total := index (os.ReadFile "data/comment_totals.json" | transform.Unmarshal) $key | default 0 | int -}}
 <details class="comments" id="comments">
   <summary>
-    <span class="c-title">{{ if eq $total 1 }}1 comentario{{ else }}{{ $total }} comentarios{{ end }}</span>
-    <span class="c-sub">Archivo de lectores · {{ .Date.Format "2006" }}</span>
+    <span class="c-title">{{ if $en }}{{ if eq $total 1 }}1 comment{{ else }}{{ $total }} comments{{ end }}{{ else }}{{ if eq $total 1 }}1 comentario{{ else }}{{ $total }} comentarios{{ end }}{{ end }}</span>
+    <span class="c-sub">{{ if $en }}Readers’ archive{{ else }}Archivo de lectores{{ end }} · {{ .Date.Format "2006" }}</span>
     {{ partial "icons.html" "chev" }}
   </summary>
   <ol class="comment-list c-list">
-    {{- range $comments }}{{ partial "comment.html" . }}{{ end }}
+    {{- range $comments }}{{ partial "comment.html" (dict "cmt" . "en" $en) }}{{ end }}
   </ol>
-  <p class="comments-closed c-closed">Los comentarios están cerrados. Esta es una copia de archivo.</p>
+  <p class="comments-closed c-closed">{{ if $en }}Comments are closed. This is an archive copy.{{ else }}Los comentarios están cerrados. Esta es una copia de archivo.{{ end }}</p>
 </details>
 {{- end -}}

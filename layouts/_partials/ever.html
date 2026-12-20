@@ -4,4 +4,4 @@
 {{- with hugo.Data.redesign.evergreen_lead }}{{ $list = $list | append .path }}{{ end -}}
 {{- range hugo.Data.redesign.evergreen }}{{ $list = $list | append .path }}{{ end -}}
 {{- range hugo.Data.redesign.evergreen_minis }}{{ $list = $list | append . }}{{ end -}}
-{{- if in $list $u }}<span class="ever">{{ partial "icons.html" "leaf" }}Sigue vigente</span>{{ end -}}
+{{- if in $list $u }}<span class="ever">{{ partial "icons.html" "leaf" }}{{ if partial "is-en.html" . }}Still relevant{{ else }}Sigue vigente{{ end }}</span>{{ end -}}

@@ -1,19 +1,20 @@
-<li class="comment{{ if ne .type "comment" }} comment-{{ .type }}{{ end }}" id="comment-{{ .id }}">
+{{- $en := false -}}{{- $c := . -}}{{- if and (reflect.IsMap .) (isset . "cmt") -}}{{- $en = .en -}}{{- $c = .cmt -}}{{- end -}}
+<li class="comment{{ if ne $c.type "comment" }} comment-{{ $c.type }}{{ end }}" id="comment-{{ $c.id }}">
   <div class="comment-meta">
-    {{- if .author_url }}
-    <a class="comment-author" href="{{ .author_url }}" rel="nofollow noopener" target="_blank">{{ .author }}</a>
+    {{- if $c.author_url }}
+    <a class="comment-author" href="{{ $c.author_url }}" rel="nofollow noopener" target="_blank">{{ $c.author }}</a>
     {{- else }}
-    <span class="comment-author">{{ .author }}</span>
+    <span class="comment-author">{{ $c.author }}</span>
     {{- end }}
-    {{- if ne .type "comment" }}
-    <span class="comment-kind">{{ if eq .type "pingback" }}Pingback{{ else if eq .type "trackback" }}Trackback{{ else }}Enlace{{ end }}</span>
+    {{- if ne $c.type "comment" }}
+    <span class="comment-kind">{{ if eq $c.type "pingback" }}Pingback{{ else if eq $c.type "trackback" }}Trackback{{ else }}{{ if $en }}Link{{ else }}Enlace{{ end }}{{ end }}</span>
     {{- end }}
-    <time datetime="{{ .date_iso }}" class="comment-date">{{ .date_display }}</time>
+    <time datetime="{{ $c.date_iso }}" class="comment-date">{{ $c.date_display }}</time>
   </div>
-  <div class="comment-body">{{ .content | safeHTML }}</div>
-  {{- with .children }}
+  <div class="comment-body">{{ $c.content | safeHTML }}</div>
+  {{- with $c.children }}
   <ol class="comment-children">
-    {{- range . }}{{ partial "comment.html" . }}{{ end }}
+    {{- range . }}{{ partial "comment.html" (dict "cmt" . "en" $en) }}{{ end }}
   </ol>
   {{- end }}
 </li>

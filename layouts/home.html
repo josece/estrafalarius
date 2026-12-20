@@ -26,7 +26,6 @@
   {{- $years = sort $years -}}
 
   <section class="intro">
-    <h1>Lo raro, lo útil y lo vigente de internet.</h1>
     <p>Artículos, videos y mini-posts desde {{ index $years 0 }}. Búscalos por tema o por año.</p>
     <p class="intro-meta">{{ len $all }} artículos · {{ index $years 0 }}–{{ index $years (sub (len $years) 1) }} · {{ $comments }} comentarios</p>
   </section>

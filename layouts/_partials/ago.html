@@ -1,4 +1,5 @@
-{{- /* "hace N años" (calculado al construir el sitio) — solo se usa en la cabecera del post */ -}}
-{{- $y := sub now.Year .Year -}}
-{{- if lt (add (mul (int now.Month) 100) now.Day) (add (mul (int .Month) 100) .Day) }}{{ $y = sub $y 1 }}{{ end -}}
-{{- if ge $y 1 }}hace {{ $y }} {{ if eq $y 1 }}año{{ else }}años{{ end }}{{ end -}}
+{{- /* "hace N años" (calculado al construir el sitio) — solo se usa en la cabecera del post. Acepta fecha, o dict {d, en} para /en/. */ -}}
+{{- $d := . }}{{ $en := false }}{{ if reflect.IsMap . }}{{ $d = .d }}{{ $en = .en }}{{ end -}}
+{{- $y := sub now.Year $d.Year -}}
+{{- if lt (add (mul (int now.Month) 100) now.Day) (add (mul (int $d.Month) 100) $d.Day) }}{{ $y = sub $y 1 }}{{ end -}}
+{{- if ge $y 1 }}{{ if $en }}{{ $y }} {{ if eq $y 1 }}year{{ else }}years{{ end }} ago{{ else }}hace {{ $y }} {{ if eq $y 1 }}año{{ else }}años{{ end }}{{ end }}{{ end -}}

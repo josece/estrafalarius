@@ -1,3 +1,4 @@
+{{- $en := partial "is-en.html" . -}}
 {{- $all := where site.RegularPages "Section" "posts" -}}
 <footer class="site-footer" data-pagefind-ignore id="footer">
   <div class="wrap foot">
@@ -6,13 +7,13 @@
         <img class="logo-dark" src="{{ site.Params.logo }}" width="400" height="52" alt="{{ site.Title }}" loading="lazy">
         <img class="logo-light" src="/img/logo-light.png" width="400" height="52" alt="" aria-hidden="true" loading="lazy">
       </a>
-      <p>Tecnología, gadgets y curiosidades desde 2007. {{ len $all }} artículos en archivo.</p>
+      <p>{{ if $en }}Technology, gadgets and curiosities since 2007. {{ len $all }} articles in the archive.{{ else }}Tecnología, gadgets y curiosidades desde 2007. {{ len $all }} artículos en archivo.{{ end }}</p>
     </div>
-    <div><h3>Explorar</h3><ul><li><a href="/2008/">Archivo por año</a></li><li><a href="/category/destacados/">Destacados</a></li><li><a href="/category/mini-posts/">Mini-posts</a></li><li><a href="/buscar/">Buscar</a></li></ul></div>
-    <div><h3>Temas</h3><ul><li><a href="/category/tecnologia/">Tecnología</a></li><li><a href="/category/gadgets/">Gadgets</a></li><li><a href="/category/apple/">Apple</a></li><li><a href="/category/internet/">Internet</a></li></ul></div>
-    <div><h3>Seguir</h3><ul><li><a href="/feed/">RSS</a></li>
+    {{ if $en }}<div><h3>Explore</h3><ul><li><a href="/2008/">Archive by year</a></li><li><a href="/category/destacados/">Featured</a></li><li><a href="/category/mini-posts/">Mini-posts</a></li><li><a href="/buscar/">Search</a></li></ul></div>{{ else }}<div><h3>Explorar</h3><ul><li><a href="/2008/">Archivo por año</a></li><li><a href="/category/destacados/">Destacados</a></li><li><a href="/category/mini-posts/">Mini-posts</a></li><li><a href="/buscar/">Buscar</a></li></ul></div>{{ end }}
+    <div><h3>{{ if $en }}Topics{{ else }}Temas{{ end }}</h3><ul><li><a href="/category/tecnologia/">{{ if $en }}Technology{{ else }}Tecnología{{ end }}</a></li><li><a href="/category/gadgets/">Gadgets</a></li><li><a href="/category/apple/">Apple</a></li><li><a href="/category/internet/">Internet</a></li></ul></div>
+    <div><h3>{{ if $en }}Follow{{ else }}Seguir{{ end }}</h3><ul><li><a href="/feed/">RSS</a></li>
       {{- range site.Params.social }}{{ if or (eq .name "youtube") (eq .name "facebook") }}<li><a href="{{ .url }}" rel="noopener">{{ if eq .name "youtube" }}YouTube{{ else }}Facebook{{ end }}</a></li>{{ end }}{{ end }}
-      <li><a href="/sitemap.xml">Mapa del sitio</a></li></ul></div>
+      <li><a href="/sitemap.xml">{{ if $en }}Sitemap{{ else }}Mapa del sitio{{ end }}</a></li></ul></div>
   </div>
 </footer>
 {{ partial "scripts.html" . }}

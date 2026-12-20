@@ -1,0 +1,2 @@
+{{- /* Devuelve "1" si la página es de /en/, vacío si es español. Uso: {{ if partial "is-en.html" . }} */ -}}
+{{- if or .Params.lang_en (eq .Section "en") (strings.HasPrefix .RelPermalink "/en/") }}1{{ end -}}

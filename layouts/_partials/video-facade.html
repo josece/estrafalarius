@@ -7,7 +7,7 @@
 {{- else if eq $p "dailymotion" }}{{ $thumb = printf "https://www.dailymotion.com/thumbnail/video/%s" $id }}
 {{- end -}}
 <div class="video-facade" data-provider="{{ $p }}" data-id="{{ $id }}">
-  <button type="button" class="video-facade-btn" aria-label="Reproducir: {{ .Title }}">
+  <button type="button" class="video-facade-btn" aria-label="{{ if partial "is-en.html" . }}Play{{ else }}Reproducir{{ end }}: {{ .Title }}">
     {{- if $thumb }}<img src="{{ $thumb }}" alt="" loading="lazy" width="480" height="360">{{ end }}
     <span class="video-play" aria-hidden="true"></span>
   </button>
