@@ -30,3 +30,9 @@ article :is(.video iframe, iframe[src*="//player.vimeo.com/video/"], iframe[src*
   aspect-ratio: 16 / 9;
   border: 0;
 }
+
+.compact-post .hero { padding-block: clamp(16px, 2.5vw, 32px); }
+.compact-post h1 { margin-block: 16px; }
+.compact-post article { margin-block: clamp(18px, 2vw, 28px); }
+.compact-post article > :first-child { margin-top: 0; }
+.compact-post article > :last-child { margin-bottom: 0; }
