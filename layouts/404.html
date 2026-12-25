@@ -3,35 +3,45 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Página no encontrada (404) – Estrafalarius</title>
+<title>404 · Estrafalarius</title>
 <link rel="stylesheet" href="/articulo-v3.css">
+<style>
+body{background:#f6f1e7}
+main{padding:5vh 0;text-align:center;color:#161412;font:16px Georgia,serif}
+main small{display:block;margin-bottom:10px;font:bold 12px monospace;color:#ae351c;letter-spacing:.09em}
+main div{display:flex;justify-content:center;align-items:center;font:bold min(39vw,36vh,320px)/1 Georgia;color:#b5361d}
+main img{width:.96em;height:auto;margin:0 -.035em;transform:rotate(-7deg)}
+main h1{font-size:clamp(32px,5vw,58px);letter-spacing:-.045em;line-height:1.05;margin:30px 0 12px}
+main p{font:18px/1.5 system-ui;color:#4e4840;margin:0 auto 30px;max-width:34em}
+main nav{display:block;border:0;padding:0}
+main nav a{display:inline-block;padding:16px 21px;font:bold 16px system-ui;letter-spacing:normal;text-align:center;text-decoration:underline;text-underline-offset:4px}
+main nav a:first-child{background:#161412;color:white;text-decoration:none;border-radius:8px}
+main nav a:hover{background:#1f3c68;color:white;border-radius:8px}
+main a:focus-visible{outline:3px solid #1f3c68;outline-offset:5px}
+@media(max-width:900px){
+  main{padding:22px 0}
+  main h1{margin:14px auto 8px}
+  main p{font-size:16px;margin-bottom:14px}
+}
+@media(max-width:640px){
+  main nav{display:grid;grid-template-columns:1fr;max-width:300px;margin:auto;gap:4px}
+  main nav a{padding:12px 6px}
+  main div{font-size:min(35vw,21vh)}
+}
+</style>
 </head>
-<body id="top">
-<header>
-  <a href="/" class="logo"><img alt="" src="/gato-taco.png">Estrafalarius</a>
-  <div class="site-nav" role="navigation" aria-label="Secciones principales">
-    <a href="/">Portada</a>
-    <a href="/#clasicos">Clásicos</a>
-    <a href="/#miniposts">Mini-posts</a>
-    <a href="/#archivo">Archivo</a>
-    <a href="/buscar/">Buscar</a>
-    <a href="/en/" hreflang="en">EN</a>
-  </div>
-</header>
+<body data-pagefind-ignore>
+{{ partial "nav-v3.html" . }}
 <main>
-  <section class="hero solo">
-    <div>
-      <small><mark>Error 404</mark>　No encontrada</small>
-      <h1>Esta página ya no existe.</h1>
-      <p class="meta">Es posible que el enlace sea antiguo o haya cambiado de dirección. This page could not be found.</p>
-      <div class="tools">
-        <a href="/"><button type="button">Ir a la portada</button></a>
-        <a href="/buscar/"><button type="button">Buscar en el archivo</button></a>
-        <a href="/en/" hreflang="en"><button type="button">English home</button></a>
-      </div>
-    </div>
-  </section>
+<small>ERROR 404</small>
+<div aria-hidden="true">4<img alt="" src="/gato-lentes-512.png" width="512" height="512">4</div>
+<h1>El gato tiró la página.</h1>
+<p>No encontramos lo que buscabas. El gato dice que él tampoco.</p>
+<nav aria-label="Accesos directos">
+  <a href="/">Volver a la portada</a>
+  <a href="/buscar/">Buscar en el archivo →</a>
+  <a href="/en/" lang="en" hreflang="en">English home ↗</a>
+</nav>
 </main>
-<footer><a href="/">Estrafalarius</a><a href="/buscar/">Buscar</a></footer>
 </body>
 </html>
