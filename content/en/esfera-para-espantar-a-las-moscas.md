@@ -1,4 +1,7 @@
 ---
+build:
+  render: never
+  list: never
 title: "A sphere to keep flies away"
 date: 2008-05-19T21:30:13-05:00
 slug: "esfera-para-espantar-a-las-moscas"

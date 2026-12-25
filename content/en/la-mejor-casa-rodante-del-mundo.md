@@ -1,4 +1,7 @@
 ---
+build:
+  render: never
+  list: never
 title: "The best motorhome in the world"
 date: 2007-07-20T11:26:06-05:00
 slug: "la-mejor-casa-rodante-del-mundo"

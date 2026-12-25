@@ -1,4 +1,7 @@
 ---
+build:
+  render: never
+  list: never
 title: "I'll void my vote..."
 date: 2009-06-02T02:43:52-05:00
 slug: "yo-anulare-mi-voto"

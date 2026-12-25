@@ -1,4 +1,7 @@
 ---
+build:
+  render: never
+  list: never
 title: "15 different ways to tie your shoes"
 date: 2008-06-30T02:28:12-05:00
 slug: "15-formas-diferentes-de-atar-los-zapatos"

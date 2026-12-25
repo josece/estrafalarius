@@ -1,4 +1,7 @@
 ---
+build:
+  render: never
+  list: never
 title: "Facebook in Spanish"
 date: 2007-10-27T18:30:26-05:00
 slug: "facebook-en-espanol"

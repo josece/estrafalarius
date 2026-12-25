@@ -9,8 +9,11 @@
 	{{- with site.GetPage "/en/" }}
 	<url><loc>{{ .Permalink }}</loc></url>
 	{{- end }}
+	{{- $retired := slice "yo-anulare-mi-voto" "facebook-en-espanol" "15-formas-diferentes-de-atar-los-zapatos" "traductor-hoygan-emo-y-l33t" "flash-desde-tu-iphoneipod-touch" "esfera-para-espantar-a-las-moscas" "la-mejor-casa-rodante-del-mundo" }}
 	{{- range sort (where site.RegularPages "Section" "en") "Date" "desc" }}
+		{{- if not (in $retired .File.BaseFileName) }}
 	<url><loc>{{ .Permalink }}</loc><lastmod>{{ .Lastmod.Format "2006-01-02T15:04:05-07:00" }}</lastmod></url>
+		{{- end }}
 	{{- end }}
 {{- else if eq $kind "pages" }}
 	<url><loc>{{ absURL "/" }}</loc></url>

@@ -1,4 +1,7 @@
 ---
+build:
+  render: never
+  list: never
 title: "Hoygan, Emo, and L33t translator"
 date: 2007-07-29T16:11:17-05:00
 lastmod: 2008-09-29T02:30:13-05:00

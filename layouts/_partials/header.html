@@ -10,10 +10,13 @@
   {{- $langHreflang = "es" -}}
   {{- $langAria = "Leer en español" -}}
 {{- else if .File -}}
+  {{- $retired := slice "yo-anulare-mi-voto" "facebook-en-espanol" "15-formas-diferentes-de-atar-los-zapatos" "traductor-hoygan-emo-y-l33t" "flash-desde-tu-iphoneipod-touch" "esfera-para-espantar-a-las-moscas" "la-mejor-casa-rodante-del-mundo" -}}
+  {{- if not (in $retired .File.BaseFileName) -}}
   {{- with site.GetPage (printf "/en/%s" .File.BaseFileName) -}}
     {{- if eq .Section "en" -}}
       {{- $langHref = .RelPermalink -}}
     {{- end -}}
+  {{- end -}}
   {{- end -}}
 {{- end -}}
 <header class="site-header" data-pagefind-ignore id="main-menu">

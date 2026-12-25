@@ -10,7 +10,11 @@
 {{- range findRE `(?i)<a\s` $toc 1000 }}{{ $tocCount = add $tocCount 1 }}{{ end -}}
 {{- $hasToc := and (not $isMini) (ge $tocCount 2) -}}
 {{- $en := partial "is-en.html" . -}}
-{{- $enPage := site.GetPage (printf "/en/%s" .File.BaseFileName) -}}
+{{- $retired := slice "yo-anulare-mi-voto" "facebook-en-espanol" "15-formas-diferentes-de-atar-los-zapatos" "traductor-hoygan-emo-y-l33t" "flash-desde-tu-iphoneipod-touch" "esfera-para-espantar-a-las-moscas" "la-mejor-casa-rodante-del-mundo" -}}
+{{- $enPage := false -}}
+{{- if not (in $retired .File.BaseFileName) -}}
+{{- $enPage = site.GetPage (printf "/en/%s" .File.BaseFileName) -}}
+{{- end -}}
 <!doctype html>
 <html lang="{{ if $en }}en{{ else }}es-MX{{ end }}">
 <head>{{ partial "head.html" . }}{{ if $en }}

@@ -1,4 +1,7 @@
 ---
+build:
+  render: never
+  list: never
 title: "Flash on your iPhone/iPod Touch"
 date: 2008-01-23T22:10:47-05:00
 lastmod: 2008-02-01T01:19:51-05:00
