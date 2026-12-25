@@ -402,6 +402,17 @@
     }
 
     /* Mini-posts */
+    #miniGrid .mini-top { gap:8px; flex-wrap:wrap; }
+    #miniGrid .mini-card { min-width:0; overflow-wrap:anywhere; }
+    @media (max-width: 740px) {
+      #miniposts { padding-inline:24px; }
+      #miniposts .sec-head { flex-direction:column; align-items:stretch; }
+      #miniposts .pills { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:4px; }
+      #miniposts .pill { padding:6px 0; min-height:40px; overflow-wrap:anywhere; }
+      @media (max-width: 360px) {
+        #miniposts .pills { grid-template-columns:repeat(2,minmax(0,1fr)); }
+      }
+    }
     .pills { display: flex; flex-wrap: wrap; gap: 8px; }
     .pill {
       padding: 6px 13px;
@@ -842,7 +853,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}:focus-vi
         <div>
           <div class="sec-kicker">{{ if $en }}Short notes{{ else }}Notas breves{{ end }}</div>
           <h2>Mini-posts</h2>
-          <p>{{ if $en }}Read them here, without opening another tab.{{ else }}Se leen completos aquí mismo, sin abrir otra pestaña.{{ end }}</p>
+          <p>{{ if $en }}A daily selection from the archive.{{ else }}Una selección diaria del archivo.{{ end }}</p>
         </div>
         <div class="pills" role="group" aria-label="{{ if $en }}Filter mini-posts{{ else }}Filtrar mini-posts{{ end }}">
           <button class="pill" type="button" data-mini-filter="todos" aria-pressed="true">{{ if $en }}All{{ else }}Todos{{ end }}</button>
@@ -851,32 +862,7 @@ a{color:inherit;text-decoration:none}a:hover{text-decoration:underline}:focus-vi
           <button class="pill" type="button" data-mini-filter="Sociedad" aria-pressed="false">Sociedad</button>
         </div>
       </div>
-      <div class="mini-grid" id="miniGrid">
-        <article class="mini-card" data-topic="Gadgets">
-          <div>
-            <div class="mini-top"><span>20 feb 2009</span><span>Gadgets</span></div>
-            <p>{{ if $en }}At MWC in Barcelona, the big manufacturers agreed on Micro-USB as a universal charger. Apple is not included…{{ else }}Durante el MWC en Barcelona, los principales fabricantes acordaron usar Micro-USB como cargador universal. Apple no está incluido…{{ end }}</p>
-          </div>
-          <span class="eyebrow eyebrow-classic">{{ if $en }}Still holds{{ else }}Sigue vigente{{ end }}</span>
-        </article>
-        <article class="mini-card" data-topic="Humor">
-          <div>
-            <div class="mini-top"><span>24 feb 2019</span><span>Humor</span></div>
-            <p>{{ if $en }}The one who makes it sells it, the one who buys it doesn’t use it, the one who uses it doesn’t know. What is it?{{ else }}El que lo fabrica lo vende, el que lo compra no lo usa, el que lo usa no lo sabe. ¿Qué es?{{ end }}</p>
-          </div>
-          <div>
-            <button class="reveal-btn" type="button" id="toggleRiddle" aria-expanded="false">{{ if $en }}See the answer →{{ else }}Ver respuesta →{{ end }}</button>
-            <div class="reveal-answer" id="riddleAnswer" hidden>{{ if $en }}A coffin.{{ else }}Un ataúd.{{ end }}</div>
-          </div>
-        </article>
-        <article class="mini-card" data-topic="Sociedad">
-          <div>
-            <div class="mini-top"><span>6 jun 2018</span><span>Sociedad</span></div>
-            <p>{{ if $en }}Four truths: you will die; everything worth doing takes work; you will never be perfectly happy; people will disappoint you.{{ else }}Cuatro verdades: vas a morir; todo lo que vale la pena necesita esfuerzo; nunca serás perfectamente feliz; la gente te decepcionará.{{ end }}</p>
-          </div>
-          <span class="eyebrow eyebrow-archive">{{ if $en }}Archive{{ else }}Archivo{{ end }}</span>
-        </article>
-      </div>
+      <div class="mini-grid" id="miniGrid" aria-live="polite"></div>
     </section>
 
     <!-- Dark Band: Timeline -->
@@ -998,7 +984,7 @@ function showAnniversary(now = new Date()) {
 }
 let shownDay = showAnniversary()
 function refreshDay(){
-  if (mexico.format(new Date()) !== shownDay) shownDay = showAnniversary()
+  if (mexico.format(new Date()) !== shownDay) { shownDay = showAnniversary(); renderMini(shownDay) }
 }
 document.addEventListener('visibilitychange', refreshDay)
 setInterval(refreshDay, 30000)
@@ -1066,26 +1052,46 @@ document.querySelectorAll('[data-year]').forEach(b=>b.querySelector('.t-count').
       renderArchive();
     });
 
-    // Mini-posts filter
+    const miniPosts = [
+      {{ range . }}{{ if in (.Params.categories | default slice) "Mini-Posts" }}
+        {title:{{ .Title }},url:{{ .RelPermalink }},topics:{{ .Params.categories }},stamp:{{ .Date.Unix }},excerpt:{{ .Plain | plainify | truncate 180 | plainify | htmlUnescape }}},
+      {{ end }}{{ end }}
+    ];
     const miniButtons = document.querySelectorAll("[data-mini-filter]");
-    const miniCards = document.querySelectorAll("#miniGrid .mini-card");
-    miniButtons.forEach((btn) => {
+    const miniGrid = document.getElementById("miniGrid");
+    let activeMini = "todos";
+    function renderMini(today = mexico.format(new Date())) {
+      const [day, month, year] = today.split("/").map(Number);
+      const dayNumber = Date.UTC(year, month-1, day) / 86400000;
+      const pool = miniPosts.filter(post => activeMini === "todos" || post.topics.includes(activeMini));
+      const cards = [];
+      for (let i=0; i<Math.min(3,pool.length); i++) {
+        const post = pool[(dayNumber * (pool.length > 5 ? 3 : 1) + i) % pool.length];
+        const label = activeMini === "todos" ? post.topics.find(t => t !== "Mini-Posts") || "Mini-posts" : activeMini;
+        const card = document.createElement("a");
+        card.className = "mini-card";
+        card.href = post.url;
+        card.innerHTML = '<div class="mini-top"><span></span><span></span></div><strong></strong><p></p>';
+        const [date, topic, title, excerpt] = card.querySelectorAll("span,strong,p");
+        date.textContent = fullDate.format(post.stamp * 1000);
+        topic.textContent = label;
+        title.textContent = post.title;
+        excerpt.textContent = post.excerpt;
+        excerpt.hidden = !post.excerpt || post.excerpt === post.title;
+        cards.push(card);
+      }
+      miniGrid.replaceChildren(...cards);
+    }
+    miniButtons.forEach(btn => {
+      const topic = btn.dataset.miniFilter;
+      btn.hidden = topic !== "todos" && !miniPosts.some(post => post.topics.includes(topic));
       btn.addEventListener("click", () => {
-        const topic = btn.dataset.miniFilter;
-        miniButtons.forEach((b) => b.setAttribute("aria-pressed", String(b === btn)));
-        miniCards.forEach((card) => { card.hidden = topic !== "todos" && card.dataset.topic !== topic; });
+        activeMini = topic;
+        miniButtons.forEach(b => b.setAttribute("aria-pressed", String(b === btn)));
+        renderMini();
       });
     });
-
-    // Riddle toggle
-    const toggleRiddle = document.getElementById("toggleRiddle");
-    const riddleAnswer = document.getElementById("riddleAnswer");
-    toggleRiddle.addEventListener("click", () => {
-      const open = riddleAnswer.hidden;
-      riddleAnswer.hidden = !open;
-      toggleRiddle.setAttribute("aria-expanded", String(open));
-      toggleRiddle.textContent = open ? (IS_EN ? "Hide answer" : "Ocultar respuesta") : (IS_EN ? "See the answer →" : "Ver respuesta →");
-    });
+    renderMini();
 
     // Search Modal
     const searchModal = document.getElementById("searchModal");

@@ -22,3 +22,11 @@ article h3{font-size:26px}
 article ol ol{list-style:decimal;padding-left:1.5em}
 .comments summary svg{display:none}
 #bar{z-index:5}
+
+article :is(.video iframe, iframe[src*="//player.vimeo.com/video/"], iframe[src*="//www.liveleak.com/ll_embed"]) {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
