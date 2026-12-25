@@ -20,8 +20,7 @@
 <body id="top">
 <div id="bar"></div>
 {{ partial "nav-v3.html" . }}
-{{ $compact := and (not $image) (le .WordCount 100) (not (findRE "(?i)<(img|iframe|video|object|embed|picture)\\b" .Content 1)) }}
-<main data-pagefind-body{{ if $compact }} class="compact-post"{{ end }}>
+<main data-pagefind-body>
 <section class="hero{{ if not $image }} solo{{ end }}">
 <div>
 <small><mark>{{ if $en }}Archive {{ .Date.Year }}{{ else }}Archivo {{ .Date.Year }}{{ end }}</mark>　{{ with .Params.categories }}{{ index . 0 }}{{ end }}</small>
