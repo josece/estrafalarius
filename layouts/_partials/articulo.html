@@ -1,0 +1,89 @@
+{{ $music := eq .File.BaseFileName "mi-top-30-de-musica-del-2008" }}
+{{ $isMini := in (.Params.category_paths | default slice) "/category/mini-posts/" }}
+{{ $en := or (eq .Section "en") .Params.lang_en }}
+{{ $image := .Params.featured_image }}
+{{ if $music }}{{ $image = "/paloma-casete.png" }}{{ end }}
+{{ $memes := strings.HasPrefix .File.BaseFileName "archivo-de-memes" }}
+<!doctype html>
+<html lang="{{ if $en }}en{{ else }}es-MX{{ end }}">
+<head>
+{{ partial "head.html" . }}
+{{ if $en }}
+<link rel="alternate" hreflang="es" href="{{ absURL (.Params.es_url | default "/") }}">
+<link rel="alternate" hreflang="en" href="{{ .Permalink }}">
+{{ else }}{{ with partial "en-activo.html" .File.BaseFileName }}
+<link rel="alternate" hreflang="es" href="{{ $.Permalink }}">
+<link rel="alternate" hreflang="en" href="{{ .Permalink }}">
+{{ end }}{{ end }}
+<link rel="stylesheet" href="/articulo-v3.css">
+</head>
+<body id="top">
+<div id="bar"></div>
+{{ partial "nav-v3.html" . }}
+<main data-pagefind-body>
+<section class="hero{{ if not $image }} solo{{ end }}">
+<div>
+<small><mark>{{ if $en }}Archive {{ .Date.Year }}{{ else }}Archivo {{ .Date.Year }}{{ end }}</mark>　{{ with .Params.categories }}{{ index . 0 }}{{ end }}</small>
+<h1>{{ if $music }}Mi Top 30 de<br>Música <em>del 2008</em>{{ else }}{{ .Title }}{{ end }}</h1>
+<div class="meta">{{ with .Params.author }}{{ if $en }}By{{ else }}Por{{ end }} <b>{{ . }}</b> · {{ end }}{{ if $en }}{{ .Date | time.Format "January 2, 2006" }} · {{ .ReadingTime }} min read{{ else }}{{ .Date | time.Format "2 de January de 2006" }} · {{ .ReadingTime }} min de lectura{{ end }}</div>
+</div>
+{{ with $image }}<img src="{{ . }}" alt="{{ if $music }}Paloma con audífonos sobre un casete{{ else if $memes }}Ilustración de tacos{{ end }}" data-pagefind-meta="image[src]">{{ end }}
+</section>
+<article{{ if and $image (not $isMini) }} class="has-dropcap"{{ end }}>
+{{ if $music }}
+  {{ $body := replace .Content "/2007/12/23/mi-top-21-musical-del-2007/" "/mi-top-21-musical-del-2007/" }}
+  {{ $body = replace $body " Por eso," "</p><p>Por eso," }}
+  {{ $body = replace $body " (A " "</p><p>(A " }}
+  {{ $body = replaceRE `(<img [^>]+screenshot2[^>]*>)</p>` `</p><details><summary>Ver captura original de 2008</summary>$1</details><div class="row" id="lista"><span>Las 30 canciones</span><small>2008</small></div>` $body }}
+  {{ replaceRE `<li>([^<]+?) - ` `<li><strong>$1</strong> · ` $body | safeHTML }}
+{{ else }}
+  {{ $body := .Content }}
+  {{ if $image }}
+    {{ $esc := replaceRE `([.^$*+?()[\]{}|\\])` `\$1` $image }}
+    {{ $body = replaceRE (printf `(?is)<a[^>]*>\s*<img[^>]*src=["']%s["'][^>]*>\s*</a>` $esc) "" $body }}
+    {{ $body = replaceRE (printf `(?is)<img[^>]*src=["']%s["'][^>]*>` $esc) "" $body }}
+    {{ $body = replaceRE `(?is)<p>\s*</p>` "" $body }}
+  {{ end }}
+  {{ $body | safeHTML }}
+{{ end }}
+{{ partial "comments.html" . }}
+</article>
+</main>
+<nav aria-label="Anterior y siguiente">
+{{ with .PrevInSection }}<a href="{{ .RelPermalink }}"><span>← Anterior</span><b>{{ .Title }}</b></a>{{ end }}
+{{ with .NextInSection }}<a href="{{ .RelPermalink }}"><span>Siguiente →</span><b>{{ .Title }}</b></a>{{ end }}
+</nav>
+{{ $related := where (site.RegularPages.Related .) "Section" "posts" | first 2 }}
+{{ if $music }}{{ $related = slice (site.GetPage "/posts/mi-top-21-musical-del-2007") (site.GetPage "/posts/spotify-llega-a-mexico") }}{{ end }}
+{{ with $related }}
+<h2>{{ if $music }}Más música del archivo{{ else }}Relacionados{{ end }}</h2>
+<div class="cards">
+{{ range $i, $page := . }}
+  {{ $thumb := .Params.featured_image }}
+  {{ if $music }}{{ $thumb = index (slice "/casete.png" "/estatua-audifonos.png") $i }}{{ end }}
+  <a href="{{ .RelPermalink }}"{{ if not $thumb }} class="solo"{{ end }}>
+  {{ with $thumb }}<img src="{{ . }}" alt="">{{ end }}
+  <div><small>{{ if $music }}Música / {{ else }}{{ with .Params.categories }}{{ index . 0 }} / {{ end }}{{ end }}{{ .Date.Year }}</small><h3>{{ .Title }}</h3></div></a>
+{{ end }}
+</div>
+{{ end }}
+<footer><small>Estrafalarius</small><a href="#top">Volver arriba ↑</a></footer>
+<script>
+const bar = document.getElementById('bar')
+function progress(){
+  const distance = document.documentElement.scrollHeight - innerHeight
+  bar.style.width = (distance > 0 ? Math.max(0,Math.min(100,100*scrollY/distance)) : 0)+'%'
+}
+addEventListener('scroll',progress,{passive:true})
+new ResizeObserver(progress).observe(document.body)
+function openComment(){
+  const target = document.getElementById(location.hash.slice(1))
+  if(target?.closest('#comments')){
+    document.getElementById('comments').open=true
+    target.scrollIntoView()
+  }
+}
+addEventListener('hashchange',openComment)
+openComment()
+</script>
+</body></html>

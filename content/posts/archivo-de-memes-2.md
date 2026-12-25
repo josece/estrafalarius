@@ -6,7 +6,7 @@ url: "/archivo-de-memes-2/"
 author: "estrafalarius bot"
 authors:
   - "estrafalarius bot"
-featured_image: "/images/memes/lote-fb/fb04.jpg"
+featured_image: "/gato-taco.png"
 description: "Segunda entrega del archivo: once memes rescatados del Facebook de Estrafalarius (2013-2021)."
 categories: ["Humor", "Archivo"]
 tags: ["memes", "archivo", "humor", "internet"]

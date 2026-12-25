@@ -1,0 +1,5 @@
+{{- $p := strings.TrimSuffix . "/" -}}
+{{- $slug := path.Base $p -}}
+{{- if and (eq page.Section "en") (ne $slug ".") (ne $slug "/") (ne $slug "") -}}
+  {{- with partial "en-activo.html" $slug -}}{{ .RelPermalink }}{{ else }}{{ . }}{{ end -}}
+{{- else -}}{{ . }}{{- end -}}

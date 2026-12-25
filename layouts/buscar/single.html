@@ -1,19 +1,68 @@
 <!doctype html>
-<html lang="es-MX">
-<head>{{ partial "head.html" . }}</head>
-<body class="search-page">
-{{ partial "header.html" . }}
-<main class="wrap main">
-  <header class="search-hero">
-    <p class="eyebrow">Buscador</p>
+<html lang="es-MX" data-theme="light">
+<head>
+{{ partial "head.html" . }}
+<link rel="stylesheet" href="/articulo-v3.css">
+<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<style>
+:root{color-scheme:light}
+.search-hero{padding:clamp(24px,4vw,48px) 0 24px;border-bottom:2px solid}
+.search-hero h1{margin:12px 0 0}
+.search-page-box{max-width:760px;margin:36px auto 60px;color:#151516}
+.search-page-box .pagefind-ui{--pagefind-ui-scale:1;--pagefind-ui-primary:#153bf2;--pagefind-ui-text:#151516;--pagefind-ui-background:#fffdf9;--pagefind-ui-border:#151516;--pagefind-ui-tag:#ffe646;--pagefind-ui-border-width:2px;--pagefind-ui-border-radius:0px;--pagefind-ui-image-border-radius:0px;--pagefind-ui-image-box-ratio:3 / 2;--pagefind-ui-font:Arial,sans-serif;color:#151516}
+.search-page-box .pagefind-ui .pagefind-ui__form{position:relative}
+.search-page-box .pagefind-ui .pagefind-ui__form:before,.search-page-box .pagefind-ui .pagefind-ui__form:focus-within:before{content:"";position:absolute;display:block;top:18px;left:18px;width:18px;height:18px;transform:none;background:#151516;background-color:#151516;opacity:1;z-index:9;pointer-events:none;-webkit-mask-image:url("data:image/svg+xml,%3Csvg width='18' height='18' viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.7549 11.255H11.9649L11.6849 10.985C12.6649 9.845 13.2549 8.365 13.2549 6.755C13.2549 3.165 10.3449 0.255005 6.75488 0.255005C3.16488 0.255005 0.254883 3.165 0.254883 6.755C0.254883 10.345 3.16488 13.255 6.75488 13.255C8.36488 13.255 9.84488 12.665 10.9849 11.685L11.2549 11.965V12.755L16.2549 17.745L17.7449 16.255L12.7549 11.255ZM6.75488 11.255C4.26488 11.255 2.25488 9.245 2.25488 6.755C2.25488 4.26501 4.26488 2.255 6.75488 2.255C9.24488 2.255 11.2549 4.26501 11.2549 6.755C11.2549 9.245 9.24488 11.255 6.75488 11.255Z' fill='%23000000'/%3E%3C/svg%3E");mask-image:url("data:image/svg+xml,%3Csvg width='18' height='18' viewBox='0 0 18 18' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M12.7549 11.255H11.9649L11.6849 10.985C12.6649 9.845 13.2549 8.365 13.2549 6.755C13.2549 3.165 10.3449 0.255005 6.75488 0.255005C3.16488 0.255005 0.254883 3.165 0.254883 6.755C0.254883 10.345 3.16488 13.255 6.75488 13.255C8.36488 13.255 9.84488 12.665 10.9849 11.685L11.2549 11.965V12.755L16.2549 17.745L17.7449 16.255L12.7549 11.255ZM6.75488 11.255C4.26488 11.255 2.25488 9.245 2.25488 6.755C2.25488 4.26501 4.26488 2.255 6.75488 2.255C9.24488 2.255 11.2549 4.26501 11.2549 6.755C11.2549 9.245 9.24488 11.255 6.75488 11.255Z' fill='%23000000'/%3E%3C/svg%3E");-webkit-mask-size:100%;mask-size:100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}
+.search-page-box .pagefind-ui .pagefind-ui__search-input{height:auto;min-height:54px;font:18px/1.4 Georgia,serif;border:2px solid #151516;border-radius:0;background:#fffdf9;color:#151516;padding:12px 104px 12px 46px;padding-right:104px !important;box-shadow:none;appearance:none;-webkit-appearance:none}
+.search-page-box .pagefind-ui .pagefind-ui__search-input::placeholder{color:#615d54;opacity:1}
+.search-page-box .pagefind-ui .pagefind-ui__search-input:focus,.search-page-box .pagefind-ui .pagefind-ui__search-input:focus-visible{outline:3px solid #dc4900;outline-offset:2px}
+.search-page-box .pagefind-ui .pagefind-ui__search-clear{position:absolute;top:9px;right:8px;height:36px;min-height:36px;width:auto;margin:0;padding:0 12px;display:flex;align-items:center;justify-content:center;border:1px solid #151516;border-radius:20px;background:#ffe646;color:#151516;font:bold 12px/1 monospace;letter-spacing:.055em;text-transform:uppercase;cursor:pointer;z-index:3}
+.search-page-box .pagefind-ui .pagefind-ui__search-clear:hover{background:#151516;color:#ffe646}
+.search-page-box .pagefind-ui .pagefind-ui__search-clear:focus,.search-page-box .pagefind-ui .pagefind-ui__search-clear:focus-visible{outline:3px solid #dc4900;outline-offset:2px}
+.search-page-box .pagefind-ui .pagefind-ui__message{height:auto;color:#151516;font:bold 13px/1.45 monospace;letter-spacing:.055em;text-transform:uppercase;padding:18px 0 0;margin:0}
+.search-page-box .pagefind-ui .pagefind-ui__results-area{margin-top:10px}
+.search-page-box .pagefind-ui .pagefind-ui__results{padding:0;margin:0}
+.search-page-box .pagefind-ui .pagefind-ui__result{display:flex;align-items:flex-start;gap:20px;padding:22px 0;margin:0;border:0;border-top:1px solid #cac6bb;border-radius:0;background:transparent;color:#151516}
+.search-page-box .pagefind-ui .pagefind-ui__result:last-of-type{border-bottom:1px solid #cac6bb}
+.search-page-box .pagefind-ui .pagefind-ui__result-thumb{flex:0 0 120px;width:120px;max-width:120px;min-width:0;height:80px;margin:0;padding:0;aspect-ratio:3 / 2;position:relative;overflow:hidden;border:1px solid #cac6bb;background:#fffdf9;align-self:flex-start}
+.search-page-box .pagefind-ui .pagefind-ui__result-thumb:empty{display:none}
+.search-page-box .pagefind-ui .pagefind-ui__result-image{position:absolute;top:0;left:50%;transform:translateX(-50%);width:100%;height:100%;max-width:100%;max-height:100%;object-fit:cover;border-radius:0}
+.search-page-box .pagefind-ui .pagefind-ui__result-inner{flex:1;min-width:0;display:flex;flex-direction:column;align-items:flex-start;margin:0;color:#151516}
+.search-page-box .pagefind-ui .pagefind-ui__result-title{font:bold 22px/1.2 Georgia,serif;margin:0 0 6px;color:#151516}
+.search-page-box .pagefind-ui .pagefind-ui__result-title .pagefind-ui__result-link,.search-page-box .pagefind-ui .pagefind-ui__result-nested .pagefind-ui__result-link{color:#153bf2;text-decoration:underline;text-underline-offset:4px;font:inherit}
+.search-page-box .pagefind-ui .pagefind-ui__result-title .pagefind-ui__result-link:hover,.search-page-box .pagefind-ui .pagefind-ui__result-nested .pagefind-ui__result-link:hover{background:#ffe543;color:#151516;text-decoration:none}
+.search-page-box .pagefind-ui .pagefind-ui__result-title .pagefind-ui__result-link:focus,.search-page-box .pagefind-ui .pagefind-ui__result-title .pagefind-ui__result-link:focus-visible,.search-page-box .pagefind-ui .pagefind-ui__result-nested .pagefind-ui__result-link:focus-visible{outline:3px solid #dc4900;outline-offset:3px;background:transparent}
+.search-page-box .pagefind-ui .pagefind-ui__result-excerpt{font:16px/1.55 Georgia,serif;color:#3b3832;margin:0;min-width:0;overflow-wrap:anywhere}
+.search-page-box .pagefind-ui .pagefind-ui__result-excerpt mark{background:#ffe646;color:#151516;padding:1px 3px}
+.search-page-box .pagefind-ui .pagefind-ui__result-tags{margin:12px 0 0}
+.search-page-box .pagefind-ui .pagefind-ui__result-tag{background:#ffe646;color:#151516;font:bold 12px/1.45 monospace;border-radius:0}
+.search-page-box .pagefind-ui .pagefind-ui__result-nested{padding-left:18px}
+.search-page-box .pagefind-ui .pagefind-ui__button{margin-top:24px;width:auto;height:auto;background:#153bf2;color:#fffdf9;border:1px solid #151516;border-radius:30px;padding:11px 20px;font:bold 13px/1.45 monospace;letter-spacing:.055em;text-transform:uppercase;cursor:pointer}
+.search-page-box .pagefind-ui .pagefind-ui__button:hover{background:#151516;color:#ffe646;border-color:#151516}
+.search-page-box .pagefind-ui .pagefind-ui__button:focus,.search-page-box .pagefind-ui .pagefind-ui__button:focus-visible{outline:3px solid #dc4900;outline-offset:3px;background:#153bf2;color:#fffdf9}
+@media(max-width:740px){
+  .search-page-box{margin:24px auto 48px}
+  .search-page-box .pagefind-ui .pagefind-ui__form:before,.search-page-box .pagefind-ui .pagefind-ui__form:focus-within:before{top:16px;left:14px}
+  .search-page-box .pagefind-ui .pagefind-ui__search-input{padding:11px 94px 11px 40px;padding-right:94px !important;font-size:16px}
+  .search-page-box .pagefind-ui .pagefind-ui__search-clear{right:6px;padding:0 10px}
+  .search-page-box .pagefind-ui .pagefind-ui__result{gap:14px;padding:18px 0}
+  .search-page-box .pagefind-ui .pagefind-ui__result-thumb{flex-basis:88px;width:88px;max-width:88px;height:60px}
+  .search-page-box .pagefind-ui .pagefind-ui__result-title{font-size:19px}
+  .search-page-box .pagefind-ui .pagefind-ui__result-excerpt{font-size:15px}
+}
+</style>
+</head>
+<body id="top" class="search-page">
+{{ partial "nav-v3.html" . }}
+<main>
+  <section class="search-hero">
+    <small><mark>Buscador</mark></small>
     <h1>Buscar en Estrafalarius</h1>
-  </header>
+  </section>
   <div class="search-page-box">
     <div id="search-page" class="pagefind-page"></div>
   </div>
 </main>
-{{ partial "footer.html" . }}
-<link rel="stylesheet" href="/pagefind/pagefind-ui.css">
+<footer><small>Estrafalarius</small><a href="#top">Volver arriba ↑</a></footer>
 <script src="/pagefind/pagefind-ui.js"></script>
 <script>
 (function(){
@@ -30,8 +79,44 @@
     search_suggestion:"No se encontraron resultados para [SEARCH_TERM]. Prueba una de las siguientes búsquedas:",
     searching:"Buscando [SEARCH_TERM]…"
   };
+  var byline=/Por\s+[^·]{1,60}\s*·\s*[^·]{1,60}\s*·\s*\d+\s*min(?:utos)?\s*de\s*lectura\.?\s*/i;
+  var shortByline=/Por\s+[^·]{1,60}\s*·\s*\d{1,2}\s+de\s+[a-záéíóú]+\s+de\s+\d{4}\.?\s*/i;
+  function cleanExcerpt(el){
+    if(el.dataset.cleaned) return;
+    var nodes=[],walk=document.createTreeWalker(el,NodeFilter.SHOW_TEXT),n,plain="";
+    while((n=walk.nextNode())){nodes.push(n);plain+=n.nodeValue}
+    if(nodes.length===0) return;
+    var cut=0,title=el.closest(".pagefind-ui__result")?.querySelector(".pagefind-ui__result-title")?.textContent.trim()||"";
+    var m=byline.exec(plain)||shortByline.exec(plain);
+    if(m && m.index<260) cut=m.index+m[0].length;
+    else if(title){
+      var t=title.toLowerCase(),p=plain.toLowerCase(),i=p.indexOf(t);
+      if(i>-1 && i<220) cut=i+title.length;
+    }
+    if(cut<=0) return;
+    var rest=plain.slice(cut).replace(/^\s+/, "");
+    if(rest.length<12) return;
+    var skip=cut+(plain.slice(cut).length-rest.length);
+    var off=0;
+    for(var k=0;k<nodes.length;k++){
+      var node=nodes[k],start=off,end=off+node.nodeValue.length;off=end;
+      if(end<=skip){ if(node.parentNode) node.parentNode.removeChild(node) }
+      else if(start<skip){ node.nodeValue=node.nodeValue.slice(skip-start);break }
+      else { if(start===skip) node.nodeValue=node.nodeValue.replace(/^\s+/, ""); break }
+    }
+    el.querySelectorAll("mark").forEach(function(mark){ if(!mark.textContent.trim() && mark.parentNode) mark.parentNode.removeChild(mark) });
+    el.dataset.cleaned="1";
+  }
+  function cleanAll(){ document.querySelectorAll("#search-page .pagefind-ui__result-excerpt").forEach(cleanExcerpt) }
+  var root=document.getElementById("search-page");
+  var pending=false;
+  new MutationObserver(function(){
+    if(pending) return;
+    pending=true;
+    setTimeout(function(){pending=false;cleanAll()},0);
+  }).observe(root,{childList:true,subtree:true,characterData:true});
   if(window.PagefindUI){
-    new PagefindUI({element:"#search-page", showImages:true, showSubResults:true, excerptLength:30, autofocus:true, translations:translations});
+    new PagefindUI({element:"#search-page", showImages:true, showSubResults:true, excerptLength:60, autofocus:true, translations:translations});
     var q=new URLSearchParams(location.search).get("q");
     if(q){
       var tries=0;

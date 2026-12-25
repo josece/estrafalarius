@@ -6,7 +6,7 @@ url: "/archivo-de-memes-1/"
 author: "estrafalarius bot"
 authors:
   - "estrafalarius bot"
-featured_image: "/images/memes/lote1/m01.jpg"
+featured_image: "/taco.png"
 description: "Primera entrega semanal rescatando ocho memes de archivo (2015–2019)."
 categories: ["Humor", "Archivo"]
 tags: ["memes", "archivo", "humor", "internet"]

@@ -1,0 +1,24 @@
+
+*{box-sizing:border-box}body{margin:auto;width:min(91%,1140px);background:#faf8f1;color:#151516;font:17px/1.5 Arial;--b:#153bf2}a{color:var(--b);text-underline-offset:4px}a:hover,button:hover,summary:hover{background:#ffe543;color:black}a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #dc4900;outline-offset:4px}
+header,.row,.tools,footer{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:17px 0;border-bottom:2px solid}header a,footer a,nav a,.cards a{text-decoration:none;color:inherit}.site-nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}.site-nav a{font:bold 13px/1.45 monospace;letter-spacing:.055em;text-transform:uppercase}.logo{display:flex;align-items:center;gap:9px;font:italic bold clamp(24px,4vw,45px)/1 Georgia;letter-spacing:-.07em}.logo img{width:1.15em;border-radius:50%}.logo:after{content:'✳';color:var(--b);font:22px Arial}
+small,button,.row,summary,header>a:last-child,nav span{font:bold 13px/1.45 monospace;letter-spacing:.055em;text-transform:uppercase}
+.hero{display:grid;grid-template-columns:1.38fr 1fr;gap:5%;align-items:center;padding:clamp(24px,4vw,55px) 0;border-bottom:2px solid}
+.hero img,.cards img{width:100%;display:block}.hero img{width:auto;max-width:100%;max-height:380px;justify-self:end;object-fit:contain}mark{background:#ffe646;padding:6px 9px}small,nav span{color:var(--b)}
+h1,h2,h3{font:bold clamp(46px,7vw,92px)/.97 Georgia;letter-spacing:-.06em;margin:26px 0}em{color:var(--b)}.meta{font-size:16px}.tools{justify-content:start;gap:8px;margin-top:26px}button,summary{cursor:pointer}button{padding:11px 15px;background:transparent;border:1px solid;border-radius:30px;min-height:44px}button:first-child{background:var(--b);color:white}button:first-child:hover{background:#101010}
+article{max-width:680px;margin:50px auto;font:var(--size,22px)/1.62 Georgia;overflow-wrap:anywhere}article.has-dropcap>p:first-child:first-letter{float:left;font:bold 3.6em/.83 Georgia;margin:6px 9px 0 0;color:var(--b)}h2{font-size:clamp(34px,5vw,55px)}ol{padding:0;list-style:none}article>ol{counter-reset:n;margin-top:0}article>ol li{counter-increment:n;border-bottom:1px solid #cac6bb;padding:14px 0 14px 3em;position:relative;font:.85em/1.45 Arial}article>ol li:before{content:counter(n,decimal-leading-zero);position:absolute;left:0;color:var(--b);font:bold 1em monospace;top:16px}.row{border-bottom:3px solid;margin-top:42px;padding-bottom:12px}
+details{border-block:1px solid;padding:18px 0;font:17px/1.6 Arial}details img{display:block;margin:20px auto}.comment-meta{margin-top:24px;font-weight:bold}time{font-size:14px;font-weight:400;margin-left:8px}
+nav,.cards{display:grid;grid-template-columns:1fr 1fr;gap:24px}nav{border-block:2px solid;padding:25px 0}nav a,h3{font:bold 25px/1.15 Georgia;letter-spacing:-.03em}nav span{display:block;margin-bottom:10px}nav a+a{text-align:right}.cards a{display:grid;grid-template-columns:34% 1fr;align-items:center;gap:5%;padding-right:4%;border:1px solid #cbc6bb}h3{margin:6px 0}.cards{margin-bottom:50px}footer{border-top:2px solid;border-bottom:0}#bar{position:fixed;top:0;left:0;height:4px;background:var(--b)}#url{width:100%;padding:10px}
+@media(max-width:740px){.hero,nav,.cards{grid-template-columns:1fr;gap:20px}.hero img{max-width:min(100%,390px);max-height:320px;justify-self:center}article{margin:28px auto;--size:20px}nav a+a{text-align:left}h1{font-size:clamp(40px,11vw,64px)}header>a:last-child{font-size:11px}.site-nav{gap:10px}.site-nav a{font-size:11px}button{padding:10px 12px}.meta{font-size:14px}h3{font-size:21px}}
+.comments-closed{font:italic 15px/1.55 Georgia,serif;color:#615d54;margin:20px 0 0}
+body{overflow-wrap:anywhere}
+.hero>*,nav>*,.cards a>*{min-width:0}
+.hero.solo{grid-template-columns:1fr}
+.cards a.solo{display:block;padding:18px}
+article :is(img,video,iframe,embed,object,pre,table){max-width:100%}
+article img{height:auto}
+article pre,article table{display:block;overflow:auto}
+article h3{font-size:26px}
+article ol ol{list-style:decimal;padding-left:1.5em}
+.comments summary svg{display:none}
+#bar{z-index:5}

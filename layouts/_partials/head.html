@@ -25,8 +25,10 @@
 <link rel="alternate" type="application/rss+xml" title="{{ site.Title }} » Feed" href="{{ absURL "/feed/" }}">
 <link rel="preload" href="/fonts/inter-var-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/literata-var-latin.woff2" as="font" type="font/woff2" crossorigin>
+{{ if not (and .IsPage (eq .Section "posts")) }}
 <script>(function(){var t=null;try{t=localStorage.getItem('es-theme')}catch(e){}if(t==='dark'||t==='light')document.documentElement.setAttribute('data-theme',t)})();</script>
 <link rel="stylesheet" href="{{ (resources.Get "css/main.css" | minify | fingerprint).RelPermalink }}">
+{{ end }}
 {{- if .IsPage }}
 <script type="application/ld+json">
 {

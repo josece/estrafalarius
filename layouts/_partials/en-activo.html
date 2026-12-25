@@ -1,0 +1,5 @@
+{{- $p := false -}}
+{{- if and . (not (in site.Data.en_retired.slugs .)) -}}
+  {{- $p = site.GetPage (printf "/en/%s" .) -}}
+{{- end -}}
+{{- return $p -}}

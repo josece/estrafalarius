@@ -1,3 +1,4 @@
+{{ $posts := sort (where site.RegularPages "Section" "posts") "Date" "desc" }}{{ if eq (.Paginate $posts).PageNumber 1 }}{{ partial "portada.html" $posts }}{{ else }}
 <!doctype html>
 <html lang="es-MX">
 <head>{{ partial "head.html" . }}</head>
@@ -151,3 +152,4 @@
 {{ partial "footer.html" . }}
 </body>
 </html>
+{{ end }}

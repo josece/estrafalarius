@@ -1,8 +1,10 @@
 <!doctype html>
 <html lang="es-MX">
-<head>{{ partial "head.html" . }}</head>
-<body class="archive">
-{{ partial "header.html" . }}
+<head>{{ partial "head.html" . }}
+<link rel="stylesheet" href="/articulo-v3.css">
+</head>
+<body class="archive" id="top">
+{{ partial "nav-v3.html" . }}
 <main class="wrap main">
   {{- $type := .Params.archive_type }}
   {{- $name := .Params.term_name }}
