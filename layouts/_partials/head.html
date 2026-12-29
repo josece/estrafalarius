@@ -1,5 +1,6 @@
 {{- $p := . -}}{{- $en := partial "is-en.html" . -}}
 <meta charset="utf-8">
+{{ partial "ga4.html" . }}
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ if .IsHome }}{{ site.Title }} – {{ site.Params.description }}{{ else }}{{ .Title }} – {{ site.Title }}{{ end }}</title>
 {{- $desc := .Description | default .Params.description | default site.Params.description }}

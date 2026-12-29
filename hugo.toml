@@ -52,6 +52,7 @@ hasCJKLanguage = false
     suffixes = ['xml']
 
 [params]
+  ga4 = "G-6S03DQQBB8"
   description = 'Noticias y Entretenimiento'
   logo = '/wp-content/uploads/2020/03/cropped-estrafalarius-logo.png'
   [[params.menu]]

@@ -68,7 +68,7 @@ for a in (att if _os.environ.get('INCLUDE_ATTACHMENTS') else []):
         stats['attachment_pages'] += 1
 
 # 4. system redirects
-add('/sitemap.xml', '/wp-sitemap.xml', 302, 'WP redirects sitemap.xml -> wp-sitemap.xml')
+add('/wp-sitemap.xml', 'https://www.estrafalarius.com/sitemap.xml', 301, 'Legacy WordPress sitemap index')
 add('/feed.xml', '/feed/', 301, 'hugo default feed name')
 # CF Pages only auto-serves index.html, not index.xml
 add('/feed', '/feed/index.xml', 200, 'pages rewrite so /feed is RSS')
