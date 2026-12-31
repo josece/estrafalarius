@@ -1,0 +1,71 @@
+name: Deploy to Cloudflare Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-production
+  cancel-in-progress: false
+
+env:
+  HUGO_VERSION: "0.171.0"
+  PAGEFIND_VERSION: "1.6.0"
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.x"
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: "24"
+
+      - name: Install Hugo
+        uses: peaceiris/actions-hugo@v3
+        with:
+          hugo-version: ${{ env.HUGO_VERSION }}
+          extended: false
+
+      - name: Install Pagefind
+        run: |
+          sudo npm install --global "pagefind@${PAGEFIND_VERSION}"
+          pagefind --version
+
+      - name: Build site
+        run: ./build.sh
+
+      - name: Check build output
+        run: |
+          for f in public/index.html public/feed/index.xml public/sitemap.xml public/pagefind/pagefind.js; do
+            if [ ! -s "$f" ]; then
+              echo "::error::Missing or empty build output: $f"
+              exit 1
+            fi
+          done
+
+      - name: Deploy to Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4"
+          command: >-
+            pages deploy public --project-name=estrafalarius --branch=main
+            --commit-hash=${{ github.sha }}
