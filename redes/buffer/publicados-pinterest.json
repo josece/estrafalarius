@@ -1,0 +1,177 @@
+{
+  "channel_id": "6b26266bb77058c0401f4fa2",
+  "channel_name": "estrafalarius0014",
+  "organization_id": "6b26115c72735212fe48d63d",
+  "posts": [
+    {
+      "id": "6b26290cb69b913abba9ad4c",
+      "dueAt": "2026-12-19T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "url": "https://www.estrafalarius.com/en/6-anos-del-ipod/",
+      "title": "6 Years of the iPod: Where the Name Came From"
+    },
+    {
+      "id": "6b26290d87352906be06af59",
+      "dueAt": "2026-12-20T10:00:00-06:00",
+      "board": "Weird Inventions & Tech",
+      "boardServiceId": "249386966805110298",
+      "url": "https://www.estrafalarius.com/en/acaba-de-una-vez-por-todas-con-la-lluvia/",
+      "title": "The LED Umbrella That Lights Up the Rain"
+    },
+    {
+      "id": "6b26290e4d1fecd24a9011fb",
+      "dueAt": "2026-12-21T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "url": "https://www.estrafalarius.com/en/agua-dietetica/",
+      "title": "Diet Water? Yes, Someone Tried to Sell It"
+    },
+    {
+      "id": "6b26290fb69b913abba9ae57",
+      "dueAt": "2026-12-22T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "url": "https://www.estrafalarius.com/en/anillos-entrelazados/",
+      "title": "Two in One: Interlocked Gold and Silver Wedding Rings"
+    },
+    {
+      "id": "6b26291087352906be06b28b",
+      "dueAt": "2026-12-23T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "url": "https://www.estrafalarius.com/en/buscando-en-google-en-el-2001/",
+      "title": "Searching Google in 2001: A Trip Back in Time"
+    },
+    {
+      "id": "6b262911a35e6e409da6b20b",
+      "dueAt": "2026-12-24T10:00:00-06:00",
+      "board": "Weird Inventions & Tech",
+      "boardServiceId": "249386966805110298",
+      "url": "https://www.estrafalarius.com/en/calienta-el-agua-usando-botellas-de-cerveza/",
+      "title": "A Solar Water Heater Made From 66 Beer Bottles"
+    },
+    {
+      "id": "6b2629124d1fecd24a9011ff",
+      "dueAt": "2026-12-25T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "url": "https://www.estrafalarius.com/en/arbol-genealogico-de-los-lenguajes/",
+      "title": "The Family Tree of Languages, From Proto-Indo-European"
+    },
+    {
+      "id": "6b262914b69b913abba9ae58",
+      "dueAt": "2026-12-26T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "url": "https://www.estrafalarius.com/en/anillos-ubergeek/",
+      "title": "Geek Love: Rings Shaped Like Connectors"
+    },
+    {
+      "id": "6b262916b69b913abba9ae5c",
+      "dueAt": "2026-12-27T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "url": "https://www.estrafalarius.com/en/disney-tendra-su-primera-princesa-negra/",
+      "title": "Tiana: Disney's First Black Princess"
+    },
+    {
+      "id": "6b26291687352906be06b297",
+      "dueAt": "2026-12-28T10:00:00-06:00",
+      "board": "Weird Inventions & Tech",
+      "boardServiceId": "249386966805110298",
+      "url": "https://www.estrafalarius.com/en/cartera-de-1-dolar/",
+      "title": "The 1 Dollar Wallet: A Bill, Magnets and Tape"
+    },
+    {
+      "id": "6b32a62c308dc3a0c636af75",
+      "dueAt": "2026-12-29T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "title": "White cockroaches?",
+      "kind": "article",
+      "url": "https://www.estrafalarius.com/en/cucarachas-blancas/"
+    },
+    {
+      "id": "6b32a633b3ada33986771593",
+      "dueAt": "2026-12-30T10:00:00-06:00",
+      "board": "Weird Inventions & Tech",
+      "boardServiceId": "249386966805110298",
+      "title": "Eyeball tattoos",
+      "kind": "article",
+      "url": "https://www.estrafalarius.com/en/tatuajes-oculares/"
+    },
+    {
+      "id": "6b32a6359efd29bb472b6090",
+      "dueAt": "2026-12-31T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "title": "A dancer who spins in both directions",
+      "kind": "article",
+      "url": "https://www.estrafalarius.com/en/bailarina-que-da-vueltas-en-ambos-sentidos-simultaneamente/"
+    },
+    {
+      "id": "6b32a637342c77b88142b885",
+      "dueAt": "2027-01-01T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "title": "A shark on Google Maps",
+      "kind": "article",
+      "url": "https://www.estrafalarius.com/en/un-tiburon-en-google-maps/"
+    },
+    {
+      "id": "6b32a63861da62bb5d22001f",
+      "dueAt": "2027-01-02T10:00:00-06:00",
+      "board": "Random",
+      "boardServiceId": "249386966805110263",
+      "title": "How to make the best salad ever",
+      "kind": "meme",
+      "file": "fb02.jpg"
+    },
+    {
+      "id": "6b32a63a342c77b88142b89b",
+      "dueAt": "2027-01-03T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "title": "Bread shaped like human body parts",
+      "kind": "article",
+      "url": "https://www.estrafalarius.com/en/redefiniendo-el-canibalismo-de-forma-artistica-algo-asi/"
+    },
+    {
+      "id": "6b32a63bb3ada3398677196e",
+      "dueAt": "2027-01-04T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "title": "Optical Illusions (II)",
+      "kind": "article",
+      "url": "https://www.estrafalarius.com/en/ilusiones-opticas-ii/"
+    },
+    {
+      "id": "6b32a63d26472f34b872e2a2",
+      "dueAt": "2027-01-05T10:00:00-06:00",
+      "board": "Random",
+      "boardServiceId": "249386966805110263",
+      "title": "Early dad jokes",
+      "kind": "meme",
+      "file": "fb10.jpg"
+    },
+    {
+      "id": "6b32a63ffc98c3714242ef52",
+      "dueAt": "2027-01-06T10:00:00-06:00",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "title": "Color Blindness Test",
+      "kind": "article",
+      "url": "https://www.estrafalarius.com/en/test-de-daltonismo/"
+    },
+    {
+      "id": "6b32a6409efd29bb472b6fc9",
+      "dueAt": "2027-01-07T10:00:00-06:00",
+      "board": "Random",
+      "boardServiceId": "249386966805110263",
+      "title": "An apple a day keeps the doctor away",
+      "kind": "meme",
+      "file": "s43.jpg"
+    }
+  ]
+}

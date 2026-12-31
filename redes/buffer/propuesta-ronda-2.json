@@ -1,0 +1,622 @@
+{
+  "status": "proposal_only_not_scheduled",
+  "created": "2026-12-28",
+  "source_repo": "https://github.com/josece/estrafalarius",
+  "source_commit": "5457f28 Agregar Archivo de memes #3 con siete memes aprobados",
+  "note": "Nada programado en Buffer. Jose debe aprobar antes de crear posts. Logs publicados-*.json y lote1-redes.json no se modificaron.",
+  "buffer_queues_now": {
+    "facebook": 0,
+    "pinterest": 0,
+    "instagram": 1,
+    "instagram_existing": {
+      "id": "6b26371787352906be0b2142",
+      "dueAt": "2026-12-28T12:00:00-06:00",
+      "file": "m31.jpg"
+    }
+  },
+  "selection": "Articulos elegidos por comentarios en data/comment_totals.json del repo fresco, evergreen, con imagen, sin repetir lo ya publicado en ese canal.",
+  "pinterest_boards_available": [
+    {
+      "name": "Random",
+      "serviceId": "249386966805110263"
+    },
+    {
+      "name": "Random, Curiosities & Fun Facts",
+      "serviceId": "249386966805110303"
+    },
+    {
+      "name": "Weird Inventions & Tech",
+      "serviceId": "249386966805110298"
+    }
+  ],
+  "pinterest_boards_missing": [
+    "Design, Art & Architecture",
+    "Vintage & Pop Culture",
+    "Memes & Internet Archive"
+  ],
+  "facebook": [
+    {
+      "when_cst": "mar 29 dic 2026, 11:00 AM CST",
+      "dueAt": "2026-12-29T11:00:00-06:00",
+      "kind": "article",
+      "lang": "ES",
+      "comments": 3961,
+      "year": "2008",
+      "title": "Guía básica para el emo novato",
+      "url": "https://www.estrafalarius.com/guia-basica-para-ser-emo/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2008/01/emo-peq.jpg",
+      "image_status": 200,
+      "image_size": "210x263",
+      "text": "Diez pasos para aparentar que eres emo, escritos en 2008. El post con más comentarios del archivo, por mucho.\n\nhttps://www.estrafalarius.com/guia-basica-para-ser-emo/\n\n[bot] archivo 2008"
+    },
+    {
+      "when_cst": "mié 30 dic 2026, 11:00 AM CST",
+      "dueAt": "2026-12-30T11:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 104,
+      "year": "2007",
+      "title": "White cockroaches?",
+      "url": "https://www.estrafalarius.com/en/cucarachas-blancas/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/11/200711280924.jpg",
+      "image_status": 200,
+      "image_size": "500x375",
+      "text": "A white cockroach is not a new species. It just shed its skin, and for about 12 hours the new one has not darkened yet.\n\nhttps://www.estrafalarius.com/en/cucarachas-blancas/\n\n[bot] archive 2007"
+    },
+    {
+      "when_cst": "jue 31 dic 2026, 11:00 AM CST",
+      "dueAt": "2026-12-31T11:00:00-06:00",
+      "kind": "article",
+      "lang": "ES",
+      "comments": 77,
+      "year": "2008",
+      "title": "Tatuajes oculares",
+      "url": "https://www.estrafalarius.com/tatuajes-oculares/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2008/02/eyeball-tattoo.jpg",
+      "image_status": 200,
+      "image_size": "450x400",
+      "text": "Unas 40 inyecciones de tinta azul en la córnea, hasta dejar el ojo completamente azul. Dicen que no te quedas ciego.\n\nhttps://www.estrafalarius.com/tatuajes-oculares/\n\n[bot] archivo 2008"
+    },
+    {
+      "when_cst": "vie 1 ene 2027, 11:00 AM CST",
+      "dueAt": "2027-01-01T11:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 11,
+      "year": "2007",
+      "title": "A dancer who spins in both directions (at the same time)",
+      "url": "https://www.estrafalarius.com/en/bailarina-que-da-vueltas-en-ambos-sentidos-simultaneamente/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/07/spinning-silhouette-ms2007aa.gif",
+      "image_status": 200,
+      "image_size": "300x400",
+      "text": "This dancer never completes a full turn. Your brain fills in the spin, and some people see her going the other way.\n\nhttps://www.estrafalarius.com/en/bailarina-que-da-vueltas-en-ambos-sentidos-simultaneamente/\n\n[bot] archive 2007"
+    },
+    {
+      "when_cst": "sáb 2 ene 2027, 11:00 AM CST",
+      "dueAt": "2027-01-02T11:00:00-06:00",
+      "kind": "meme",
+      "lang": "ES",
+      "year": "2013",
+      "file": "fb05.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb05.jpg",
+      "image": "https://www.estrafalarius.com/images/memes/lote-fb/fb05.jpg",
+      "image_status": 200,
+      "image_size": "500x500",
+      "text": "Me hintereza, ¿qué otras obsiones manejas?\n\n[bot] archivo 2013"
+    },
+    {
+      "when_cst": "dom 3 ene 2027, 11:00 AM CST",
+      "dueAt": "2027-01-03T11:00:00-06:00",
+      "kind": "article",
+      "lang": "ES",
+      "comments": 25,
+      "year": "2007",
+      "title": "Ilusiones auditivas",
+      "url": "https://www.estrafalarius.com/ilusies-auditivas/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/10/audiowave.jpg",
+      "image_status": 200,
+      "image_size": "103x80",
+      "image_note": "Imagen muy chica. En Facebook va como link, no como foto principal.",
+      "text": "Clips cortos que engañan al oído, como las ilusiones ópticas engañan a la vista. Uno parece subir de tono y no terminar nunca.\n\nhttps://www.estrafalarius.com/ilusies-auditivas/\n\n[bot] archivo 2007"
+    },
+    {
+      "when_cst": "lun 4 ene 2027, 11:00 AM CST",
+      "dueAt": "2027-01-04T11:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 6,
+      "year": "2007",
+      "title": "A shark on Google Maps",
+      "url": "https://www.estrafalarius.com/en/un-tiburon-en-google-maps/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/07/nadando-entre-tiburones.jpg",
+      "image_status": 200,
+      "image_size": "490x293",
+      "text": "Google Maps caught a shark in the water off Manly beach, in Sydney, right where people surf.\n\nhttps://www.estrafalarius.com/en/un-tiburon-en-google-maps/\n\n[bot] archive 2007"
+    },
+    {
+      "when_cst": "mar 5 ene 2027, 11:00 AM CST",
+      "dueAt": "2027-01-05T11:00:00-06:00",
+      "kind": "meme",
+      "lang": "ES",
+      "year": "2016",
+      "file": "fb06.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb06.jpg",
+      "image": "https://www.estrafalarius.com/images/memes/lote-fb/fb06.jpg",
+      "image_status": 200,
+      "image_size": "419x488",
+      "text": "Ejercicio mental. Comparte cuando encuentres la palabra.\n\n[bot] archivo 2016"
+    },
+    {
+      "when_cst": "mié 6 ene 2027, 11:00 AM CST",
+      "dueAt": "2027-01-06T11:00:00-06:00",
+      "kind": "article",
+      "lang": "ES",
+      "comments": 10,
+      "year": "2007",
+      "title": "Demandan a Dios",
+      "url": "https://www.estrafalarius.com/demandan-a-dios/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/09/aleqm5jgq8ikrg_so15soja7qa5limdw8w.jpg",
+      "image_status": 200,
+      "image_size": "190x270",
+      "text": "Un senador de Nebraska demandó a Dios para que dejara de hacer amenazas y otras cosas dañinas. En Estados Unidos todo puede pasar.\n\nhttps://www.estrafalarius.com/demandan-a-dios/\n\n[bot] archivo 2007"
+    },
+    {
+      "when_cst": "jue 7 ene 2027, 11:00 AM CST",
+      "dueAt": "2027-01-07T11:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 6,
+      "year": "2008",
+      "title": "Tire art",
+      "url": "https://www.estrafalarius.com/en/arte-con-llantas/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2008/03/tyres003.jpg",
+      "image_status": 200,
+      "image_size": "550x268",
+      "text": "Used tires turned into horses, elephants, snakes and a Buddha. Trash, but shaped into something else.\n\nhttps://www.estrafalarius.com/en/arte-con-llantas/\n\n[bot] archive 2008"
+    }
+  ],
+  "pinterest": [
+    {
+      "when_cst": "mar 29 dic 2026, 10:00 AM CST",
+      "dueAt": "2026-12-29T10:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 104,
+      "year": "2007",
+      "title": "White cockroaches?",
+      "description": "A white cockroach is not a new species. It just shed its skin, and for about 12 hours the new one has not darkened yet.\n\n[bot] archive 2007",
+      "url": "https://www.estrafalarius.com/en/cucarachas-blancas/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/11/200711280924.jpg",
+      "image_status": 200,
+      "image_size": "500x375",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303"
+    },
+    {
+      "when_cst": "mié 30 dic 2026, 10:00 AM CST",
+      "dueAt": "2026-12-30T10:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 77,
+      "year": "2008",
+      "title": "Eyeball tattoos",
+      "description": "About 40 injections of blue ink into the cornea, until the eye looks completely blue. The company said it would not cause blindness.\n\n[bot] archive 2008",
+      "url": "https://www.estrafalarius.com/en/tatuajes-oculares/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2008/02/eyeball-tattoo.jpg",
+      "image_status": 200,
+      "image_size": "450x400",
+      "board": "Weird Inventions & Tech",
+      "boardServiceId": "249386966805110298"
+    },
+    {
+      "when_cst": "jue 31 dic 2026, 10:00 AM CST",
+      "dueAt": "2026-12-31T10:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 11,
+      "year": "2007",
+      "title": "A dancer who spins in both directions",
+      "description": "This dancer never completes a full turn. Your brain fills in the spin, and some people see her going the other way.\n\n[bot] archive 2007",
+      "url": "https://www.estrafalarius.com/en/bailarina-que-da-vueltas-en-ambos-sentidos-simultaneamente/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/07/spinning-silhouette-ms2007aa.gif",
+      "image_status": 200,
+      "image_size": "300x400",
+      "image_note": "GIF animado. Confirmar que Pinterest lo acepte.",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303"
+    },
+    {
+      "when_cst": "vie 1 ene 2027, 10:00 AM CST",
+      "dueAt": "2027-01-01T10:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 6,
+      "year": "2007",
+      "title": "A shark on Google Maps",
+      "description": "Google Maps caught a shark in the water off Manly beach, in Sydney, right where people surf.\n\n[bot] archive 2007",
+      "url": "https://www.estrafalarius.com/en/un-tiburon-en-google-maps/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/07/nadando-entre-tiburones.jpg",
+      "image_status": 200,
+      "image_size": "490x293",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303"
+    },
+    {
+      "when_cst": "sáb 2 ene 2027, 10:00 AM CST",
+      "dueAt": "2027-01-02T10:00:00-06:00",
+      "kind": "meme",
+      "lang": "EN",
+      "year": "2013",
+      "file": "fb02.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb02.jpg",
+      "image": "https://www.estrafalarius.com/images/memes/lote-fb/fb02.jpg",
+      "image_status": 200,
+      "image_size": "500x477",
+      "title": "How to make the best salad ever",
+      "description": "Step 1: get a bowl. Step 2: substitute lettuce with pizza.\n\n[bot] archive 2013",
+      "url": null,
+      "url_note": "Archivo de memes #2 (https://www.estrafalarius.com/archivo-de-memes-2/) da 404 hoy. Pin sin link, o al home.",
+      "board": "Random",
+      "boardServiceId": "249386966805110263",
+      "board_wanted": "Memes & Internet Archive no existe; usar Random"
+    },
+    {
+      "when_cst": "dom 3 ene 2027, 10:00 AM CST",
+      "dueAt": "2027-01-03T10:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 5,
+      "year": "2008",
+      "title": "Bread shaped like human body parts",
+      "description": "A Thai art student, son of a baker, shapes bread to look like real human body parts.\n\n[bot] archive 2008",
+      "url": "https://www.estrafalarius.com/en/redefiniendo-el-canibalismo-de-forma-artistica-algo-asi/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2008/05/bread1.jpg",
+      "image_status": 200,
+      "image_size": "500x375",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303",
+      "board_wanted": "Design, Art & Architecture no existe; usar Curiosities"
+    },
+    {
+      "when_cst": "lun 4 ene 2027, 10:00 AM CST",
+      "dueAt": "2027-01-04T10:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 3,
+      "year": "2007",
+      "title": "Optical Illusions (II)",
+      "description": "Stare at the black dot in the center and the colors fade until you see only gray.\n\n[bot] archive 2007",
+      "url": "https://www.estrafalarius.com/en/ilusiones-opticas-ii/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/07/elusive-color.jpg",
+      "image_status": 200,
+      "image_size": "480x443",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303"
+    },
+    {
+      "when_cst": "mar 5 ene 2027, 10:00 AM CST",
+      "dueAt": "2027-01-05T10:00:00-06:00",
+      "kind": "meme",
+      "lang": "EN",
+      "year": "2020",
+      "file": "fb10.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb10.jpg",
+      "image": "https://www.estrafalarius.com/images/memes/lote-fb/fb10.jpg",
+      "image_status": 200,
+      "image_size": "1006x1266",
+      "title": "Early dad jokes",
+      "description": "A caveman comic about why you cannot hear a pterodactyl use the bathroom.\n\n[bot] archive 2020",
+      "url": null,
+      "url_note": "Mismo 404 de Archivo de memes #2.",
+      "board": "Random",
+      "boardServiceId": "249386966805110263",
+      "board_wanted": "Memes & Internet Archive no existe; usar Random"
+    },
+    {
+      "when_cst": "mié 6 ene 2027, 10:00 AM CST",
+      "dueAt": "2027-01-06T10:00:00-06:00",
+      "kind": "article",
+      "lang": "EN",
+      "comments": 5,
+      "year": "2007",
+      "title": "Color Blindness Test",
+      "description": "If you cannot see the shapes in these plates, you may have some degree of color blindness. About 10% of men have some deficiency.\n\n[bot] archive 2007",
+      "url": "https://www.estrafalarius.com/en/test-de-daltonismo/",
+      "url_status": 200,
+      "image": "https://www.estrafalarius.com/wp-content/uploads/2007/09/2818pic.jpg",
+      "image_status": 200,
+      "image_size": "450x318",
+      "board": "Random, Curiosities & Fun Facts",
+      "boardServiceId": "249386966805110303"
+    },
+    {
+      "when_cst": "jue 7 ene 2027, 10:00 AM CST",
+      "dueAt": "2027-01-07T10:00:00-06:00",
+      "kind": "meme",
+      "lang": "EN",
+      "year": "2018",
+      "file": "s43.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s43.jpg",
+      "image_live": "404 en /images/memes/lote1/s43.jpg; archivo local existe",
+      "image_size": "852x1136",
+      "title": "An apple a day keeps the doctor away",
+      "description": "Basically, if you throw fruit at people, they go away.\n\n[bot] archive 2018",
+      "url": null,
+      "url_note": "s43 no esta en un post publicado.",
+      "board": "Random",
+      "boardServiceId": "249386966805110263",
+      "board_wanted": "Memes & Internet Archive no existe; usar Random"
+    }
+  ],
+  "instagram": [
+    {
+      "when_cst": "mar 29 dic 2026, 12:00 PM CST",
+      "dueAt": "2026-12-29T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s11.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s11.jpg",
+      "image_size": "700x700",
+      "aspect_ratio": 1.0,
+      "aspect_ok": true,
+      "year": "2015",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "Un sacacorchos, dos rayas y ya tienes arte.\n\n[bot] archivo 2015",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "mié 30 dic 2026, 12:00 PM CST",
+      "dueAt": "2026-12-30T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s12.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s12.jpg",
+      "image_size": "700x700",
+      "aspect_ratio": 1.0,
+      "aspect_ok": true,
+      "year": "2015",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "Cuando el aburrimiento en el taller se vuelve creativo.\n\n[bot] archivo 2015",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "jue 31 dic 2026, 12:00 PM CST",
+      "dueAt": "2026-12-31T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s13.png",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s13.png",
+      "image_size": "1500x1175",
+      "aspect_ratio": 1.277,
+      "aspect_ok": true,
+      "year": "2018",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "Clásico de cuando internet se resolvía con tres rayas en Paint.\n\n[bot] archivo 2018",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "vie 1 ene 2027, 12:00 PM CST",
+      "dueAt": "2027-01-01T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s21.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s21.jpg",
+      "image_size": "1200x1200",
+      "aspect_ratio": 1.0,
+      "aspect_ok": true,
+      "year": "2015",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "El proceso de toma de decisiones de cualquier perro, en tres pasos.\n\n[bot] archivo 2015",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "sáb 2 ene 2027, 12:00 PM CST",
+      "dueAt": "2027-01-02T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s22.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s22.jpg",
+      "image_size": "485x469",
+      "aspect_ratio": 1.034,
+      "aspect_ok": true,
+      "year": "2015",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "Diseño conductual nivel callejero para que dejen de tirar colillas.\n\n[bot] archivo 2015",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "dom 3 ene 2027, 12:00 PM CST",
+      "dueAt": "2027-01-03T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s26.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s26.jpg",
+      "image_size": "880x880",
+      "aspect_ratio": 1.0,
+      "aspect_ok": true,
+      "year": "2015",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "Economía básica aplicada a tu pan con miel.\n\n[bot] archivo 2015",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "lun 4 ene 2027, 12:00 PM CST",
+      "dueAt": "2027-01-04T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s30.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s30.jpg",
+      "image_size": "499x345",
+      "aspect_ratio": 1.446,
+      "aspect_ok": true,
+      "year": "2018",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "Justo lo que le faltaba a la baticueva en verano.\n\n[bot] archivo 2018",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "mar 5 ene 2027, 12:00 PM CST",
+      "dueAt": "2027-01-05T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s37.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s37.jpg",
+      "image_size": "480x353",
+      "aspect_ratio": 1.36,
+      "aspect_ok": true,
+      "year": "2018",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "Honestidad brutal antes de que existiera el home office.\n\n[bot] archivo 2018",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    },
+    {
+      "when_cst": "mié 6 ene 2027, 12:00 PM CST",
+      "dueAt": "2027-01-06T12:00:00-06:00",
+      "kind": "meme",
+      "file": "s42.jpg",
+      "local_path": "/workspace/estrafalarius-migra/memes/lote1-aprobados/s42.jpg",
+      "image_size": "677x623",
+      "aspect_ratio": 1.087,
+      "aspect_ok": true,
+      "year": "2018",
+      "live_image": "404 hoy en /images/memes/lote1/; el archivo local sirve para subirlo a Buffer",
+      "text": "La ciencia detrás de levantar comida del piso.\n\n[bot] archivo 2018",
+      "metadata": {
+        "instagram": {
+          "type": "post",
+          "shouldShareToFeed": true
+        }
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "file": "m26.jpg",
+      "size": "460x920",
+      "ratio": 0.5,
+      "reason": "Fuera de 0.75-1.91. Ya fallo en Instagram."
+    },
+    {
+      "file": "s19.jpg",
+      "size": "500x667",
+      "ratio": 0.7496,
+      "reason": "Apenas abajo de 0.75."
+    },
+    {
+      "file": "s45.jpg",
+      "size": "436x960",
+      "ratio": 0.454,
+      "reason": "Fuera de rango IG."
+    },
+    {
+      "file": "s52.jpg",
+      "size": "435x960",
+      "ratio": 0.453,
+      "reason": "Fuera de rango IG."
+    },
+    {
+      "file": "fb01.jpg",
+      "size": "344x562",
+      "ratio": 0.612,
+      "reason": "Fuera de rango IG."
+    },
+    {
+      "file": "fb03.jpg",
+      "size": "436x480",
+      "ratio": 0.908,
+      "reason": "Pasa ratio, pero humor de estereotipos. No propuesto."
+    },
+    {
+      "file": "fb04.jpg",
+      "size": "1007x400",
+      "ratio": 2.518,
+      "reason": "Fuera de rango IG."
+    },
+    {
+      "file": "fb07.jpg",
+      "size": "594x912",
+      "ratio": 0.651,
+      "reason": "Fuera de rango IG."
+    },
+    {
+      "file": "fb08.jpg",
+      "size": "1152x2048",
+      "ratio": 0.562,
+      "reason": "Fuera de rango IG."
+    },
+    {
+      "file": "fb09.jpg",
+      "size": "720x960",
+      "ratio": 0.75,
+      "reason": "Pasa ratio, chiste de sopa de murcielago. No propuesto."
+    },
+    {
+      "file": "fb11.jpg",
+      "size": "1080x1636",
+      "ratio": 0.66,
+      "reason": "Fuera de rango IG."
+    },
+    {
+      "article": "guia-basica-para-ser-emo EN",
+      "reason": "Traduccion al ingles rota. Solo se propone en espanol."
+    },
+    {
+      "article": "pinatas-plegables",
+      "reason": "Imagen de un artesano identificable, 192x150."
+    },
+    {
+      "article": "aumenta-de-copa-con-f-cup-cookies",
+      "reason": "Producto sexualizado."
+    },
+    {
+      "article": "quien-tiene-las-nalgas-mas-grandes-del-mundo",
+      "reason": "Tema corporal."
+    }
+  ]
+}

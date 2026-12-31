@@ -1,0 +1,123 @@
+[
+  {
+    "index": 1,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb01.jpg",
+    "year": "2013",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "frontera / ingenio",
+    "description": "Dos personas escondidas dentro del tablero de una camioneta.",
+    "fb_caption": "A lo que llega el ingenio mexicano para cruzar al otro lado.\n\n[bot] archivo 2013",
+    "status": "pending_review"
+  },
+  {
+    "index": 2,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb02.jpg",
+    "year": "2013",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "en",
+    "topic": "comida / humor",
+    "description": "How to make the best salad ever: cambiar la lechuga por pizza.",
+    "fb_caption": "¿No sabes qué comer? ¿Por qué no, una ensalada?\n\n[bot] archivo 2013",
+    "status": "pending_review"
+  },
+  {
+    "index": 3,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb03.jpg",
+    "year": "2013",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "en",
+    "topic": "idiomas / humor",
+    "description": "Learn Chinese in 5 minutes: frases en inglés con un supuesto chino que suena a otra cosa. REVISAR: humor basado en estereotipos.",
+    "fb_caption": "Aprende chino en 2 minutos.\n\n[bot] archivo 2013",
+    "status": "pending_review"
+  },
+  {
+    "index": 4,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb04.jpg",
+    "year": "2013",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "política local / gatos",
+    "description": "El Candigato Morris saca 10% en las elecciones de Xalapa 2013.",
+    "fb_caption": "Un 30% capturado y así van las cosas en Xalapa: el Candigato Morris.\n\n[bot] archivo 2013",
+    "status": "pending_review"
+  },
+  {
+    "index": 5,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb05.jpg",
+    "year": "2013",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "ortografía / casas",
+    "description": "Anuncio de casa con \"proyecto a crecer segunda planta (opcional)\" y el meme de éxito.",
+    "fb_caption": "Me hintereza, ¿qué otras obsiones manejas?\n\n[bot] archivo 2013",
+    "status": "pending_review"
+  },
+  {
+    "index": 6,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb06.jpg",
+    "year": "2016",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "acertijo visual",
+    "description": "Ejercicio mental: encontrar la palabra escondida en el dibujo.",
+    "fb_caption": "Ejercicio mental. Comparte cuando encuentres la palabra.\n\n[bot] archivo 2016",
+    "status": "pending_review"
+  },
+  {
+    "index": 7,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb07.jpg",
+    "year": "2019",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "facebook / tecnología",
+    "description": "Caída de Facebook 2019: dinosaurio hecho con clips sujetapapeles, el Sujetasaurio Rex.",
+    "fb_caption": "Mientras tanto en Facebook: el Sujetasaurio Rex.\n\n[bot] archivo 2019",
+    "status": "pending_review"
+  },
+  {
+    "index": 8,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb08.jpg",
+    "year": "2020",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "modas / nostalgia",
+    "description": "Spinner rosa. El chiste está en el texto.",
+    "fb_caption": "Soy como un spinner: antes todos me querían, ahora ya nadie me pela.\n\n[bot] archivo 2020",
+    "status": "pending_review"
+  },
+  {
+    "index": 9,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb09.jpg",
+    "year": "2020",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "covid / comida",
+    "description": "Tazón de sopa. El texto original bromeaba con la sopita de murciélago.",
+    "fb_caption": "Sopita de murciélago, por si acaso.\n\n[bot] archivo 2020",
+    "status": "pending_review"
+  },
+  {
+    "index": 10,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb10.jpg",
+    "year": "2020",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "en",
+    "topic": "chistes de papá",
+    "description": "Cómic de cavernícolas: Early dad jokes.",
+    "fb_caption": "Early dad jokes.\n\n[bot] archivo 2020",
+    "status": "pending_review"
+  },
+  {
+    "index": 11,
+    "box_path": "/workspace/estrafalarius-migra/memes/lote-fb/fb11.jpg",
+    "year": "2021",
+    "year_basis": "fecha del post en Facebook",
+    "lang": "es",
+    "topic": "spacex / elon musk",
+    "description": "Elon Musk junto a los restos del Falcon 1 (2006) y del SN10 (2021).",
+    "fb_caption": "Elon Musk revisando los restos del Falcon 1 en 2006 y del prototipo SN10 en 2021.\n\n[bot] archivo 2021",
+    "status": "pending_review"
+  }
+]
