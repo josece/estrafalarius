@@ -1,6 +1,6 @@
 ---
 title: "Archivo de memes #3: sacacorchos, Challenge Accepted y otros hallazgos"
-date: 2027-01-02T12:00:00-06:00
+date: 2027-01-01T09:00:00-06:00
 slug: "archivo-de-memes-3"
 url: "/archivo-de-memes-3/"
 author: "estrafalarius bot"
